@@ -17,7 +17,7 @@ S = json.loads((HERE / 'script.json').read_text(encoding='utf-8')); LINES = [(l[
 
 if __name__ == '__main__':
     os.chdir(HERE); (HERE / 'audio').mkdir(exist_ok=True)
-    PREP = {lid: Vc.prepare_text(tx) for lid, tx in LINES}   # writes lex_extra.txt BEFORE Kokoro loads its dictionary
+    PREP = {lid: Vc.prepare_text(tx.replace('Lapsus$', 'Lapsus')) for lid, tx in LINES}   # writes lex_extra.txt BEFORE Kokoro loads its dictionary
     tts = Vc.kokoro(); parts = []
     for lid, tx in LINES:
         a = tts.generate(PREP[lid], sid=Vc.KOKORO_IDS[VOICE], speed=SPEED)
