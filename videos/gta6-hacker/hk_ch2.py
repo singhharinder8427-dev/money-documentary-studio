@@ -1,9 +1,9 @@
 """EXHIBIT 2: Ninety Clips (n031-n069) - shots per shot_plan.md. Every element lands on its word (K(line, word))."""
 from hk_core import *                                            # noqa: F401,F403
 from engine import stages as ST
-from engine.paper import card, T, bars, round_stamp, calendar_page, INK, GREY
+from engine.paper import card, T, bars, round_stamp, calendar_page, INK, GREY, P, CORAL
 from hk_places import HOTEL, stick, forum, COURT
-from hk_places2 import STREET, street_life, police, HOSPITAL, CROWN, STREET_BLUE
+from hk_places2 import STREET, street_life, police, HOSPITAL, CROWN, CROWN_J, STREET_BLUE
 from hk_places3 import UBER, uber_screens, uber_mark, UBER_DESKS, STUDIO, studio_screens, STUDIO_DESKS
 from hk_props import game_photo, cost_sheet, FG
 from hk_props2 import bill_card, clip_thumb, tally_sheet, trailer_cart
@@ -42,7 +42,7 @@ def e2_inside(c, t):
         sx, sy = to_screen(900 + 105, 600, cam, .85); k_ = pop_k2(t, K('n032', 'Someone', -.1))
         c.save(); c.translate(sx + 200, sy - 260); c.scale(k_, k_); rrect(c, -150, -46, 150, 46, 22, fp('#FFFFFF')); c.drawCircle(-110, 0, 24, fp('#0B1230'))
         text(c, '?', -110, 12, 32, WHITE, F_TITLE, 'center'); rrect(c, -70, -14, 120, -2, 5, fp('#9AA6B8')); rrect(c, -70, 8, 60, 20, 5, fp('#9AA6B8')); c.restore()
-        WG.tag(c, 'A STRANGER', sx + 420, sy - 360, ku(t, K('n032', 'Someone'), .4), rot=5, size=36)
+        WG.tag(c, 'A STRANGER', sx + 380, sy - 360, ku(t, K('n032', 'Someone'), .4), rot=5, size=46)
 T33 = K('n033', dt=-.1); SCR33 = (260, 120, 1660, 900)
 @shot('E2 data copied', T33, trans='cut-in', beats=(T33,) + B('n033', 'copied', 'Accounts', 'deleted'))
 def e2_data(c, t):
@@ -62,7 +62,7 @@ def e2_data(c, t):
     text(c, 'ACCOUNTS', x0 + 140, y0 + 430, 30, '#5A6070', F_LABEL)
     c.restore()
     if t >= K('n033', 'copied'): WG.tag(c, 'DATA COPIED', 1250, 700, ku(t, K('n033', 'copied'), .4), rot=4, size=40)
-    if t >= K('n033', 'deleted'): WG.tag(c, 'ACCOUNTS DELETED', 640, 980, ku(t, K('n033', 'deleted'), .4), rot=-3, size=40)
+    if t >= K('n033', 'deleted'): WG.tag(c, 'ACCOUNTS DELETED', 700, 830, ku(t, K('n033', 'deleted'), .4), rot=-3, size=40)
 T34 = K('n034', dt=-.1)
 @shot('E2 announces', T34, trans='cut', beats=(T34,) + B('n034', 'announces', 'right', 'chat'))
 def e2_announce(c, t):
@@ -124,11 +124,11 @@ T39 = K('n039', dt=-.1)
 @shot('E2 stick tv phone', T39, trans='cut', beats=(T39,) + B('n039', 'streaming', 'hotel', 'phone'))
 def e2_stick(c, t):
     sx, sy = 404, 560; t_tv, t_ph = K('n039', 'hotel', -.1), K('n039', 'phone', -.2)
-    cam = cam_lerp(t, [(T39, dict(x=-(960 - sx - 70) / 1.35, y=(sy - 540) / 1.35, zoom=2.2)), (t_tv, dict(x=-(960 - sx - 70) / 1.35, y=(sy - 540) / 1.35, zoom=2.0)),
-                       (t_tv + .6, dict(x=-200, y=0, zoom=1.1)), (t_ph + .3, dict(x=-40, y=60, zoom=1.45))])
+    cam = cam_lerp(t, [(T39, dict(x=-(960 - sx - 70) / 1.35 + 140, y=(sy - 540) / 1.35, zoom=1.95)), (t_tv, dict(x=-(960 - sx - 70) / 1.35 + 140, y=(sy - 540) / 1.35, zoom=1.85)),
+                       (t_tv + .6, dict(x=-200, y=0, zoom=1.1)), (t_ph + .3, dict(x=-170, y=60, zoom=1.35))])   # TV stays in frame
     flick = .75 + .25 * math.sin(t * 17) * math.sin(t * 5.3)
     HOTEL.frame(c, t, cam, lives={'tv': lambda k, tt: stick(k, tt), 'bed': lambda k, tt: (glow(k, 940, 698, 70, '#BFE4FF', int(220 * ku(t, t_ph, .3))), glow(k, 620, 520, 500, '#BFE4FF', int(60 * flick)))})
-    for w, s, x, y in (('streaming', 'STREAMING STICK', 640, 260), ('hotel', 'HOTEL TV', 360, 900), ('phone', 'PHONE', 1200, 860)):
+    for w, s, x, y in (('streaming', 'STREAMING STICK', 640, 260), ('hotel', 'HOTEL TV', 300, 330), ('phone', 'PHONE', 1200, 860)):
         if t >= K('n039', w, -.1): WG.tag(c, s, x, y, ku(t, K('n039', w, -.1), .3), rot=-4, size=38)
 
 # n040 the message pops up (through the TV into the studio monitor)
@@ -168,7 +168,6 @@ def e2_nocall(c, t):
     for i in range(12): rrect(c, 790 + (i % 3) * 140, 580 + (i // 3) * 34, 880 + (i % 3) * 140, 604 + (i // 3) * 34, 6, fp('#3A3E48'))
     text(c, 'NO CALLS', 960, 470, 40, '#5A6070', F_LABEL, 'center')
     c.restore(); _clock(c, 1640, 250, 150, 6 + 6 * ku(t, T42, 2))
-    if t >= K('n042', 'call'): WG.tag(c, 'ROCKSTAR DOESN\'T CALL', 560, 900, ku(t, K('n042', 'call'), .4), rot=-3, size=42)
 
 # n043 nine years: the calendar flips 2013 -> 2022, a dusty GTA V box
 T43 = K('n043', dt=-.1)
@@ -182,11 +181,18 @@ def e2_wait(c, t):
     for i in range(80): rnd = random.Random(i); c.drawCircle(rnd.uniform(440, 720), rnd.uniform(440, 760), rnd.uniform(1.5, 3.5), fp('#C9C2B4', int(160 * dust)))
     if t >= K('n043', 'Since'): WG.tag(c, 'GTA V, 2013', 580, 860, ku(t, K('n043', 'Since'), .4), rot=-3, size=38)
     yr = 2013 + int(9 * clamp((t - K('n043', 'nine', -.3)) / (L1('n043') - K('n043', 'nine', -.3) - .2)))
-    calendar_page(c, 1360, 500, 3, mon='SEPTEMBER', day=str(yr), dow='WAITING')
+    cal_fit(c, 1360, 500, 3, 'SEPTEMBER', str(yr), 'WAITING')
     if t >= K('n043', 'nine'): WG.tag(c, '9 YEARS', 1360, 860, ku(t, K('n043', 'nine'), .4), rot=4, size=46)
 
+def cal_fit(c, x, y, rot, mon, day, dow):
+    """calendar_page with every word fitted inside the card (SEPTEMBER and a 4-digit year were wider than the page)."""
+    f = lambda txt, size, font, maxw: min(size, size * maxw / max(1, skia.Font(font, size).measureText(txt)))
+    card(c, x, y, 360, 420, rot); c.drawRect(skia.Rect(0, 0, 360, 110), P(CORAL)); T(c, mon, 180, 76, f(mon, 52, F_TITLE, 300), '#FFFFFF', F_TITLE, 'center')
+    for hx_ in (90, 270): c.drawCircle(hx_, -4, 14, P(GREY))
+    T(c, day, 180, 305, f(day, 160, F_TITLE, 290), INK, F_TITLE, 'center'); T(c, dow, 180, 390, 40, GREY, F_LABEL, 'center'); c.restore()
+
 # n044-n045 the forum post, ninety videos
-T44 = K('n044', dt=-.1); FSCR = (150, 70, 1770, 980)
+T44 = K('n044', dt=-.1); FSCR = (190, 130, 1730, 950)
 def _forum(c, t, t_tiles, z=1.0):
     c.save(); zoom_c(c, z); monitor(c, FSCR, t); forum(c, FSCR, t, t0=t_tiles, title='GTA 6 footage  -  90 videos'); c.restore()
 @shot('E2 forum post', T44, trans='cut', beats=(T44,) + B('n044', 'September', 'fan', 'new'))
@@ -199,7 +205,7 @@ T45 = K('n045', dt=-.1)
 def e2_ninety(c, t):
     _forum(c, t, K('n045', 'Ninety', -.3), 1.0 - .08 * ku(t, T45, 3))
     if t >= K('n045', 'Unfinished'): WG.tag(c, 'UNFINISHED', 480, 900, ku(t, K('n045', 'Unfinished'), .3), rot=-4, size=44)
-    if t >= K('n045', 'Never'): WG.tag(c, 'NEVER MEANT TO BE SEEN', 1360, 900, ku(t, K('n045', 'Never'), .3), rot=3, size=40)
+    if t >= K('n045', 'Never'): WG.tag(c, 'NEVER MEANT TO BE SEEN', 1000, 905, ku(t, K('n045', 'Never'), .3), rot=3, size=40)
 
 # n046 three tiles: diner, the woman lead, the Miami-like city
 T46 = K('n046', dt=-.1)
@@ -207,7 +213,7 @@ T46 = K('n046', dt=-.1)
 def e2_clips(c, t):
     g(c, 0, 0, W, H, '#121826', '#0B1230')
     for i, (w, kind, x, r) in enumerate((('diner', 'diner', 420, -3), ('woman', 'lead', 960, 2), ('Miami', 'city', 1500, -2))):
-        ti = K('n046', w, -.25)
+        ti = T46 if i == 0 else K('n046', w, -.25)                          # the first clip is there from the first frame
         if t < ti: continue
         k_ = pop_k2(t, ti); c.save(); c.translate(x, 470); c.scale(k_, k_); clip_thumb(c, 0, 0, 500, kind, r, t); c.restore()
         lab = {'diner': 'A DINER ROBBERY', 'lead': 'A WOMAN IN THE LEAD', 'city': 'A MIAMI-LIKE CITY'}[kind]
@@ -217,7 +223,7 @@ def e2_clips(c, t):
 T47 = K('n047', dt=-.1)
 @shot('E2 signed', T47, trans='cut', beats=(T47,) + B('n047', 'Signed', 'teapotuberhacker'))
 def e2_signed(c, t):
-    c.save(); z = 1.0 + 1.4 * ku(t, T47, .5); zoom_c(c, z, 300, 290); monitor(c, FSCR, t); forum(c, FSCR, t, t0=-10, title='GTA 6 footage  -  90 videos'); c.restore()
+    c.save(); z = 1.0 + 1.4 * ku(t, T47, .5); zoom_c(c, z, 300, 200); monitor(c, FSCR, t); forum(c, FSCR, t, t0=-10, title='GTA 6 footage  -  90 videos'); c.restore()
     if t >= K('n047', 'teapotuberhacker', -.2):
         k_ = pop_k2(t, K('n047', 'teapotuberhacker', -.2)); c.save(); c.translate(960, 560); c.scale(k_, k_)
         rrect(c, -560, -110, 560, 110, 24, fp('#1B2130')); rrect(c, -560, -110, 560, 110, 24, kit.ink(4, GOLD))
@@ -280,14 +286,15 @@ def e2_stock(c, t):
     if t >= K('n050', '6%', -.1):
         lx, ly = pts[-1]; c.drawCircle(lx, ly, 14, fp(ORANGE)); WG.tag(c, '-6% BEFORE THE BELL', lx - 260, ly + 80, ku(t, K('n050', '6%', -.1), .4), rot=-4, size=40, color=ORANGE)
     dtag(c, t, K('n050', 'Monday'), 'MONDAY, SEPT 19')
-    contact(c, 1640, 1040, 90); kit.draw_char(c, 1640, 1040, .8, TRADER, face=-.3, eyes='wide' if dr > .3 else 'dot', mouth='o' if dr > .3 else 'flat',
+    g(c, 0, 900, W, H, '#232A4E', '#161B38'); c.drawLine(0, 900, W, 900, kit.ink(3, '#2E3770'))   # a floor: he no longer floats
+    contact(c, 1640, 960, 90); kit.draw_char(c, 1640, 960, .74, TRADER, face=-.3, eyes='wide' if dr > .3 else 'dot', mouth='o' if dr > .3 else 'flat',
                                                arms=('facepalm', 'facepalm') if dr > .3 else ('hold', 'down'), brow=.3 * dr)
 
 # n051 Rockstar's statement
 T51 = K('n051', dt=-.1)
 @shot('E2 statement', T51, trans='cut', beats=(T51,) + B('n051', 'Rockstar', 'extremely', 'work'))
 def e2_statement(c, t):
-    c.save(); zoom_c(c, 1 + .06 * ku(t, T51, 3)); ST.bg(c, 'cork', t)
+    c.save(); zoom_c(c, .84 + .03 * ku(t, T51, 3), 960, 300); ST.bg(c, 'cork', t)   # zoomed out: the board's bottom cards sat under the captions
     k_ = pop_k2(t, T51 + .05); c.save(); c.translate(960, 560); c.scale(k_, k_); card(c, 0, 0, 900, 600, -2)
     FG.rockstar_logo(c, 120, 110, .8); T(c, 'A MESSAGE FROM ROCKSTAR GAMES', 220, 120, 34, INK, F_TITLE)
     T(c, '"We are extremely', 90, 260, 52, INK, TYPE_FONT); T(c, 'disappointed..."', 90, 330, 52, INK, TYPE_FONT)
@@ -301,7 +308,7 @@ def e2_statement(c, t):
 T52 = K('n052', dt=-.1)
 @shot('E2 arrest 17', T52, trans='whip', beats=(T52,) + B('n052', 'Four', 'police', 'arrest', 'Oxfordshire'))
 def e2_arrest(c, t):
-    cam = cam_lerp(t, [(T52, dict(x=-200, y=-200, zoom=1.0)), (L1('n052') + .2, dict(x=-260, y=60, zoom=1.35))])
+    cam = cam_lerp(t, [(T52, dict(x=-200, y=-200, zoom=1.0)), (L1('n052') + .2, dict(x=-260, y=170, zoom=1.3))])
     on = ku(t, K('n052', 'police', -.2), .3); wk = clamp((t - K('n052', 'arrest', -.2)) / 2.0)
     def act(k):
         if t < K('n052', 'arrest', -.3): return
@@ -318,7 +325,7 @@ T53 = K('n053', dt=-.1)
 @shot('E2 charges', T53, trans='cut', beats=(T53,) + B('n053', 'charged', 'bail', 'computer'))
 def e2_charges(c, t):
     desk_top(c, t, .7); c.save(); zoom_c(c, 1 + .06 * ku(t, T53, 3)); sl = ku(t, T53, .35)
-    c.save(); c.translate(0, 700 * (1 - sl)); card(c, 960, 560, 860, 820, -2)
+    c.save(); c.translate(0, 700 * (1 - sl)); card(c, 960, 510, 860, 700, -2)
     T(c, 'CHARGE SHEET', 430, 110, 56, INK, F_TITLE, 'center'); T(c, 'THAMES VALLEY POLICE', 430, 160, 28, GREY, F_LABEL, 'center')
     c.drawLine(60, 200, 800, 200, kit.ink(3, INK))
     for i, (w, s) in enumerate((('bail', 'BREACH OF BAIL  x2'), ('computer', 'COMPUTER MISUSE  x2'))):
@@ -379,7 +386,7 @@ def big_screen(c, t, on, views=0, frame_=None):
     glow(c, 960, 520, 1100, '#FF9A5A', int(50 * on)); g(c, x0 - 20, y0 - 20, x1 + 20, y1 + 20, '#16181E', '#0B0C10', r=12)
     if on > 0:
         c.save(); c.clipRect(skia.Rect(x0, y0, x1, y1)); c.saveLayerAlpha(None, int(255 * on)); FG.cover_art(c, x0, y0, x1, y1)
-        FG.gta6_logo(c, 960, 480, 1.3); c.restore(); c.restore()
+        c.restore(); c.restore()
     if views: WG.counter(c, 0, 0, 0, views, 1.0, unit='', size=70, suffix=' VIEWS', panel=True, box=(x0 + 300, y1 - 150, x1 - 300, y1 - 30))
 @shot('E2 trailer', T56, trans='whip', beats=(T56,) + B('n056', 'December', 'trailer'))
 def e2_trailer(c, t):
@@ -399,8 +406,8 @@ def e2_tleak(c, t):
     for i in range(12): a = i / 12 * 2 * math.pi; c.drawLine(x + math.sin(a) * r * .8, y - math.cos(a) * r * .8, x + math.sin(a) * r * .9, y - math.cos(a) * r * .9, kit.ink(6, '#1A1C22'))
     a = hr / 12 * 2 * math.pi; c.drawLine(x, y, x + math.sin(a) * r * .5, y - math.cos(a) * r * .5, kit.ink(12, '#1A1C22')); c.drawLine(x, y, x, y - r * .75, kit.ink(7, '#1A1C22'))
     if t >= K('n057', 'post', -.1):
-        k2 = pop_k2(t, K('n057', 'post', -.1)); c.save(); c.translate(1360, 800); c.scale(k2, k2); card(c, 0, 0, 440, 170, -3)
-        FG.rockstar_logo(c, 70, 85, .45); T(c, 'POSTED EARLY', 260, 100, 44, RED, F_TITLE, 'center'); c.restore(); c.restore()
+        k2 = pop_k2(t, K('n057', 'post', -.1)); c.save(); c.translate(1100, 800); c.scale(k2, k2); card(c, 0, 0, 520, 170, -3)
+        FG.rockstar_logo(c, 62, 85, .5); T(c, 'POSTED EARLY', 320, 100, 40, RED, F_TITLE, 'center'); c.restore(); c.restore()
     if t >= K('n057', 'night'): WG.tag(c, 'THE NIGHT BEFORE', 1360, 120, ku(t, K('n057', 'night'), .4), rot=-3, size=40)
 
 # n058 ninety million views
@@ -424,10 +431,10 @@ def crown(c, t, cam, judge_kw=None, dock=True, lives=None):
 T59 = K('n059', dt=-.1)
 @shot('E2 sentencing court', T59, trans='cut', beats=(T59,) + B('n059', 'Two', 'court', 'sentenced'))
 def e2_court(c, t):
-    cam = cam_lerp(t, [(T59, dict(x=0, y=-120, zoom=1.0)), (L1('n059') + .3, dict(x=0, y=-60, zoom=1.3))])
+    cam = cam_lerp(t, [(T59, dict(x=200, y=-120, zoom=1.0)), (L1('n059') + .3, dict(x=270, y=-70, zoom=1.12))])
     crown(c, t, cam)
     if t >= K('n059', 'Two'): WG.tag(c, '2 WEEKS LATER', 360, 140, ku(t, K('n059', 'Two'), .4), rot=-4, size=40)
-    if t >= K('n059', 'sentenced'): WG.tag(c, 'SENTENCING HEARING', 960, 940, ku(t, K('n059', 'sentenced'), .4), rot=2, size=40)
+    if t >= K('n059', 'sentenced'): WG.tag(c, 'SENTENCING HEARING', 760, 900, ku(t, K('n059', 'sentenced'), .4), rot=2, size=40)
 T60 = K('n060', dt=-.1)
 @shot('E2 unfit + jury', T60, trans='cut', beats=(T60,) + B('n060', 'doctors', 'fit', 'jury', 'yes'))
 def e2_jury(c, t):
@@ -445,7 +452,7 @@ def e2_jury(c, t):
             for i in range(12):
                 x, y = 20 + (i % 6) * 58, 780 - (i // 6) * 40; up = i == 2 and t >= K('n060', 'yes', -.5)
                 sil(k, x, y - 40 * ku(t, K('n060', 'yes', -.5), .3) * up, 190, seed=i, a=235)
-        CROWN.frame(c, t, cam, actors=jurors)
+        CROWN_J.frame(c, t, cam, actors=jurors)
         if t >= K('n060', 'yes', -.2):
             k_ = pop_k2(t, K('n060', 'yes', -.2)); c.save(); c.translate(1300, 520); c.scale(k_, k_); card(c, 0, 0, 480, 280, 3)
             T(c, 'DID HE DO IT?', 240, 90, 40, INK, TYPE_FONT, 'center'); T(c, 'PROVED', 240, 200, 80, RED, F_TITLE, 'center'); c.restore(); c.restore()
@@ -464,21 +471,22 @@ def e2_twelve(c, t):
 T62 = K('n062', dt=-.1)
 @shot('E2 defense trailer', T62, trans='cut', beats=(T62,) + B('n062', 'side', 'trailer', 'Look', 'harm'))
 def e2_defense(c, t):
-    cam = cam_lerp(t, [(T62, dict(x=300, y=60, zoom=1.35)), (L1('n062') + .3, dict(x=200, y=40, zoom=1.25))])
+    cam = cam_lerp(t, [(T62, dict(x=300, y=-60, zoom=1.35)), (L1('n062') + .3, dict(x=200, y=-70, zoom=1.25))])
     roll = ku(t, K('n062', 'trailer', -.4), .8)
     crown(c, t, cam, judge_kw=dict(eyes='half', brow=-.1), lives={'back': lambda k, tt: None})
-    sx, sy = to_screen(1500 - 500 * roll, 1000, cam, 1.0); c.save(); c.translate(sx, sy); c.scale(1.35, 1.35); trailer_cart(c, 0, 0, 300, 90000000, t); c.restore()
+    sx, sy = to_screen(2400 - 1400 * roll, 1000, dict(cam, y=cam['y'] + 120), 1.0); c.save()   # cart stays where it was on screen
+    c.translate(sx, sy); c.scale(1.35, 1.35); trailer_cart(c, 0, 0, 300, 90000000, t); c.restore()
     if t >= K('n062', 'side'): WG.tag(c, 'HIS LAWYERS', 360, 150, ku(t, K('n062', 'side'), .4), rot=-4, size=40)
     typed(c, 'WHERE\'S THE HARM?', t, K('n062', 'harm', -.2), .6, y=110, size=56)
 T63 = K('n063', dt=-.1)
 @shot('E2 leak defense', T63, trans='cut', beats=(T63,) + B('n063', 'leak', 'defense'))
 def e2_leakdef(c, t):
     c.save(); zoom_c(c, 1.0 + .12 * ku(t, T63, 2)); g(c, 0, 0, W, H, '#C99A62', '#8A5E34'); trailer_cart(c, 960, 1000, 620, 90000000, t); c.restore()
-    typed(c, 'THE LEAK BECAME HIS DEFENSE.', t, K('n063', 'leak', -.2), .9, y=120, size=60, gold_words=('DEFENSE.',))
+    typed(c, 'THE LEAK BECAME HIS DEFENSE.', t, K('n063', 'leak', -.2), .9, y=90, size=56, gold_words=('DEFENSE.',))
 T64 = K('n064', dt=-.1)
 @shot('E2 judge rejects', T64, trans='cut', beats=(T64,) + B('n064', 'doesn', 'Real', 'hurt'))
 def e2_reject(c, t):
-    cam = cam_lerp(t, [(T64, dict(x=0, y=-140, zoom=1.9)), (L1('n064') + .3, dict(x=0, y=-120, zoom=2.0))])
+    cam = cam_lerp(t, [(T64, dict(x=0, y=-210, zoom=1.85)), (L1('n064') + .3, dict(x=0, y=-190, zoom=1.95))])
     sh = math.sin((t - K('n064', 'doesn')) * 12) * .5 if K('n064', 'doesn') <= t < K('n064', 'doesn') + 1.2 else 0
     crown(c, t, cam, judge_kw=dict(face=sh, eyes='half', mouth='frown', brow=-.3, arms=('push', 'down') if t >= K('n064', 'Real', -.2) else ('down', 'down')))
     if t >= K('n064', 'hurt', -.2): WG.tag(c, 'REAL PEOPLE GOT HURT', 960, 940, ku(t, K('n064', 'hurt', -.2), .4), rot=-2, size=44)
@@ -491,7 +499,7 @@ def gauge(c, x, y, r, v):
     T(c, 'RISK TO THE PUBLIC', cx, r * .3, r * .16, INK, F_TITLE, 'center'); T(c, 'HIGH' if v > .7 else '', cx, cy + r * .4, r * .22, RED, F_TITLE, 'center'); c.restore()
 @shot('E2 high risk', T65, trans='cut', beats=(T65,) + B('n065', 'skills', 'drive', 'high'))
 def e2_risk(c, t):
-    cam = cam_lerp(t, [(T65, dict(x=-160, y=-120, zoom=1.35)), (L1('n065') + .3, dict(x=-60, y=-60, zoom=1.7))]); tap = t >= K('n065', 'skills', -.1) and int((t - K('n065', 'skills', -.1)) * 3) % 2 == 0
+    cam = cam_lerp(t, [(T65, dict(x=-60, y=-100, zoom=1.5)), (L1('n065') + .3, dict(x=-60, y=-60, zoom=1.7))]); tap = t >= K('n065', 'skills', -.1) and int((t - K('n065', 'skills', -.1)) * 3) % 2 == 0
     crown(c, t, cam, judge_kw=dict(face=-.3, eyes='half', mouth='flat', brow=-.2, arms=('point', 'down') if tap else ('hold', 'down')))
     k_ = pop_k2(t, K('n065', 'skills', -.2)); c.save(); c.translate(1500, 600); c.scale(k_, k_); gauge(c, 0, 0, 230, .15 + .8 * ku(t, K('n065', 'high', -.3), .6)); c.restore()
 T66 = K('n066', dt=-.1)
@@ -508,7 +516,7 @@ def e2_asap(c, t):
 T67 = K('n067', dt=-.1)
 @shot('E2 partner', T67, trans='whip', beats=(T67,) + B('n067', 'partner', 'named', '18-month'))
 def e2_partner(c, t):
-    wk = clamp((t - T67) / 3.5); cam = dict(x=0, y=200, zoom=2.2)
+    wk = clamp((t - T67) / 3.5); cam = dict(x=0, y=120, zoom=1.7)   # the coat of arms stays in frame
     def act(k):
         x = 900 + 300 * wk; contact(k, x, 790, 20); kit.draw_char(k, x, 790, .22, CAST['customer'], legs=walk_legs(t), face=.4, eyes='dot', mouth='flat', rim=RIM_WARM)
     COURT.frame(c, t, cam, actors=act)
@@ -538,7 +546,7 @@ def e2_hosp(c, t):
     def act(k):
         det(k, t, 640, 1000, 1.0, ['n069'], 'thinking' if t < K('n069', 'end', -.4) else 'suspicious', arms=('hold', 'point'), rim='#EAF6FF')
         if t >= K('n069', 'end', -.3):
-            k.save(); k.translate(760, 620); k.rotate(-8); card(k, 0, 0, 220, 150, 0, kind='lined'); T(k, 'NO END', 30, 70, 34, RED, TYPE_FONT); T(k, 'DATE', 30, 116, 34, RED, TYPE_FONT); k.restore(); k.restore()
+            k.save(); k.translate(1120, 560); k.rotate(-8); card(k, 0, 0, 220, 150, 0, kind='lined'); T(k, 'NO END', 30, 70, 34, RED, TYPE_FONT); T(k, 'DATE', 30, 116, 34, RED, TYPE_FONT); k.restore(); k.restore()
     HOSPITAL.frame(c, t, cam, actors=act)
     if t >= K('n069', 'secure'): WG.tag(c, 'SECURE HOSPITAL', 1250, 220, ku(t, K('n069', 'secure'), .4), rot=3, size=42)
     if t >= K('n069', 'prison'): WG.tag(c, 'NOT PRISON', 1300, 900, ku(t, K('n069', 'prison'), .4), rot=-3, size=40)

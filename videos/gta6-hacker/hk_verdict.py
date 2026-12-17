@@ -19,7 +19,7 @@ T111 = K('n111', dt=-.15)
 def v_who(c, t):
     big_board(c, t, bcam(t, [(T111, (1600, 800, 1.35)), (L1('n111') + .3, (1600, 900, 1.02))]), vstate(),
               actors=lambda k: mag(k, t, 1580, 1060, .9, ['n111'], 'suspicious', K('n111', 'paid', -.3)))
-    typed(c, 'WHO REALLY PAID?', t, K('n111', 'who', -.1), .5, y=110, size=64, gold_words=('PAID?',))
+    typed(c, 'WHO REALLY PAID?', t, K('n111', 'who', -.1), .5, y=72, size=58, gold_words=('PAID?',))
 
 # n112 the ransoms: the empty envelope, crossed out
 T112 = K('n112', dt=-.1)
@@ -61,7 +61,7 @@ T116 = K('n116', dt=-.1)
 def v_four(c, t):
     st = vstate(stick=pop_k2(t, K('n116', 'paid', -.2)), s_stick=ku(t, T116, .6))
     big_board(c, t, bcam(t, [(T116, (700, 650, 1.7)), (L1('n116') + .3, (560, 620, 1.95))]), st)
-    typed(c, 'FOUR YEARS OF HIS LIFE', t, K('n116', 'four', -.1), .6, y=110, size=60, gold_words=('FOUR', 'YEARS'))
+    typed(c, 'FOUR YEARS OF HIS LIFE', t, K('n116', 'four', -.1), .6, y=72, size=56, gold_words=('FOUR', 'YEARS'))
 
 # n117 the $14M bitcoin chest: still just a claim (callback n022)
 T117 = K('n117', dt=-.1)
@@ -76,7 +76,7 @@ def v_chest(c, t):
 T118 = K('n118', dt=-.1)
 @shot('V 3.79 billion', T118, trans='cut', beats=(T118,) + B('n118', '$3.79', 'one'))
 def v_money(c, t):
-    st = vstate(money=1.8 * pop_k2(t, K('n118', '$3.79', -.3)), s_money=ku(t, K('n118', '$3.79'), .6), stick=1, s_stick=1, mini=1, s_mini=1, chest=1, chest_fill=0, chest_lid=1, s_chest=1, r=1, s_r=1, s_ph=1, s_cd=1, env_x=1)
+    st = vstate(cost=0, money=1.8 * pop_k2(t, K('n118', '$3.79', -.3)), s_money=ku(t, K('n118', '$3.79'), .6), stick=1, s_stick=1, mini=1, s_mini=1, chest=1, chest_fill=0, chest_lid=1, s_chest=1, r=1, s_r=1, s_ph=1, s_cd=1, env_x=1)
     big_board(c, t, bcam(t, [(T118, (1600, 400, 1.8)), (K('n118', 'one'), (1600, 500, 1.35)), (L1('n118') + .3, (1600, 560, 1.25))]), st)
     if t >= K('n118', 'one'): WG.tag(c, 'IN ONE DAY', 1500, 140, ku(t, K('n118', 'one'), .4), rot=4, size=48)
 
@@ -85,7 +85,7 @@ T119 = K('n119', dt=-.1)
 @shot('V two minutes', T119, trans='cut', beats=(T119,) + B('n119', 'pace', '$5', 'two'))
 def v_watch(c, t):
     ts = K('n119', 'pace', -.1); secs = 114 * ease(clamp((t - ts) / max(K('n119', 'two') - ts, .5)))
-    st = vstate(watch=.8 * pop_k2(t, T119), secs=secs, s_watch=ku(t, T119, .6), money=1, s_money=1, env_x=1)
+    st = vstate(watch=.8 * pop_k2(t, T119), secs=secs, s_watch=ku(t, T119, .6), money=0, env_x=1)   # the big photo covered the cost sheet the watch sits on
     big_board(c, t, bcam(t, [(T119, (1750, 700, 1.4)), (L1('n119') + .3, (1760, 760, 1.5))]), st)
     if t >= K('n119', 'two', -.1): WG.tag(c, 'UNDER 2 MINUTES', 1340, 560, ku(t, K('n119', 'two', -.1), .4), rot=4, size=50)
 

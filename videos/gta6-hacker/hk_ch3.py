@@ -12,7 +12,7 @@ import office25d as OF
 BW, BH = 3200, 1800
 SPOT = {'hotel': (420, 420), 'forum': (900, 380), 'cost': (1500, 520), 'court': (2750, 430), 'env': (1600, 1050),
         'bills': (2150, 520), 'phones': (2250, 1120), 'cards': (2820, 1060), 'mini': (900, 1330), 'chest': (420, 1250),
-        'money': (1600, 230), 'watch': (1960, 830), 'stick': (560, 760), 'r': (1180, 980)}
+        'money': (1600, 330), 'watch': (1960, 830), 'stick': (560, 760), 'r': (1180, 980)}
 def board_cam(c, cx, cy, z):
     hw, hh = BW / (2 * z), H * BW / (2 * z * W)                    # keep the view on the cork (never past its edge)
     cx = min(max(cx, hw - 40), BW - hw + 40) if hw * 2 < BW + 80 else BW / 2; cy = min(max(cy, hh - 40), BH - hh + 40) if hh * 2 < BH + 80 else BH / 2
@@ -44,7 +44,30 @@ def _stick_pic(c, w, h):
     c.translate(14, 14); g(c, 0, 0, w, h, '#16181E', '#0B0C10'); rrect(c, w * .2, h * .4, w * .8, h * .6, 10, fp('#3A3E48')); c.drawCircle(w * .72, h * .5, 6, fp('#BFE4FF'))
 def _money_pic(c, w, h):
     c.translate(14, 14); FG.cover_art(c, 0, 0, w, h)
+STRINGS = (('hotel', 'forum', 's12'), ('forum', 'cost', 's23'), ('cost', 'court', 's34'), ('cost', 'r', 's_r'), ('bills', 'phones', 's_ph'), ('bills', 'cards', 's_cd'),
+                      ('env', 'mini', 's_mini'), ('env', 'stick', 's_stick'), ('env', 'chest', 's_chest'), ('env', 'money', 's_money'), ('cost', 'watch', 's_watch'))
+ITEM_KEYS = ('hotel', 'forum', 'stick', 'cost', 'cards', 'bills', 'phones', 'court', 'mini', 'chest', 'money', 'env', 'r', 'watch')
+HALF = dict(hotel=(150, 180), forum=(170, 160), stick=(130, 130), cost=(210, 260), cards=(210, 200), bills=(210, 200), phones=(210, 200), court=(190, 230),
+            mini=(450, 150), chest=(230, 260), money=(210, 160), env=(210, 140), r=(110, 110), watch=(220, 220))
+def _vis(c, key, v):
+    """0..1: how much of the item's card is inside the screen (with a 24 px margin). Cards that are cut by the edge fade out, so no text is ever shown sliced."""
+    (x, y), (hw, hh) = SPOT[key], HALF[key]; k = max(1.0, v)
+    r = c.getTotalMatrix().mapRect(skia.Rect(x - hw * k, y - hh * k, x + hw * k, y + hh * k)); ar = max(1.0, r.width() * r.height())
+    L, T, R, B = max(r.left(), 40), max(r.top(), 40), min(r.right(), W - 40), min(r.bottom(), H - 40)
+    f = max(0, R - L) * max(0, B - T) / ar
+    return clamp((f - .9) / .08)   # a card cut by the edge fades away completely, never shown sliced (QA 13 Dec v4)
 def board_items(c, t, st):
+    """Strings behind, then every shown item on its own layer: items cut by the screen edge fade out (QA 13 Dec: text sliced at the edges)."""
+    for a, b, key in STRINGS: string(c, a, b, st.get(key, 0))
+    for key in ITEM_KEYS:
+        if st.get(key, 0) <= 0: continue
+        al = _vis(c, key, st[key])
+        if al <= .02: continue
+        sub = {k: v for k, v in st.items() if k not in ITEM_KEYS or k == key}
+        if al < .99: c.saveLayerAlpha(None, int(255 * al))
+        _items_raw(c, t, sub)
+        if al < .99: c.restore()
+def _items_raw(c, t, st):
     """st = {item: 0..1 shown} -> draws every pinned item that is shown."""
     if st.get('hotel', 0) > 0: pinned(c, 'hotel', lambda k: photo(k, 300, 330, _hotel_pic, 'EXHIBIT 1'), -4, st['hotel'])
     if st.get('forum', 0) > 0: pinned(c, 'forum', lambda k: photo(k, 340, 300, _forum_pic, 'EXHIBIT 2'), 3, st['forum'])
@@ -65,9 +88,6 @@ def board_items(c, t, st):
         if st.get('env_x', 0) > 0: u = st['env_x']; c.drawLine(x - 230, y - 140, x - 230 + 460 * u, y - 140 + 280 * u, kit.ink(16, RED)); c.drawLine(x + 230, y - 140, x + 230 - 460 * u, y - 140 + 280 * u, kit.ink(16, RED))
     if st.get('r', 0) > 0: c.save(); c.translate(*SPOT['r']); c.scale(st['r'], st['r']); g(c, -110, -110, 110, 110, '#1A1C22', '#0B0C10', r=20); FG.rockstar_logo(c, 0, 0, 1.0); c.restore()
     if st.get('watch', 0) > 0: c.save(); c.translate(*SPOT['watch']); c.scale(st['watch'], st['watch']); stopwatch(c, 0, 0, 220, st.get('secs', 0)); c.restore()
-    for a, b, key in (('hotel', 'forum', 's12'), ('forum', 'cost', 's23'), ('cost', 'court', 's34'), ('cost', 'r', 's_r'), ('bills', 'phones', 's_ph'), ('bills', 'cards', 's_cd'),
-                      ('env', 'mini', 's_mini'), ('env', 'stick', 's_stick'), ('env', 'chest', 's_chest'), ('env', 'money', 's_money'), ('cost', 'watch', 's_watch')):
-        string(c, a, b, st.get(key, 0))
 def big_board(c, t, cam, st, actors=None):
     c.save(); board_cam(c, *cam)
     if 'img' not in _CORK:
@@ -86,7 +106,7 @@ def e3_cost(c, t):
     st = dict(hotel=1, forum=1, s12=1, cost=1, cost_v=v)
     big_board(c, t, bcam(t, [(T70, (1500, 700, 1.3)), (K('n071', 'Rockstar', -.2), (1500, 560, 2.2)), (L1('n071'), (1560, 600, 2.0))]), st)
     if t >= K('n071', 'million'): WG.tag(c, 'ROCKSTAR SAYS', 520, 900, ku(t, K('n071', 'million'), .4), rot=-4, size=42)
-    if t >= K('n071', 'hours', -.2): c.save(); c.translate(0, 300 * (1 - ku(t, K('n071', 'hours', -.2), .4))); time_cards(c, 1450, 820, 300, 6, 1.0); c.restore(); WG.tag(c, 'THOUSANDS OF HOURS', 1450, 1000, ku(t, K('n071', 'hours'), .4), rot=3, size=36)
+    if t >= K('n071', 'hours', -.2): c.save(); c.translate(0, 300 * (1 - ku(t, K('n071', 'hours', -.2), .4))); time_cards(c, 1450, 700, 300, 6, 1.0); c.restore(); WG.tag(c, 'THOUSANDS OF HOURS', 1450, 880, ku(t, K('n071', 'hours'), .4), rot=3, size=36)
 
 # n072-n073 one clip with a price tag; a new car next to it
 T72 = K('n072', dt=-.1)
@@ -129,10 +149,10 @@ def judge_sheet(c, x, y, w, v, rot=-3):
     bars(c, w * .08, h * .28, w * .9, 3, 10, seed=5); T(c, 'LOSS', w * .08, h * .64, w * .07, INK, F_TITLE); T(c, '$' + f'{int(v):,}', w * .92, h * .645, w * .085, ORANGE, F_TITLE, 'right'); c.restore()
 @shot('E3 judge number', T74, trans='cut', beats=(T74,) + B('n074', 'judge', 'smaller', '$1.5'))
 def e3_judge(c, t):
-    desk_top(c, t); c.save(); zoom_c(c, 1.0 + .12 * ku(t, T74, 3)); cost_sheet(c, 700, 540, 560, -3, 5e6, -1)
+    desk_top(c, t); c.save(); zoom_c(c, 1.0 + .12 * ku(t, T74, 3)); cost_sheet(c, 600, 540, 520, -3, 5e6, -1)
     v = 1.5e6 * ease_out(clamp((t - K('n074', '$1.5', -.4)) / .9)) if t > K('n074', '$1.5', -.4) else 0
-    sl = ku(t, K('n074', 'judge', -.3), .4); judge_sheet(c, 1200 + 700 * (1 - sl), 560, 560, v, 4); c.restore()
-    if t >= K('n074', '$1.5'): WG.tag(c, 'THE JUDGE', 1200, 960, ku(t, K('n074', '$1.5'), .4), rot=3, size=42)
+    sl = ku(t, K('n074', 'judge', -.3), .4); judge_sheet(c, 1290 + 700 * (1 - sl), 560, 520, v, 4); c.restore()
+    if t >= K('n074', '$1.5'): WG.tag(c, 'THE JUDGE', 1290, 960, ku(t, K('n074', '$1.5'), .4), rot=3, size=42)
 T75 = K('n075', dt=-.1)
 @shot('E3 per clip judge', T75, trans='cut', beats=(T75,) + B('n075', 'Even', '$16,700', 'clip'))
 def e3_clip2(c, t):
@@ -147,10 +167,10 @@ T76 = K('n076', dt=-.1)
 def e3_millions(c, t):
     desk_top(c, t); cost_sheet(c, 620, 500, 480, -3, 5e6, -1); judge_sheet(c, 1300, 500, 480, 1.5e6, 3)
     if t >= K('n076', 'wider', -.2):
-        k_ = pop_k2(t, K('n076', 'wider', -.2)); c.save(); c.translate(960, 930); c.scale(k_, k_); card(c, 0, 0, 560, 120, -1); T(c, '+ WIDER DAMAGE TO THE BUSINESS', 280, 74, 30, INK, TYPE_FONT, 'center'); c.restore(); c.restore()
+        k_ = pop_k2(t, K('n076', 'wider', -.2)); c.save(); c.translate(960, 850); c.scale(k_, k_); card(c, 0, 0, 560, 120, -1); T(c, '+ WIDER DAMAGE TO THE BUSINESS', 280, 74, 30, INK, TYPE_FONT, 'center'); c.restore(); c.restore()
     if t >= K('n076', 'millions', -.3):
         u = ku(t, K('n076', 'millions', -.3), .4); c.drawPath(path([(380, 130), (380, 90), (1540, 90), (1540, 130)]), kit.ink(12, GOLD)); c.drawLine(960, 90, 960, 90 - 40 * u, kit.ink(12, GOLD))
-        WG.tag(c, 'MILLIONS', 960, 60, u, rot=0, size=52, color=NAVY)
+        WG.tag(c, 'MILLIONS', 960, 120, u, rot=0, size=52, color=NAVY)
 
 # n077-n081 the other bills on the board
 T77 = K('n077', dt=-.1)
@@ -171,7 +191,7 @@ def e3_revolut(c, t):
     big_board(c, t, bcam(t, [(T79, (2700, 1050, 2.3)), (L1('n079'), (2700, 1080, 2.5))]), _bills_state(t, 'revolut'))
     n = int(8 * clamp((t - K('n079', 'thousands', -.2)) / .8))
     for i in range(n):                                                          # customer cards fan out of the Revolut card
-        a = -60 + i * 17; x, y = 960 + math.cos(math.radians(a - 90)) * 0 + i * 60 - 200, 800 - math.sin(math.radians(i * 20)) * 40
+        a = -60 + i * 17; x, y = 960 + math.cos(math.radians(a - 90)) * 0 + i * 60 - 200, 880 - math.sin(math.radians(i * 20)) * 40
         c.save(); c.translate(x, y); c.rotate(a / 3); g(c, -90, -56, 90, 56, '#2A2D34', '#191C1F', r=10); c.drawCircle(-50, -10, 18, fp('#9AA6B8')); rrect(c, -20, -18, 70, -6, 4, fp('#9AA6B8')); rrect(c, -20, 4, 40, 14, 4, fp('#5A6070')); c.restore()
     if t >= K('n079', 'exposed', -.1): WG.tag(c, 'CUSTOMERS\' DATA EXPOSED', 960, 140, ku(t, K('n079', 'exposed', -.1), .4), rot=-2, size=42)
 T80 = K('n080', dt=-.1)
@@ -218,5 +238,5 @@ def e3_det(c, t):
     st = dict(hotel=1, forum=1, s12=1, cost=1, s23=1, bills=1, phones=1, cards=1, env=pop_k2(t, K('n084', 'ransom', -.3)), court=pop_k2(t, K('n084', 'walk', -.3)))
     def act(k):
         e = 'suspicious' if t < K('n084', 'walk', -.3) else 'thinking'
-        det(k, t, 1250, 1130, .95, ['n084'], e, arms=('hold', 'point') if t < K('n084', 'walk', -.3) else ('hold', 'chin'))
+        det(k, t, 760, 1130, .95, ['n084'], e, arms=('hold', 'point') if t < K('n084', 'walk', -.3) else ('hold', 'chin'))
     big_board(c, t, bcam(t, [(T84, (1500, 600, 1.4)), (K('n084', 'ransom', -.3), (1420, 880, 1.3)), (L1('n084'), (1650, 760, 1.2))]), st, actors=act)

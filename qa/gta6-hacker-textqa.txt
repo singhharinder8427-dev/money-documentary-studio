@@ -1,0 +1,329 @@
+   1.00-   1.00 CUT AT SCREEN EDGE   S1b case file            "THE DIRTY DOLLAR FILES" 1022,295,2072,410 visible 86% x1
+   2.50-   2.50 TEXT OVERLAPS TEXT   S1b case file            "CONFIDENTIAL | THE DIRTY DOLLAR FILES" 398x34 at 396,127 x1
+   2.50-   2.50 TEXT OVERLAPS TEXT   S1b case file            "THE DIRTY DOLLAR FILES | CASE 002" 375x25 at 414,109 x1
+   2.50-   3.50 CLIPPED BY A BOX     S1b case file            "VI" 643,397,900,566 clip [601, 360, 870, 688] visible 88% x10
+   2.50-   3.50 TEXT OVERLAPS TEXT   S1b case file            "VI | GRAND THEFT AUTO" 125x35 at 639,393 x5
+   3.75-   5.25 CLIPPED BY A BOX     S1c counter lands        "VI" 126,419,512,672 clip [64, 364, 467, 856] visible 88% x14
+   3.75-   5.25 TEXT OVERLAPS TEXT   S1c counter lands        "VI | GRAND THEFT AUTO" 187x52 at 122,414 x7
+   5.50-   5.50 CUT AT SCREEN EDGE   S2 court                 "DAY ONE SALES" -72,240,125,278 visible 63% x1
+   5.50-   5.50 CUT AT SCREEN EDGE   S2 court                 "TAKE-TWO" -31,699,131,760 visible 81% x1
+   9.25-   9.25 TEXT OVERLAPS TEXT   S3 sentence              "Six offences - guilty pleas | RELEASED" 370x40 at 549,701 x2
+  13.25-  14.50 TEXT OVERLAPS TEXT   S4 forum                 "VI | GRAND THEFT AUTO" 109x17 at 1487,201 x6
+  14.75-  14.75 TEXT OVERLAPS TEXT   S5 hotel                 "VI | GRAND THEFT AUTO" 92x15 at 1401,256 x1
+  17.75-  17.75 CUT AT SCREEN EDGE   S6 cost sheet            "VI" 1826,198,1941,271 visible 82% x2
+  17.75-  17.75 TOO CLOSE TO EDGE    S6 cost sheet            "DAY ONE" 1841,348,1918,376 x1
+  17.75-  17.75 TOO CLOSE TO EDGE    S6 cost sheet            "GRAND THEFT AUTO" 1835,209,1891,223 x1
+  17.75-  20.50 TINY TEXT            S6 cost sheet            "CODE IN BOX" h=13 x12
+  17.75-  20.50 TINY TEXT            S6 cost sheet            "GRAND THEFT AUTO" h=14 x12
+  18.00-  20.50 CLIPPED BY A BOX     S6 cost sheet            "VI" 153,198,267,271 clip [134, 181, 252, 326] visible 87% x22
+  18.00-  20.50 TEXT OVERLAPS TEXT   S6 cost sheet            "COST OF THE 2022 HACK | Rockstar's estim" 203x18 at 635,228 x11
+  18.00-  20.50 TEXT OVERLAPS TEXT   S6 cost sheet            "VI | GRAND THEFT AUTO" 57x14 at 151,197 x11
+  20.75-  23.00 CLIPPED BY A BOX     S7 follow the money      "VI" 157,198,260,264 clip [140, 183, 246, 314] visible 86% x20
+  20.75-  23.00 TEXT OVERLAPS TEXT   S7 follow the money      "COST OF THE 2022 HACK | Rockstar's estim" 183x17 at 592,225 x10
+  20.75-  23.00 TEXT OVERLAPS TEXT   S7 follow the money      "VI | GRAND THEFT AUTO" 51x13 at 155,197 x10
+  20.75-  23.00 TINY TEXT            S7 follow the money      "CODE IN BOX" h=11 x10
+  20.75-  23.00 TINY TEXT            S7 follow the money      "GRAND THEFT AUTO" h=13 x10
+  23.25-  23.25 CUT AT SCREEN EDGE   E1 street                "THE HOTEL ROOM" 437,1038,1495,1191 visible 27% x1
+  23.25-  23.50 CLIPPED BY A BOX     E1 street                "VI" 153,173,234,225 clip [140, 160, 223, 264] visible 86% x4
+  23.25-  23.50 TEXT OVERLAPS TEXT   E1 street                "COST OF THE 2022 HACK | Rockstar's estim" 144x13 at 495,194 x2
+  23.25-  23.50 TEXT OVERLAPS TEXT   E1 street                "VI | GRAND THEFT AUTO" 40x9 at 152,172 x2
+  23.25-  23.50 TINY TEXT            E1 street                "CODE IN BOX" h=9 x2
+  23.25-  23.50 TINY TEXT            E1 street                "GRAND THEFT AUTO" h=9 x2
+  23.50-  23.50 TEXT OVERLAPS TEXT   E1 street                "ROCKSTAR SAYS | EXHIBIT 1" 217x60 at 377,480 x1
+  26.75-  26.75 CUT AT SCREEN EDGE   E1 bedroom               "THE HOTEL ROOM" 435,-177,1497,10 visible 5% x1
+  32.00-  32.00 CUT AT SCREEN EDGE   E1 giants                "group chat" -125,111,62,158 visible 33% x1
+  42.50-  42.50 CUT AT SCREEN EDGE   E1 phone shop            "CAFE" 575,1030,819,1124 visible 53% x1
+  55.50-  55.50 CUT AT SCREEN EDGE   E1 ransom 4M             "CODE:" -111,351,119,448 visible 52% x1
+  55.50-  55.50 CUT AT SCREEN EDGE   E1 ransom 4M             "YOUR" -105,267,83,361 visible 44% x1
+  55.75-  55.75 TOO CLOSE TO EDGE    E1 ransom 4M             "PAY US" 1620,366,1891,463 x1
+  69.50-  72.50 TEXT OVERLAPS TEXT   E1 gpu note              "UNLOCK THE | CARDS - OR ELSE" 293x32 at 1159,210 x13
+  89.00-  89.00 CUT AT SCREEN EDGE   E1 seven arrests         "HIS DAD, TO THE BBC" -296,894,30,961 visible 9% x1
+  90.75-  90.75 TINY TEXT            E1 seven arrests         "LAPSUS$" h=12 x1
+ 105.00- 105.00 TINY TEXT            E1 hotel rules           "NO LAPTOP" h=13 x1
+ 109.75- 113.25 CUT AT SCREEN EDGE   E2 uber office           "NINETY CLIPS" 542,1054,1435,1205 visible 17% x2
+ 129.50- 129.50 CUT AT SCREEN EDGE   E2 uber bill             "prosecutors say" -90,679,239,739 visible 73% x1
+ 129.50- 129.75 CUT AT SCREEN EDGE   E2 uber bill             "$2.8M+" -224,452,431,664 visible 66% x2
+ 129.75- 129.75 CUT AT SCREEN EDGE   E2 uber bill             "Uber" -120,279,130,397 visible 52% x1
+ 148.25- 148.25 TINY TEXT            E2 24 hours              "OR THE SOURCE CODE LEAKS" h=13 x1
+ 150.50- 150.50 CUT AT SCREEN EDGE   E2 nine years            "2013" 1836,444,2281,646 visible 19% x1
+ 150.50- 150.50 CUT AT SCREEN EDGE   E2 nine years            "SEPTEMBER" 1867,305,2216,390 visible 15% x1
+ 150.75- 151.25 TEXT OVERLAPS TEXT   E2 nine years            "2013 | WAITING" 172x13 at 1172,444 x3
+ 154.50- 154.75 TEXT OVERLAPS TEXT   E2 nine years            "2021 | WAITING" 172x13 at 1172,445 x2
+ 157.25- 157.25 TINY TEXT            E2 forum post            "NEW POST" h=11 x1
+ 161.75- 162.75 TEXT OVERLAPS TEXT   E2 ninety videos         "90 VIDEOS | NEVER MEANT TO BE SEEN" 44x25 at 1392,848 x5
+ 168.00- 169.50 CUT AT SCREEN EDGE   E2 signed                "FORUM" 153,-12,538,111 visible 90% x7
+ 169.75- 169.75 CUT AT SCREEN EDGE   E2 spreads               "FORUM" 115,-88,599,66 visible 43% x1
+ 169.75- 169.75 TINY TEXT            E2 spreads               "00:08" h=10 x1
+ 170.00- 170.75 TINY TEXT            E2 spreads               "00:04" h=10 x4
+ 171.25- 171.75 TINY TEXT            E2 spreads               "00:05" h=10 x7
+ 172.00- 172.75 TINY TEXT            E2 spreads               "00:06" h=11 x44
+ 173.00- 173.50 CUT AT SCREEN EDGE   E2 spreads               "TAKEDOWN" -197,486,38,537 visible 16% x2
+ 173.00- 173.75 TINY TEXT            E2 spreads               "00:07" h=9 x60
+ 173.25- 173.50 TEXT OVERLAPS TEXT   E2 spreads               "00:07 | TAKEDOWN" 19x9 at 216,712 x3
+ 178.25- 178.25 CUT AT SCREEN EDGE   E2 stock drop            "YEARS OF WORK" -199,894,78,961 visible 28% x1
+ 187.50- 187.75 CUT AT SCREEN EDGE   E2 arrest 17             "POLICE" 958,1076,1071,1110 visible 12% x2
+ 187.75- 190.25 TINY TEXT            E2 arrest 17             "POLICE" h=10 x11
+ 188.00- 188.00 TOO CLOSE TO EDGE    E2 arrest 17             "POLICE" 970,1031,1088,1067 x1
+ 190.50- 193.75 TEXT OVERLAPS TEXT   E2 charges               "CHARGE SHEET | THAMES VALLEY POLICE" 271x12 at 686,515 x14
+ 196.75- 200.25 TEXT OVERLAPS TEXT   E2 detective envelope    "RANSOM | EMPTY" 72x10 at 1456,770 x15
+ 200.50- 200.50 TEXT OVERLAPS TEXT   E2 trailer               "RANSOM | EMPTY" 71x10 at 1407,752 x1
+ 200.75- 200.75 CUT AT SCREEN EDGE   E2 trailer               "DEC 5, 2023" 1706,67,1977,146 visible 79% x1
+ 200.75- 205.50 TEXT OVERLAPS TEXT   E2 trailer               "VI | GRAND THEFT AUTO" 448x73 at 788,170 x20
+ 210.25- 214.50 TEXT OVERLAPS TEXT   E2 90M views             "VI | GRAND THEFT AUTO" 387x63 at 701,221 x18
+ 214.75- 214.75 TINY TEXT            E2 sentencing court      "2 WEEKS LATER" h=13 x1
+ 217.25- 220.75 TEXT OVERLAPS TEXT   E2 unfit + jury          "MEDICAL REPORT | DOCTOR A" 132x10 at 486,261 x15
+ 224.25- 224.50 TEXT OVERLAPS TEXT   E2 unfit + jury          "DID HE DO IT? | PROVED" 321x23 at 1155,417 x2
+ 228.00- 231.75 TEXT OVERLAPS TEXT   E2 defense trailer       "VI | GRAND THEFT AUTO" 111x18 at 1209,579 x16
+ 232.00- 233.50 TEXT OVERLAPS TEXT   E2 leak defense          "VI | GRAND THEFT AUTO" 172x28 at 845,231 x7
+ 258.50- 258.50 TINY TEXT            E2 detective hospital    "SECURE HOSPITAL" h=11 x1
+ 260.75- 264.00 TOO CLOSE TO EDGE    E3 cost sheet            "THE PRICE TAG" 512,922,1455,1080 x2
+ 260.75- 268.25 TEXT OVERLAPS TEXT   E3 cost sheet            "COST OF THE 2022 HACK | Rockstar's estim" 125x7 at 884,239 x31
+ 261.00- 261.00 TEXT OVERLAPS TEXT   E3 cost sheet            "EXHIBIT 2 | EXHIBIT 3" 79x33 at 419,371 x1
+ 261.25- 261.25 TOO CLOSE TO EDGE    E3 cost sheet            "EXHIBIT 1" 5,418,126,454 x1
+ 261.25- 263.75 TEXT OVERLAPS TEXT   E3 cost sheet            "$0 | THE PRICE TAG" 79x34 at 1054,428 x11
+ 261.25- 263.75 TEXT OVERLAPS TEXT   E3 cost sheet            "TOTAL | THE PRICE TAG" 126x23 at 802,424 x11
+ 261.50- 261.75 CUT AT SCREEN EDGE   E3 cost sheet            "EXHIBIT 1" -51,424,77,462 visible 60% x2
+ 263.25- 263.75 TEXT OVERLAPS TEXT   E3 cost sheet            "thousands of hours | THE PRICE TAG" 246x10 at 961,415 x3
+ 264.00- 264.00 TEXT OVERLAPS TEXT   E3 cost sheet            "COST OF THE 2022 HACK | THE DIRTY DOLLAR" 412x36 at 829,216 x1
+ 264.00- 264.00 TEXT OVERLAPS TEXT   E3 cost sheet            "Rockstar's estimate | THE DIRTY DOLLAR F" 211x32 at 836,262 x1
+ 267.75- 267.75 CUT AT SCREEN EDGE   E3 cost sheet            "11" 1544,1069,1571,1091 visible 50% x1
+ 267.75- 267.75 TOO CLOSE TO EDGE    E3 cost sheet            "10" 1540,1045,1568,1067 x3
+ 267.75- 267.75 TOO CLOSE TO EDGE    E3 cost sheet            "11" 1554,1041,1581,1062 x2
+ 267.75- 268.25 TEXT OVERLAPS TEXT   E3 cost sheet            "10 | 11" 14x17 at 1540,1045 x17
+ 268.50- 268.50 CUT AT SCREEN EDGE   E3 per clip              "10" -22,828,4,848 visible 15% x2
+ 268.50- 268.50 CUT AT SCREEN EDGE   E3 per clip              "11" -21,756,5,776 visible 19% x3
+ 268.50- 268.50 CUT AT SCREEN EDGE   E3 per clip              "HOURS" -40,699,12,722 visible 23% x1
+ 268.50- 268.50 CUT AT SCREEN EDGE   E3 per clip              "THOUSANDS OF HOURS" -304,967,22,1031 visible 7% x1
+ 268.50- 268.50 TOO CLOSE TO EDGE    E3 per clip              "10" 6,770,33,792 x1
+ 268.50- 268.50 TOO CLOSE TO EDGE    E3 per clip              "11" 3,793,30,816 x1
+ 272.25- 272.25 TINY TEXT            E3 per clip              "PER CLIP  ($5M / 90)" h=11 x1
+ 275.25- 278.50 TEXT OVERLAPS TEXT   E3 judge number          "COST OF THE 2022 HACK | Rockstar's estim" 203x9 at 459,277 x14
+ 275.25- 278.50 TEXT OVERLAPS TEXT   E3 judge number          "THE COURT | the judge's figure" 227x18 at 1444,289 x14
+ 278.75- 282.50 TEXT OVERLAPS TEXT   E3 per clip judge        "THE COURT | the judge's figure" 136x11 at 1434,664 x16
+ 282.75- 286.75 TEXT OVERLAPS TEXT   E3 millions              "COST OF THE 2022 HACK | Rockstar's estim" 183x8 at 490,257 x17
+ 282.75- 286.75 TEXT OVERLAPS TEXT   E3 millions              "THE COURT | the judge's figure" 212x13 at 1190,252 x17
+ 287.00- 289.25 TEXT OVERLAPS TEXT   E3 other bills           "COST OF THE 2022 HACK | Rockstar's estim" 191x11 at 842,245 x9
+ 288.25- 288.50 CUT AT SCREEN EDGE   E3 other bills           "EXHIBIT 1" -100,388,21,424 visible 17% x2
+ 288.50- 288.50 TINY TEXT            E3 other bills           "NUMBERS" h=14 x1
+ 288.50- 288.50 TINY TEXT            E3 other bills           "hijacked from customers" h=4 x1
+ 288.75- 288.75 TOO CLOSE TO EDGE    E3 other bills           "DATA" 1686,715,1897,802 x1
+ 288.75- 288.75 TOO CLOSE TO EDGE    E3 other bills           "THE BILL" 1843,660,1918,683 x1
+ 288.75- 288.75 TOO CLOSE TO EDGE    E3 other bills           "thousands of customers' exposed" 1652,801,1907,834 x1
+ 288.75- 289.00 TOO CLOSE TO EDGE    E3 other bills           "EXHIBIT 1" 6,362,111,394 x2
+ 289.50- 289.50 CUT AT SCREEN EDGE   E3 uber bill             "EXHIBIT 2" -113,433,18,470 visible 14% x1
+ 289.50- 289.50 TOO CLOSE TO EDGE    E3 uber bill             "thousands of customers' exposed" 1541,1035,1864,1077 x1
+ 289.50- 290.00 CUT AT SCREEN EDGE   E3 uber bill             "NUMBERS" 985,979,1421,1090 visible 91% x3
+ 289.50- 290.75 TEXT OVERLAPS TEXT   E3 uber bill             "COST OF THE 2022 HACK | Rockstar's estim" 146x8 at 411,281 x6
+ 289.75- 289.75 CUT AT SCREEN EDGE   E3 uber bill             "thousands of customers' exposed" 1552,1061,1890,1105 visible 43% x1
+ 289.75- 289.75 TOO CLOSE TO EDGE    E3 uber bill             "DATA" 1596,948,1876,1062 x1
+ 289.75- 289.75 TOO CLOSE TO EDGE    E3 uber bill             "THE BILL" 1804,875,1904,905 x1
+ 290.00- 290.25 CUT AT SCREEN EDGE   E3 uber bill             "DATA" 1617,983,1916,1105 visible 80% x2
+ 290.00- 290.50 CUT AT SCREEN EDGE   E3 uber bill             "THE BILL" 1840,905,1947,938 visible 75% x3
+ 290.50- 290.50 TOO CLOSE TO EDGE    E3 uber bill             "Recovery costs" 27,354,204,388 x1
+ 290.50- 290.50 TOO CLOSE TO EDGE    E3 uber bill             "Staff time" 25,404,150,436 x1
+ 290.50- 290.50 TOO CLOSE TO EDGE    E3 uber bill             "TOTAL" 10,503,191,564 x1
+ 290.75- 290.75 CUT AT SCREEN EDGE   E3 uber bill             "Staff time" -77,403,58,437 visible 43% x1
+ 290.75- 290.75 TOO CLOSE TO EDGE    E3 uber bill             "COST OF THE 2022 HACK" 25,216,429,272 x1
+ 290.75- 290.75 TOO CLOSE TO EDGE    E3 uber bill             "Revolut" 1701,1005,1916,1075 x1
+ 290.75- 290.75 TOO CLOSE TO EDGE    E3 uber bill             "Rockstar's estimate" 32,260,238,293 x1
+ 290.75- 291.75 CUT AT SCREEN EDGE   E3 uber bill             "Recovery costs" -75,349,116,385 visible 61% x5
+ 290.75- 291.75 CUT AT SCREEN EDGE   E3 uber bill             "TOTAL" -93,508,102,575 visible 52% x5
+ 291.00- 291.00 CUT AT SCREEN EDGE   E3 uber bill             "Revolut" 1715,1034,1940,1108 visible 57% x1
+ 291.00- 291.00 TOO CLOSE TO EDGE    E3 uber bill             "$5,000,000" 8,512,367,600 x1
+ 291.00- 291.75 CUT AT SCREEN EDGE   E3 uber bill             "COST OF THE 2022 HACK" -44,206,380,265 visible 90% x4
+ 291.00- 291.75 CUT AT SCREEN EDGE   E3 uber bill             "Rockstar's estimate" -37,253,180,287 visible 83% x4
+ 291.25- 291.75 CUT AT SCREEN EDGE   E3 uber bill             "$5,000,000" -18,514,348,603 visible 95% x3
+ 292.00- 292.25 CUT AT SCREEN EDGE   E3 revolut               "$5,000,000" -18,514,348,603 visible 95% x2
+ 292.00- 292.25 CUT AT SCREEN EDGE   E3 revolut               "COST OF THE 2022 HACK" -71,202,361,262 visible 84% x2
+ 292.00- 292.25 CUT AT SCREEN EDGE   E3 revolut               "Recovery costs" -178,345,26,383 visible 13% x2
+ 292.00- 292.25 CUT AT SCREEN EDGE   E3 revolut               "Rockstar's estimate" -64,250,157,284 visible 71% x2
+ 292.00- 292.25 CUT AT SCREEN EDGE   E3 revolut               "TOTAL" -197,515,11,585 visible 5% x2
+ 292.00- 292.25 TEXT OVERLAPS TEXT   E3 revolut               "$2.8M+ | THE BILL" 62x42 at 743,428 x2
+ 292.00- 292.25 TEXT OVERLAPS TEXT   E3 revolut               "prosecutors say | NUMBERS" 63x50 at 849,604 x2
+ 303.00- 303.00 TINY TEXT            E3 not calm              "MEANWHILE, LOCKED UP" h=8 x1
+ 310.25- 310.25 TOO CLOSE TO EDGE    E3 detective             "hijacked from customers" 1482,1046,1713,1077 x1
+ 310.25- 313.25 TEXT OVERLAPS TEXT   E3 detective             "COST OF THE 2022 HACK | Rockstar's estim" 134x8 at 879,298 x12
+ 310.25- 314.00 TOO CLOSE TO EDGE    E3 detective             "EXHIBIT 1" 6,482,127,518 x3
+ 312.25- 313.00 CUT AT SCREEN EDGE   E3 detective             "Revolut" 1916,591,2044,633 visible 3% x4
+ 312.25- 313.75 CUT AT SCREEN EDGE   E3 detective             "DATA" 1907,665,2133,757 visible 6% x7
+ 312.25- 314.00 CUT AT SCREEN EDGE   E3 detective             "thousands of customers' exposed" 1871,757,2144,792 visible 18% x8
+ 313.25- 313.25 TOO CLOSE TO EDGE    E3 detective             "Revolut" 1771,641,1893,681 x1
+ 313.50- 313.50 TOO CLOSE TO EDGE    E3 detective             "23 NOV 2026" 1825,198,1892,214 x1
+ 313.50- 313.50 TOO CLOSE TO EDGE    E3 detective             "WOOLWICH CROWN COURT" 1663,158,1894,188 x1
+ 313.50- 314.00 CUT AT SCREEN EDGE   E3 detective             "THE BILL" 1892,665,1969,689 visible 36% x3
+ 314.00- 314.00 TOO CLOSE TO EDGE    E3 detective             "DATA" 1707,729,1919,815 x1
+ 314.25- 314.50 CUT AT SCREEN EDGE   E4 hospital unlocks      "THE BILL" 1865,674,1940,697 visible 73% x2
+ 314.25- 314.50 CUT AT SCREEN EDGE   E4 hospital unlocks      "thousands of customers' exposed" 1674,815,1929,848 visible 96% x2
+ 314.25- 314.50 TOO CLOSE TO EDGE    E4 hospital unlocks      "DATA" 1707,729,1918,816 x2
+ 314.25- 314.50 TOO CLOSE TO EDGE    E4 hospital unlocks      "EXHIBIT 1" 34,378,137,409 x2
+ 314.25- 317.75 CUT AT SCREEN EDGE   E4 hospital unlocks      "FREE TO GO" 612,1054,1354,1205 visible 17% x2
+ 314.50- 314.50 TEXT OVERLAPS TEXT   E4 hospital unlocks      "EMPTY | FREE TO GO" 77x33 at 886,748 x1
+ 314.50- 314.50 TEXT OVERLAPS TEXT   E4 hospital unlocks      "NUMBERS | FREE TO GO" 120x87 at 1235,771 x1
+ 314.50- 314.50 TEXT OVERLAPS TEXT   E4 hospital unlocks      "RANSOM | FREE TO GO" 113x42 at 875,777 x1
+ 331.25- 331.25 TINY TEXT            E4 a week in             "EVERYTHING CHANGES" h=6 x1
+ 340.75- 340.75 CUT AT SCREEN EDGE   E4 launch store          "MIDNIGHT LAUNCH" 1887,80,2764,192 visible 4% x1
+ 340.75- 343.75 CLIPPED BY A BOX     E4 launch store          "VI" 1708,456,1871,551 clip [1683, 427, 1841, 631] visible 82% x146
+ 340.75- 343.75 TEXT OVERLAPS TEXT   E4 launch store          "VI | GRAND THEFT AUTO" 83x13 at 1706,454 x73
+ 340.75- 343.75 TINY TEXT            E4 launch store          "CODE IN BOX" h=14 x73
+ 340.75- 343.75 TINY TEXT            E4 launch store          "GRAND THEFT AUTO" h=13 x73
+ 344.00- 344.00 CLIPPED BY A BOX     E4 TV grid               "VI" 411,462,560,548 clip [388, 436, 532, 621] visible 81% x12
+ 344.00- 344.00 CUT AT SCREEN EDGE   E4 TV grid               "VI" 94,-12,529,240 visible 95% x5
+ 344.00- 344.00 TINY TEXT            E4 TV grid               "CODE IN BOX" h=13 x6
+ 344.00- 344.00 TOO CLOSE TO EDGE    E4 TV grid               "GRAND THEFT AUTO" 131,23,353,58 x2
+ 344.00- 344.25 TOO CLOSE TO EDGE    E4 TV grid               "VI" 99,-6,534,247 x7
+ 344.00- 346.50 TEXT OVERLAPS TEXT   E4 TV grid               "VI | GRAND THEFT AUTO" 76x13 at 409,460 x95
+ 344.00- 346.50 TINY TEXT            E4 TV grid               "GRAND THEFT AUTO" h=13 x81
+ 344.25- 346.50 TEXT OVERLAPS TEXT   E4 TV grid               "VI | 12:00 AM" 69x22 at 184,43 x7
+ 345.25- 346.50 TEXT OVERLAPS TEXT   E4 TV grid               "GRAND THEFT AUTO | 12:00 AM" 69x11 at 230,102 x6
+ 346.75- 346.75 TEXT OVERLAPS TEXT   E4 day one               "GRAND THEFT AUTO | 12:00 AM" 69x11 at 230,102 x1
+ 346.75- 346.75 TEXT OVERLAPS TEXT   E4 day one               "VI | 12:00 AM" 137x61 at 218,91 x1
+ 346.75- 346.75 TINY TEXT            E4 day one               "GRAND THEFT AUTO" h=11 x16
+ 346.75- 353.50 CLIPPED BY A BOX     E4 day one               "VI" 610,390,868,549 clip [569, 348, 828, 673] visible 84% x56
+ 346.75- 353.50 TEXT OVERLAPS TEXT   E4 day one               "VI | GRAND THEFT AUTO" 69x11 at 218,91 x45
+ 352.50- 352.50 TINY TEXT            E4 day one               "DAY ONE" h=9 x1
+ 353.75- 357.25 TEXT OVERLAPS TEXT   E4 trophy                "TAKE-TWO | INTERACTIVE" 152x15 at 1138,741 x15
+ 357.50- 360.50 CLIPPED BY A BOX     E4 in hands              "VI" 287,469,470,575 clip [259, 437, 436, 664] visible 81% x130
+ 357.50- 360.50 TEXT OVERLAPS TEXT   E4 in hands              "VI | GRAND THEFT AUTO" 93x15 at 285,466 x64
+ 359.50- 359.50 TOO CLOSE TO EDGE    E4 in hands              "VI" 287,31,470,137 x2
+ 359.75- 359.75 CUT AT SCREEN EDGE   E4 in hands              "VI" 532,-37,715,69 visible 65% x2
+ 360.50- 360.50 TEXT OVERLAPS TEXT   E4 in hands              "GRAND THEFT AUTO | SOLD OUT" 28x10 at 1526,262 x1
+ 360.50- 360.50 TEXT OVERLAPS TEXT   E4 in hands              "VI | SOLD OUT" 44x25 at 1510,247 x1
+ 369.50- 372.25 TEXT OVERLAPS TEXT   E4 scales                "BORN | 2005" 54x25 at 1311,457 x12
+ 372.50- 373.25 TEXT OVERLAPS TEXT   E4 seven years           "- 2 YEARS  (time in hospital) | 7 YEARS" 706x43 at 530,453 x8
+ 374.25- 374.25 TOO CLOSE TO EDGE    E4 four years            "2022" 823,27,1040,131 x1
+ 374.50- 374.50 TOO CLOSE TO EDGE    E4 four years            "2023" 823,22,1042,127 x1
+ 374.75- 374.75 TOO CLOSE TO EDGE    E4 four years            "2024" 820,17,1040,123 x1
+ 375.00- 375.00 TOO CLOSE TO EDGE    E4 four years            "2025" 820,12,1042,120 x1
+ 375.25- 375.50 TEXT OVERLAPS TEXT   E4 four years            "11 | NOV" 112x44 at 598,165 x2
+ 375.25- 375.50 TEXT OVERLAPS TEXT   E4 four years            "2026 | 11" 219x23 at 671,95 x2
+ 389.00- 389.75 TOO CLOSE TO EDGE    E4 free                  "VI" 1461,21,1733,179 x7
+ 389.00- 390.75 TEXT OVERLAPS TEXT   E4 free                  "VI | GRAND THEFT AUTO" 138x22 at 1458,17 x8
+ 400.25- 400.25 CUT AT SCREEN EDGE   V who paid               "7 YEARS" 1754,210,1939,282 visible 90% x2
+ 400.25- 400.25 CUT AT SCREEN EDGE   V who paid               "EXHIBIT 1" -28,324,87,358 visible 76% x1
+ 400.25- 400.25 CUT AT SCREEN EDGE   V who paid               "Six offences - guilty pleas" 1753,291,1929,313 visible 95% x1
+ 400.25- 400.50 CUT AT SCREEN EDGE   V who paid               "Revolut" 1839,637,1972,680 visible 61% x2
+ 400.25- 400.75 CUT AT SCREEN EDGE   V who paid               "RELEASED" 1835,314,2017,364 visible 47% x6
+ 400.25- 400.75 CUT AT SCREEN EDGE   V who paid               "WOOLWICH CROWN COURT" 1745,89,2011,123 visible 66% x3
+ 400.25- 400.75 TEXT OVERLAPS TEXT   V who paid               "COST OF THE 2022 HACK | Rockstar's estim" 128x8 at 802,149 x3
+ 400.25- 401.00 CUT AT SCREEN EDGE   V who paid               "DATA" 1829,714,2064,810 visible 39% x4
+ 400.25- 401.00 CUT AT SCREEN EDGE   V who paid               "thousands of customers' exposed" 1792,809,2075,846 visible 45% x4
+ 400.50- 400.50 TOO CLOSE TO EDGE    V who paid               "7 YEARS" 1732,211,1912,281 x2
+ 400.50- 400.50 TOO CLOSE TO EDGE    V who paid               "EXHIBIT 1" -1,322,111,356 x1
+ 400.50- 400.50 TOO CLOSE TO EDGE    V who paid               "Six offences - guilty pleas" 1731,290,1902,311 x1
+ 400.50- 400.75 CUT AT SCREEN EDGE   V who paid               "23 NOV 2026" 1905,138,1980,156 visible 20% x2
+ 400.75- 400.75 TOO CLOSE TO EDGE    V who paid               "Revolut" 1781,612,1905,653 x1
+ 401.00- 401.00 CUT AT SCREEN EDGE   V who paid               "THE BILL" 1890,611,1964,634 visible 41% x1
+ 401.00- 401.00 TOO CLOSE TO EDGE    V who paid               "23 NOV 2026" 1826,150,1894,166 x1
+ 401.00- 401.00 TOO CLOSE TO EDGE    V who paid               "RELEASED" 1739,310,1901,354 x2
+ 401.00- 401.00 TOO CLOSE TO EDGE    V who paid               "WOOLWICH CROWN COURT" 1659,109,1896,139 x1
+ 401.25- 401.25 TOO CLOSE TO EDGE    V who paid               "DATA" 1698,648,1897,729 x1
+ 401.25- 401.25 TOO CLOSE TO EDGE    V who paid               "THE BILL" 1846,596,1917,618 x1
+ 401.25- 401.25 TOO CLOSE TO EDGE    V who paid               "thousands of customers' exposed" 1666,729,1907,760 x1
+ 401.75- 401.75 TINY TEXT            V who paid               "23 NOV 2026" h=14 x1
+ 402.00- 402.75 TOO CLOSE TO EDGE    V ransoms                "THE BILL" 1790,534,1909,569 x4
+ 402.00- 403.00 TOO CLOSE TO EDGE    V ransoms                "$5,000,000" 779,16,1081,90 x5
+ 402.00- 403.00 TOO CLOSE TO EDGE    V ransoms                "TOTAL" 631,17,803,75 x5
+ 402.00- 404.75 CUT AT SCREEN EDGE   V ransoms                "$2.8M+" 1408,-55,1822,86 visible 61% x12
+ 402.00- 406.25 CUT AT SCREEN EDGE   V ransoms                "NUMBERS" 1453,631,1998,770 visible 86% x18
+ 403.00- 404.00 TOO CLOSE TO EDGE    V ransoms                "hijacked from customers" 1567,774,1886,816 x5
+ 403.00- 406.25 CUT AT SCREEN EDGE   V ransoms                "THE BILL" 1806,528,1928,564 visible 93% x14
+ 403.25- 404.50 CUT AT SCREEN EDGE   V ransoms                "TOTAL" 622,-6,799,54 visible 90% x6
+ 403.25- 405.00 CUT AT SCREEN EDGE   V ransoms                "$5,000,000" 774,-8,1085,69 visible 90% x8
+ 404.25- 405.00 TOO CLOSE TO EDGE    V ransoms                "prosecutors say" 1534,35,1756,79 x4
+ 404.25- 406.25 CUT AT SCREEN EDGE   V ransoms                "hijacked from customers" 1598,769,1934,813 visible 96% x9
+ 405.25- 406.25 CUT AT SCREEN EDGE   V ransoms                "prosecutors say" 1559,-2,1791,44 visible 96% x5
+ 406.50- 408.25 TOO CLOSE TO EDGE    V rockstar paid          "THE BILL" 1788,340,1907,377 x8
+ 406.50- 410.75 CUT AT SCREEN EDGE   V rockstar paid          "$2.8M+" 1525,438,1936,578 visible 96% x15
+ 406.50- 410.75 CUT AT SCREEN EDGE   V rockstar paid          "THE BILL" 1904,1023,2022,1057 visible 14% x17
+ 406.50- 410.75 TEXT OVERLAPS TEXT   V rockstar paid          "COST OF THE 2022 HACK | Rockstar's estim" 181x10 at 857,253 x18
+ 406.75- 407.25 TOO CLOSE TO EDGE    V rockstar paid          "$2.8M+" 1577,270,1926,389 x3
+ 406.75- 410.75 CUT AT SCREEN EDGE   V rockstar paid          "NUMBERS" 1615,848,2074,965 visible 66% x17
+ 406.75- 410.75 CUT AT SCREEN EDGE   V rockstar paid          "hijacked from customers" 1701,969,1964,1004 visible 83% x17
+ 406.75- 410.75 TOO CLOSE TO EDGE    V rockstar paid          "EXHIBIT 1" 12,324,150,365 x17
+ 409.25- 410.75 TEXT OVERLAPS TEXT   V rockstar paid          "thousands of hours | + THOUSANDS OF HOUR" 72x29 at 1137,229 x7
+ 410.00- 410.75 TOO CLOSE TO EDGE    V rockstar paid          "prosecutors say" 1709,356,1889,391 x4
+ 411.00- 411.00 CUT AT SCREEN EDGE   V companies paid         "DATA" 1457,971,1757,1093 visible 89% x1
+ 411.00- 411.00 CUT AT SCREEN EDGE   V companies paid         "RANSOM" 278,1038,439,1098 visible 70% x1
+ 411.00- 411.25 CUT AT SCREEN EDGE   V companies paid         "NUMBERS" 789,1030,1276,1154 visible 40% x2
+ 411.00- 414.50 TEXT OVERLAPS TEXT   V companies paid         "COST OF THE 2022 HACK | Rockstar's estim" 163x9 at 147,249 x15
+ 411.25- 411.25 CUT AT SCREEN EDGE   V companies paid         "thousands of customers' exposed" 1377,1061,1733,1107 visible 41% x1
+ 411.25- 411.25 TOO CLOSE TO EDGE    V companies paid         "DATA" 1424,941,1718,1062 x1
+ 411.25- 411.25 TOO CLOSE TO EDGE    V companies paid         "RANSOM" 263,1008,422,1067 x1
+ 411.50- 411.50 CUT AT SCREEN EDGE   V companies paid         "hijacked from customers" 840,1052,1105,1087 visible 80% x1
+ 411.50- 411.50 TOO CLOSE TO EDGE    V companies paid         "NUMBERS" 754,930,1215,1048 x1
+ 412.50- 414.50 TOO CLOSE TO EDGE    V companies paid         "WOOLWICH CROWN COURT" 1349,35,1638,72 x9
+ 414.25- 414.50 CUT AT SCREEN EDGE   V companies paid         "EXHIBIT 2" -117,225,5,260 visible 4% x2
+ 414.50- 414.50 TEXT OVERLAPS TEXT   V companies paid         "THE BILL | CUSTOMERS PAID WITH THEIR DAT" 88x27 at 1066,148 x1
+ 414.50- 414.50 TEXT OVERLAPS TEXT   V companies paid         "Uber | CUSTOMERS PAID WITH THEIR DATA" 116x56 at 853,145 x1
+ 414.75- 415.00 CUT AT SCREEN EDGE   V public paid            "prosecutors say" 1795,-11,1969,24 visible 49% x2
+ 414.75- 415.75 CUT AT SCREEN EDGE   V public paid            "hijacked from customers" 1845,565,2108,600 visible 29% x5
+ 414.75- 416.00 CUT AT SCREEN EDGE   V public paid            "NUMBERS" 1759,444,2217,561 visible 35% x6
+ 418.00- 418.75 TOO CLOSE TO EDGE    V four years             "RANSOM" 1605,988,1767,1049 x4
+ 418.00- 419.25 TEXT OVERLAPS TEXT   V four years             "COST OF THE 2022 HACK | Rockstar's estim" 164x9 at 1474,198 x6
+ 419.00- 419.00 TOO CLOSE TO EDGE    V four years             "$5,000,000" 1612,437,1901,507 x1
+ 419.00- 419.00 TOO CLOSE TO EDGE    V four years             "COST OF THE 2022 HACK" 1570,191,1911,238 x1
+ 419.00- 419.75 CUT AT SCREEN EDGE   V four years             "RANSOM" 1711,1033,1883,1097 visible 73% x4
+ 419.25- 419.25 TOO CLOSE TO EDGE    V four years             "EMPTY" 1766,1005,1885,1056 x1
+ 419.25- 419.25 TOO CLOSE TO EDGE    V four years             "thousands of hours" 1715,357,1923,389 x1
+ 419.25- 419.75 CUT AT SCREEN EDGE   V four years             "$5,000,000" 1649,440,1943,512 visible 92% x3
+ 419.25- 419.75 CUT AT SCREEN EDGE   V four years             "COST OF THE 2022 HACK" 1606,188,1954,237 visible 90% x3
+ 419.50- 419.75 CUT AT SCREEN EDGE   V four years             "EMPTY" 1802,1019,1924,1071 visible 97% x2
+ 419.50- 419.75 CUT AT SCREEN EDGE   V four years             "thousands of hours" 1750,358,1962,391 visible 80% x2
+ 420.00- 420.25 CUT AT SCREEN EDGE   V bitcoin claim          "TOTAL" 1298,-44,1442,5 visible 10% x2
+ 420.00- 420.50 CUT AT SCREEN EDGE   V bitcoin claim          "$5,000,000" 1422,-45,1677,18 visible 29% x3
+ 423.00- 423.25 TOO CLOSE TO EDGE    V bitcoin claim          "RANSOM" 1718,365,1891,430 x2
+ 423.50- 424.00 TOO CLOSE TO EDGE    V bitcoin claim          "EMPTY" 1774,298,1893,349 x3
+ 423.50- 424.25 CUT AT SCREEN EDGE   V bitcoin claim          "RANSOM" 1757,343,1933,409 visible 93% x4
+ 424.25- 424.25 CUT AT SCREEN EDGE   V bitcoin claim          "EMPTY" 1807,278,1928,330 visible 93% x1
+ 425.50- 425.50 CUT AT SCREEN EDGE   V 3.79 billion           "THE BILL" 1710,1067,1818,1099 visible 41% x1
+ 425.75- 426.00 TOO CLOSE TO EDGE    V 3.79 billion           "THE BILL" 1695,1046,1801,1077 x2
+ 425.75- 429.50 TEXT OVERLAPS TEXT   V 3.79 billion           "VI | GRAND THEFT AUTO" 83x16 at 902,288 x16
+ 426.00- 426.25 CUT AT SCREEN EDGE   V 3.79 billion           "EMPTY" 908,1076,1013,1121 visible 9% x2
+ 426.25- 427.25 CUT AT SCREEN EDGE   V 3.79 billion           "THE STICK" -116,838,25,882 visible 18% x5
+ 426.50- 426.50 TOO CLOSE TO EDGE    V 3.79 billion           "EMPTY" 910,1024,1011,1067 x1
+ 426.50- 426.75 CUT AT SCREEN EDGE   V 3.79 billion           "RANSOM" 896,1062,1044,1117 visible 33% x2
+ 426.50- 427.25 CUT AT SCREEN EDGE   V 3.79 billion           "NUMBERS" 1367,1054,1816,1169 visible 23% x4
+ 426.75- 427.75 CUT AT SCREEN EDGE   V 3.79 billion           "R  v  ARION KURTAJ" 1864,314,2016,339 visible 37% x5
+ 426.75- 427.75 CUT AT SCREEN EDGE   V 3.79 billion           "SENTENCE" 1859,340,2013,378 visible 40% x5
+ 426.75- 429.00 CUT AT SCREEN EDGE   V 3.79 billion           "7 YEARS" 1872,396,2085,479 visible 23% x20
+ 426.75- 429.00 CUT AT SCREEN EDGE   V 3.79 billion           "Six offences - guilty pleas" 1871,489,2073,514 visible 24% x10
+ 426.75- 429.50 CUT AT SCREEN EDGE   V 3.79 billion           "WOOLWICH CROWN COURT" 1862,257,2167,296 visible 19% x12
+ 427.00- 427.00 TOO CLOSE TO EDGE    V 3.79 billion           "RANSOM" 899,1010,1040,1063 x1
+ 427.25- 429.25 CUT AT SCREEN EDGE   V 3.79 billion           "EXHIBIT 1" -122,503,4,540 visible 3% x9
+ 427.25- 429.50 CUT AT SCREEN EDGE   V 3.79 billion           "DATA" 1912,929,2168,1035 visible 3% x10
+ 427.25- 429.50 CUT AT SCREEN EDGE   V 3.79 billion           "thousands of customers' exposed" 1871,1034,2181,1074 visible 16% x10
+ 427.50- 427.50 CUT AT SCREEN EDGE   V 3.79 billion           "hijacked from customers" 1407,1067,1642,1099 visible 41% x1
+ 427.50- 427.50 TOO CLOSE TO EDGE    V 3.79 billion           "NUMBERS" 1330,959,1739,1064 x1
+ 427.50- 427.75 TOO CLOSE TO EDGE    V 3.79 billion           "THE STICK" 5,744,130,783 x2
+ 427.50- 429.50 CUT AT SCREEN EDGE   V 3.79 billion           "RELEASED" 1898,482,2093,535 visible 11% x18
+ 427.50- 429.50 CUT AT SCREEN EDGE   V 3.79 billion           "Revolut" 1903,828,2045,874 visible 12% x9
+ 427.75- 427.75 CUT AT SCREEN EDGE   V 3.79 billion           "POLICE" 55,1044,199,1087 visible 84% x1
+ 427.75- 428.25 TOO CLOSE TO EDGE    V 3.79 billion           "hijacked from customers" 1399,1048,1629,1078 x3
+ 428.00- 428.75 TOO CLOSE TO EDGE    V 3.79 billion           "POLICE" 69,1028,211,1071 x4
+ 428.00- 428.75 TOO CLOSE TO EDGE    V 3.79 billion           "SENTENCE" 1771,306,1910,341 x4
+ 428.00- 429.00 TOO CLOSE TO EDGE    V 3.79 billion           "R  v  ARION KURTAJ" 1776,283,1913,306 x5
+ 429.25- 429.50 CUT AT SCREEN EDGE   V 3.79 billion           "23 NOV 2026" 1915,265,1990,283 visible 7% x2
+ 429.25- 429.50 TOO CLOSE TO EDGE    V 3.79 billion           "7 YEARS" 1740,339,1922,410 x4
+ 429.25- 429.50 TOO CLOSE TO EDGE    V 3.79 billion           "Six offences - guilty pleas" 1739,418,1912,440 x2
+ 429.50- 429.50 CUT AT SCREEN EDGE   V 3.79 billion           "HOSPITAL" 587,1057,737,1090 visible 70% x1
+ 429.50- 429.50 TOO CLOSE TO EDGE    V 3.79 billion           "EXHIBIT 1" 16,438,126,471 x1
+ 429.75- 431.75 TOO CLOSE TO EDGE    V two minutes            "Revolut" 1759,730,1898,776 x9
+ 429.75- 434.00 CUT AT SCREEN EDGE   V two minutes            "23 NOV 2026" 1856,202,1937,221 visible 79% x18
+ 429.75- 434.00 CUT AT SCREEN EDGE   V two minutes            "DATA" 1748,811,1994,912 visible 70% x18
+ 429.75- 434.00 CUT AT SCREEN EDGE   V two minutes            "RELEASED" 1754,391,1945,443 visible 87% x36
+ 429.75- 434.00 CUT AT SCREEN EDGE   V two minutes            "WOOLWICH CROWN COURT" 1660,154,1939,189 visible 93% x18
+ 429.75- 434.00 CUT AT SCREEN EDGE   V two minutes            "thousands of customers' exposed" 1709,911,2007,949 visible 71% x18
+ 429.75- 434.00 TEXT OVERLAPS TEXT   V two minutes            "COST OF THE 2022 HACK | Rockstar's estim" 134x7 at 668,216 x18
+ 429.75- 434.00 TEXT OVERLAPS TEXT   V two minutes            "COST OF THE 2022 HACK | VI" 163x29 at 668,216 x18
+ 429.75- 434.00 TEXT OVERLAPS TEXT   V two minutes            "VI | GRAND THEFT AUTO" 94x18 at 768,132 x18
+ 431.75- 434.00 TOO CLOSE TO EDGE    V two minutes            "7 YEARS" 1688,249,1889,327 x20
+ 432.00- 434.00 CUT AT SCREEN EDGE   V two minutes            "Revolut" 1784,709,1929,756 visible 94% x9
+ 432.25- 434.00 TOO CLOSE TO EDGE    V two minutes            "Six offences - guilty pleas" 1693,326,1887,349 x8
+ 437.00- 437.00 TEXT OVERLAPS TEXT   V case closed            "CONFIDENTIAL | THE DIRTY DOLLAR FILES" 382x28 at 418,160 x1
+ 437.00- 437.00 TEXT OVERLAPS TEXT   V case closed            "THE DIRTY DOLLAR FILES | CASE 002" 359x33 at 436,137 x1
+ 437.75- 449.75 TEXT OVERLAPS TEXT   V case closed            "CASE 002 | CASE CLOSED" 364x156 at 1133,580 x98
+ 437.75- 449.75 TEXT OVERLAPS TEXT   V case closed            "THE DIRTY DOLLAR FILES | CASE CLOSED" 1063x132 at 439,290 x98
+ 440.25- 449.75 TEXT OVERLAPS TEXT   V case closed            "CASE CLOSED | True money stories" 262x10 at 293,310 x78
+ 440.25- 449.75 TEXT OVERLAPS TEXT   V case closed            "DIRTY  | DOLLAR" 94x91 at 1228,196 x39
+ 440.25- 449.75 TEXT OVERLAPS TEXT   V case closed            "THE DIRTY DOLLAR FILES | True money stor" 165x41 at 418,279 x39
+ 440.50- 449.75 TEXT OVERLAPS TEXT   V case closed            "CONFIDENTIAL | WATCH NEXT" 268x60 at 395,203 x38

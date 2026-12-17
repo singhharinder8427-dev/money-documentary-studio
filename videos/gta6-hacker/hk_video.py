@@ -59,7 +59,7 @@ T_S2 = K('n002', dt=-.1)
 @shot('S2 court', T_S2, trans='whip', beats=(lambda: T_S2, lambda: K('n002', 'leaked', -.1), lambda: K('n002', 'walked'), lambda: K('n002', 'court')))
 def s2(c, t):
     t_open = K('n002', 'leaked', -.2); t_walk = K('n002', 'walked', -.3); t_end = L1('n002') + .4
-    cam = cam_lerp(t, [(T_S2, dict(x=0, y=200, zoom=2.6)), (t_walk, dict(x=0, y=190, zoom=2.7)), (t_end, dict(x=0, y=175, zoom=2.25))])
+    cam = cam_lerp(t, [(T_S2, dict(x=0, y=100, zoom=2.0)), (t_walk, dict(x=0, y=100, zoom=2.05)), (t_end, dict(x=0, y=95, zoom=1.85))])
     k_open = ease(clamp((t - t_open) / .5)); wk = clamp((t - t_walk) / 1.6)
     fy, s_ = 760 + 40 * wk, .2 + .05 * wk
     def act(c):
@@ -80,17 +80,17 @@ def s3(c, t):
     glow(c, 900, 400, 800, '#FFD58A', 40)
     z = 1.0 + .08 * ease(clamp((t - T_S3) / 2.6)); c.save(); c.translate(960, 520); c.scale(z, z); c.translate(-960, -520)
     s7 = t - K('n003', 'seven', -.05); sr = t - K('n003', 'same', -.1)
-    court_paper(c, 900, 540, 860, rot=-2, s7=s7 if s7 >= 0 else -1, srel=sr if sr >= 0 else -1)
+    court_paper(c, 900, 560, 780, rot=-2, s7=s7 if s7 >= 0 else -1, srel=sr if sr >= 0 else -1)
     pd = ease(clamp((t - K('n003', 'day', .15)) / .4)); judge_hand(c, 1560 - 40 * pd, 930 - 30 * pd, .9, pd)
     c.restore()
 
 # S4: the 2022 forum (n004)
 T_S4 = K('n004', dt=-.1)
-SCREEN = (150, 70, 1770, 980)
+SCREEN = (190, 130, 1730, 950)
 @shot('S4 forum', T_S4, trans='dissolve', beats=(lambda: T_S4, lambda: K('n004', '2022'), lambda: K('n004', 'stole'), lambda: K('n004', 'ninety'), lambda: K('n004', 'most')))
 def s4(c, t):
     t_end = L1('n004') + .3
-    cam = cam_lerp(t, [(T_S4, dict(zoom=1.08)), (K('n004', 'most'), dict(zoom=1.0)), (t_end, dict(zoom=.82))])
+    cam = cam_lerp(t, [(T_S4, dict(zoom=1.03)), (K('n004', 'most'), dict(zoom=1.0)), (t_end, dict(zoom=.82))])
     c.save(); c.translate(960, 540); c.scale(cam['zoom'], cam['zoom']); c.translate(-960, -540)
     g(c, -400, -300, W + 400, H + 300, '#2E3770', '#222A5A')                  # the hotel wall around the TV (revealed on the pull-back)
     for x in range(-400, W + 400, 60): c.drawRect(skia.Rect(x, -300, x + 2, H + 300), fp('#39448A', 70))
@@ -108,7 +108,7 @@ T_S5 = K('n005', dt=-.1)
 def s5(c, t):
     t_push = K('n005', 'with', -.15); t_mag = K('n005', 'stick', -.35)
     sx_, sy_ = STICK
-    cam = cam_lerp(t, [(T_S5, dict(x=40, y=0, zoom=1.0)), (t_push - .1, dict(x=10, y=0, zoom=1.05)), (t_push + .7, dict(x=-(960 - sx_ - 70) / 1.35, y=(sy_ - 540) / 1.35, zoom=2.4))])
+    cam = cam_lerp(t, [(T_S5, dict(x=40, y=0, zoom=1.0)), (t_push - .1, dict(x=10, y=0, zoom=1.05)), (t_push + .7, dict(x=-(960 - sx_ - 70) / 1.35 + 140, y=(sy_ - 540) / 1.35, zoom=1.95))])   # zoom 2.4 cut Kurtaj at the right edge
     flick = .75 + .25 * math.sin(t * 17) * math.sin(t * 5.3)
     def act(c):
         glow(c, 900, 700, 420, '#BFE4FF', int(70 * flick))
@@ -125,7 +125,7 @@ def s5(c, t):
 
 # S6 + S7: the evidence board (n006 -> n007), one continuous office shot
 T_S6 = K('n006', dt=-.1)
-BOARD_CAM = dict(x=-470, y=-215, zoom=2.25)
+BOARD_CAM = dict(x=-470, y=-190, zoom=2.05)   # was zoom 2.25: the clock and photo were cut by the top edge
 @shot('S6 cost sheet', T_S6, trans='whip', beats=(lambda: T_S6, lambda: K('n006', 'cost', -.1), lambda: K('n006', 'million', -.2)))
 def s6(c, t): board_shot(c, t)
 T_S7 = K('n007', dt=-.1)

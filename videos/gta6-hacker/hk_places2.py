@@ -266,15 +266,16 @@ def _arms(c, x, y, s=1.0):
         if side > 0: c.drawLine(96, -70, 116, -100, kit.ink(4, '#E8B23A'))                # unicorn horn
     g(c, -100, 80, 100, 96, '#E8D9B0', '#C8B890', r=4)                                    # motto scroll
     c.restore()
-def _crown_back(c):
+def _crown_wall(c):
     g(c, -OX, -OY, LW - OX, 900, '#D8B888', '#C09A68')                                    # oak panelled wall
     for x in range(-OX, LW - OX, 160):
         g(c, x + 10, 60, x + 150, 520, '#D2AE7C', '#BC9462', r=4); g(c, x + 10, 540, x + 150, 880, '#D2AE7C', '#BC9462', r=4)
     g(c, -OX, 880, LW - OX, LH - OY, '#4A5A86', '#34426A')                                # blue carpet
-    _arms(c, 960, 150, 1.1)
-    c.drawCircle(1500, 120, 40, fp('#F4F1E8')); c.drawCircle(1500, 120, 40, kit.ink(5, '#6A4426'))                       # clock
-    c.drawLine(1500, 120, 1500, 94, kit.ink(4, '#222222')); c.drawLine(1500, 120, 1518, 128, kit.ink(4, '#222222'))
-    rrect(c, 900, 260, 1020, 500, 30, sp(linear(0, 260, 0, 500, [col('#A8203A'), col('#7A1428')])))                     # judge's high-backed chair
+def _crown_back(c):                                                                       # arms, clock, chair (own layer: the jury view skips it)
+    _arms(c, 960, 215, .85)                                                               # lower + smaller: never cut by the top edge (QA 13 Dec v3)
+    c.drawCircle(1500, 240, 40, fp('#F4F1E8')); c.drawCircle(1500, 240, 40, kit.ink(5, '#6A4426'))                       # clock
+    c.drawLine(1500, 240, 1500, 214, kit.ink(4, '#222222')); c.drawLine(1500, 240, 1518, 248, kit.ink(4, '#222222'))
+    rrect(c, 900, 295, 1020, 500, 30, sp(linear(0, 260, 0, 500, [col('#A8203A'), col('#7A1428')])))                     # judge's high-backed chair
 def _crown_front(c):
     shadow(c, 560, 560, 1360, 640, 110, 14)
     g(c, 540, 470, 1380, 520, *WOOD_D, r=6); g(c, 560, 520, 1360, 760, *WOOD)                                           # judge's raised bench
@@ -291,10 +292,9 @@ def _crown_front(c):
     for x in range(1520, LW - OX, 180): c.drawLine(x, 430, x, 820, kit.ink(5, '#8A97A3'))
     c.drawLine(1540, 450, 1600, 800, kit.ink(6, '#FFFFFF', 70)); text(c, 'DOCK', 1700, 940, 26, '#F4E4C8', F_TITLE, 'center')
     # counsel's bench (bottom) with papers + lectern
-    g(c, 300, 960, 1500, LH - OY, *WOOD_D)
-    for x in (420, 820, 1220):
-        shadow(c, x, 948, x + 150, 966, 80, 6); g(c, x, 930, x + 140, 962, '#FFFDF7', '#EDE6D6')
-CROWN = Set25('crown', [('back', .6, _crown_back), ('front', 1.0, _crown_front)], actors_after='back', subject=(960, 360))
+    g(c, 300, 960, 1500, LH - OY, *WOOD_D)                                                # (papers removed: cut by the frame they read as stray white bars)
+CROWN_J = Set25('crown_j', [('wall', .6, _crown_wall), ('front', 1.0, _crown_front)], actors_after='wall', subject=(960, 360))   # jury view: no arms / empty chair
+CROWN = Set25('crown', [('wall', .6, _crown_wall), ('back', .6, _crown_back), ('front', 1.0, _crown_front)], actors_after='back', subject=(960, 360))
 
 def door_open(c, t, u=1.0, dad=True):
     """back layer of BEDROOM (P9, n024): the door swings open (u 0..1), warm hall light floods in, the dad's silhouette in the doorway

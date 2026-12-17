@@ -34,7 +34,7 @@ def e4_walk(c, t):
     wk = clamp((t - T86) / 2.2); cam = dict(x=0, y=40, zoom=1.15)
     def act(k):
         fy = 900 + 60 * wk; s = .62 + .08 * wk
-        for x, spec, ph in ((700, POL, .3), (960, KUR, 0), (1220, POL, .6)):
+        for x, spec, ph in ((840, POL, .3), (1080, KUR, 0), (1320, POL, .6)):   # right of the name tag
             contact(k, x, fy, 70 * s); kw = dict(hat=True) if spec is POL else dict(hat=True, eyes='dot', mouth='flat', face=-.15, pupil=-.4)
             kit.draw_char(k, x, fy, s, spec, legs=walk_legs(t + ph), rim='#EAF6FF', **kw)
     HOSPITAL.frame(c, t, cam, actors=act)
@@ -62,7 +62,7 @@ def prison_cell(c, t, lift=0.0, phone=0.0):
     ph = ease(clamp(phone))
     if ph > 0:
         rrect(c, 560, 712, 660, 736, 8, fp('#14161C')); c.drawRect(skia.Rect(566, 716, 654, 732), fp('#7FB8FF', int(255 * ph))); glow(c, 610, 720, 120 * ph, '#7FB8FF', int(150 * ph))
-    c.save(); c.translate(940, 740); c.rotate(26 * ease(clamp(lift))); g(c, -840, -46, 0, 0, '#3E5A8A', '#2C4470', r=14); c.restore()   # mattress, hinged at the foot
+    c.save(); c.translate(100, 740); c.rotate(-16 * ease(clamp(lift))); g(c, 0, -70, 840, 0, '#3E5A8A', '#2C4470', r=18); c.drawRect(skia.Rect(20, -66, 820, -58), fp('#5A78AA')); c.restore()   # hinged at the head: the guard lifts the end by his hand   # thicker, tipped less: read as a mattress, not a bar   # mattress, hinged at the foot
 @shot('E4 prison phone', T87, trans='cut', beats=(T87,) + B('n087', 'March', 'prison', 'caught', 'phone'))
 def e4_cell(c, t):
     lift = ku(t, K('n087', 'caught', -.2), .5); ph = ku(t, K('n087', 'phone', -.1), .3)
@@ -145,9 +145,9 @@ def e4_plea(c, t):
 T92 = K('n092', dt=-.1)
 @shot('E4 charges named', T92, trans='cut-in', beats=(T92,) + B('n092', 'Fraud', 'Computer', 'prison'))
 def e4_named(c, t):
-    desk_top(c, t); c.save(); zoom_c(c, 1.45, 960, 380)
+    desk_top(c, t); c.save(); zoom_c(c, 1.1, 960, 490)
     lab = [('FRAUD', K('n092', 'Fraud', -.1)), ('COMPUTER MISUSE', K('n092', 'Computer', -.1)), ('PHONE IN PRISON', K('n092', 'prison', -.2))]
-    charge_sheet(c, 960, 520, 700, t, ticks=[T92 - 5] * 6, labels=lab); c.restore()
+    charge_sheet(c, 960, 490, 640, t, ticks=[T92 - 5] * 6, labels=lab); c.restore()
     if t >= K('n092', 'prison'):                                                    # the phone in an evidence bag drops beside the sheet
         u = ku(t, K('n092', 'prison'), .35); x, y = 1560, 640 - 500 * (1 - u)
         c.save(); c.translate(x, y); c.rotate(8); shadow(c, -150, -200, 150, 200, 110, 14); g(c, -150, -200, 150, 200, '#E8F0F6', '#C9D6E0', r=10)
@@ -170,7 +170,6 @@ def e4_file(c, t):
         c.save(); c.clipRect(skia.Rect(590, 0, 1330, y0 + dy - 30)); fy = y0 + dy - 30 - 150 * clamp((t - K('n093', 'Seven')) / .4)
         g(c, 680, fy, 1240, fy + 260, '#E9D8A6', '#CDB98C', r=8); text(c, '7 MORE CHARGES', 960, fy + 90, 46, '#6A4426', F_TITLE, 'center'); c.restore()
     c.restore()
-    if t >= K('n093', 'file'): WG.tag(c, 'LEFT ON FILE', 1500, 260, ku(t, K('n093', 'file'), .4), rot=5, size=44)
 
 # ------------------------------------------------------------------ n094-n098 launch night
 def store(c, t, boxes=6, lifted=(), cheer=-1.0, queue=True):
@@ -178,10 +177,10 @@ def store(c, t, boxes=6, lifted=(), cheer=-1.0, queue=True):
     12:00, a queue of fans (faceless silhouettes) behind a rope. lifted[i] = 0..1 lifts box i off the shelf."""
     g(c, 0, 0, W, H, '#1A2050', '#0E1230'); glow(c, 960, 380, 900, '#FFC060', 50)
     for x in range(0, W, 240): c.drawRect(skia.Rect(x, 0, x + 4, 760), fp('#2A3270', 120))
-    g(c, 560, 70, 1360, 170, '#0B1230', '#0B1230', r=12); c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(560, 70, 1360, 170), 12, 12), kit.ink(5, GOLD))
-    text(c, 'MIDNIGHT LAUNCH', 960, 140, 64, GOLD, F_TITLE, 'center'); glow(c, 960, 120, 420, GOLD, 40)
-    c.drawCircle(260, 200, 80, fp('#FFFDF7')); c.drawCircle(260, 200, 80, kit.ink(8, '#2A2C36'))
-    c.drawLine(260, 200, 260, 142, kit.ink(8, INK)); c.drawLine(260, 200, 260, 154, kit.ink(5, INK))
+    g(c, 560, 130, 1360, 240, '#0B1230', '#0B1230', r=12); c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(560, 130, 1360, 240), 12, 12), kit.ink(5, GOLD))
+    text(c, 'MIDNIGHT LAUNCH', 960, 206, 64, GOLD, F_TITLE, 'center'); glow(c, 960, 185, 420, GOLD, 40)
+    c.drawCircle(350, 230, 80, fp('#FFFDF7')); c.drawCircle(350, 230, 80, kit.ink(8, '#2A2C36'))
+    c.drawLine(350, 230, 350, 172, kit.ink(8, INK)); c.drawLine(350, 230, 350, 184, kit.ink(5, INK))
     g(c, 360, 640, 1560, 680, '#8A5E34', '#6A4426'); g(c, 360, 680, 1560, 760, '#5A3E24', '#3E2A18')   # the shelf
     glow(c, 960, 560, 700, '#FFE3A0', 50)
     for i in range(boxes):
@@ -221,7 +220,7 @@ def e4_tvs(c, t):
         on = 1.0 if i in (5, 6, 9, 10) and t < tm else clamp((t - tm - order * .06) / .1)
         tv_room(c, x, y, 450, on, i)
     c.restore()
-    if t >= K('n095', 'midnight'): WG.tag(c, '12:00 AM', 300, 120, ku(t, K('n095', 'midnight'), .4), rot=-4, size=44)
+    dtag(c, t, K('n095', 'midnight'), '12:00 AM')
     if t >= K('n095', 'millions'): WG.tag(c, 'MILLIONS OF CONSOLES', 1400, 980, ku(t, K('n095', 'millions'), .4), rot=3, size=42)
 T96 = K('n096', dt=-.1)
 @shot('E4 day one', T96, trans='flash', beats=(T96,) + B('n096', '32.5', '$3.79', 'day', 'Take-Two'))
@@ -253,7 +252,7 @@ T98 = K('n098', dt=-.1)
 @shot('E4 in hands', T98, trans='cut', beats=(T98,) + B('n098', 'most', 'Finally', 'hands'))
 def e4_hands(c, t):
     tf = K('n098', 'Finally', -.2); lifted = [clamp((t - tf - i * .22) / .6) for i in range(6)]
-    c.save(); zoom_c(c, 1.35, 960, 560); store(c, t, lifted=lifted, queue=False); c.restore()
+    c.save(); zoom_c(c, 1.25, 960, 440); store(c, t, lifted=lifted, queue=False); c.restore()
     if t >= K('n098', 'most'): WG.tag(c, 'MOST WANTED GAME ON EARTH', 960, 920, ku(t, K('n098', 'most'), .4), rot=-2, size=42)
     if t >= K('n098', 'hands'): WG.tag(c, 'SOLD OUT', 1500, 250, ku(t, K('n098', 'hands'), .4), rot=5, size=44)
 
@@ -338,7 +337,7 @@ T105 = K('n105', dt=-.1)
 @shot('E4 walks out', T105, trans='dissolve', beats=(T105,) + B('n105', 'walks', 'licen', 'same'))
 def e4_out(c, t):
     tw = K('n105', 'walks', -.3); wk = clamp((t - tw) / 2.0); ko = ku(t, T105, .6)
-    cam = cam_lerp(t, [(T105, dict(x=0, y=200, zoom=2.6)), (L1('n105') + .3, dict(x=0, y=175, zoom=2.25))])
+    cam = cam_lerp(t, [(T105, dict(x=0, y=100, zoom=2.0)), (L1('n105') + .3, dict(x=0, y=95, zoom=1.85))])
     def act(k):
         if t < tw: return
         fy, s_ = 760 + 40 * wk, .2 + .05 * wk; contact(k, 960, fy, 22 + 6 * wk)
@@ -355,19 +354,21 @@ def e4_licence(c, t):
     if t >= K('n106', 'parole'): WG.tag(c, "BRITAIN'S PAROLE", 1500, 200, ku(t, K('n106', 'parole'), .4), rot=4, size=42)
 T107 = K('n107', dt=-.1)
 def billboard(k, tt, on):
-    x0, y0, x1, y1 = 1300, -60, 1840, 240
+    if on <= 0: return                                                   # rises from behind the building when lit (an unlit box half off-screen read as a glitch)
+    k.save(); k.translate(0, (1 - on) * 300)
+    x0, y0, x1, y1 = 1280, 70, 1800, 330
     for x in (1380, 1700): g(k, x - 10, y1, x + 10, 760, '#3A3E4A', '#262A34')
     g(k, x0 - 14, y0 - 14, x1 + 14, y1 + 14, '#2A2C36', '#15161E', r=6)
-    if on > 0: k.save(); k.clipRect(skia.Rect(x0, y0, x1, y1)); FG.cover_art(k, x0, y0, x1, y1); k.restore(); glow(k, (x0 + x1) / 2, (y0 + y1) / 2, 400 * on, '#FF9A6A', int(60 * on))
-    else: g(k, x0, y0, x1, y1, '#1A1C24', '#101218')
+    k.save(); k.clipRect(skia.Rect(x0, y0, x1, y1)); FG.cover_art(k, x0, y0, x1, y1); k.restore(); glow(k, (x0 + x1) / 2, (y0 + y1) / 2, 400 * on, '#FF9A6A', int(60 * on))
+    k.restore()
 @shot('E4 free', T107, trans='cut', beats=(T107,) + B('n107', 'biggest', 'leaked', 'outside', 'Free'))
 def e4_free(c, t):
-    cam = cam_lerp(t, [(T107, dict(x=0, y=160, zoom=1.9)), (L1('n107') + .3, dict(x=0, y=40, zoom=1.0))])
+    cam = cam_lerp(t, [(T107, dict(x=140, y=120, zoom=1.5)), (L1('n107') + .3, dict(x=0, y=40, zoom=1.0))])
     def act(k): contact(k, 960, 800, 26); kit.draw_char(k, 960, 800, .25, KUR, hat=True, rim=RIM_WARM, eyes='dot', mouth='flat', face=.3, pupil=.6)
-    COURT.frame(c, t, cam, actors=act, lives={'sky': lambda k, tt: billboard(k, tt, ku(t, K('n107', 'leaked', -.2), .3)),
+    COURT.frame(c, t, cam, actors=act, lives={'sky': lambda k, tt: billboard(k, tt, ku(t, K('n107', 'leaked', -.5), .6)),
                                                'fore': lambda k, tt: press(k, tt, (K('n107', 'biggest'), K('n107', 'outside')))})
     if t >= K('n107', 'Four'): WG.tag(c, '4 DAYS AFTER LAUNCH', 420, 160, ku(t, K('n107', 'Four'), .4), rot=-4, size=40)
-    typed(c, 'FREE.', t, K('n107', 'Free', -.1), .3, y=920, size=80, gold_words=('FREE.',))
+    typed(c, 'FREE.', t, K('n107', 'Free', -.1), .3, y=840, size=80, gold_words=('FREE.',))
 
 # ------------------------------------------------------------------ n108-n110 the judge's words, the online limits
 def quote_card(c, t, t1, t2=None):

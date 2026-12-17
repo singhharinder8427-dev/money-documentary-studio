@@ -75,6 +75,25 @@ def captions(c, t):
                 c.drawString(w[0] + ' ', x, 1030, f, st); c.drawString(w[0] + ' ', x, 1030, f, fp(colr)); x += f.measureText(w[0] + ' ')
             return
 
+# ------------------------------------------------------------------ tag safety (QA 13 Dec v3: tags sat on the captions and ran off the screen edges)
+_ORIG_TAG = WG.tag
+TAG_SAFE = [True]                                                    # off during whip pans (both shots slide off-screen on purpose)
+def _safe_tag(c, s, x, y, u, rot=-6, hang=None, size=40, color=NAVY):
+    if TAG_SAFE[0]:
+        m = c.getTotalMatrix(); inv = skia.Matrix()
+        if m.invert(inv):
+            f = skia.Font(F_LABEL, size); w = f.measureText(s.upper()) + 70; h = size * 1.5
+            r = m.mapRect(skia.Rect(x - w / 2 - 8, y - h / 2 - 12, x + w / 2 + 8, y + h / 2 + 14)); dx = dy = 0
+            if r.bottom() > 962: dy = 962 - r.bottom()
+            elif r.top() < 16: dy = 16 - r.top()
+            if r.right() > 0 and r.left() < W:
+                if r.left() < 24: dx = 24 - r.left()
+                elif r.right() > W - 24: dx = W - 24 - r.right()
+            if dx or dy:
+                p = m.mapXY(x, y); q = inv.mapXY(p.x() + dx, p.y() + dy); x, y = q.x(), q.y()
+    return _ORIG_TAG(c, s, x, y, u, rot, hang, size, color)
+WG.tag = _safe_tag
+
 # ------------------------------------------------------------------ HUD helpers
 def dtag(c, t, t0, s, t1=1e9):
     if t0 <= t < t1 + .3: a = clamp((t1 + .3 - t) / .3); c.saveLayerAlpha(None, int(255 * a)); WG.date_tag(c, s, clamp((t - t0) / .6)); c.restore()
@@ -98,8 +117,11 @@ def desk_top(c, t, light=1.0):
     c.save(); c.translate(260, 900); c.rotate(-20); g(c, -150, -9, 150, 9, '#1B2340', '#0B1230', r=8); c.drawRect(skia.Rect(-40, -10, -20, 10), fp(GOLD)); c.restore()
 
 
-def pop_k2(t, t0, d=.25):
-    u = clamp((t - t0) / d); return 0 if u <= 0 else (1 + .14 * math.sin(u * math.pi) * (1 - u) if u < 1 else 1.0)
+def pop_k2(t, t0, d=.3):
+    """Pop-in that GROWS from 0 with a small overshoot (easeOutBack). Before 13 Dec it jumped to full size in one frame - the 'glitchy animation'."""
+    u = clamp((t - t0) / d)
+    if u <= 0: return 0
+    return 1.0 if u >= 1 else 1 + 2.70158 * (u - 1) ** 3 + 1.70158 * (u - 1) ** 2
 def ku(t, t0, d=.5): return ease(clamp((t - t0) / d))                     # eased 0..1 from t0 over d
 def zoom_c(c, z, cx=960, cy=540): c.translate(cx, cy); c.scale(z, z); c.translate(-cx, -cy)
 
@@ -182,11 +204,15 @@ def shot_at(t):
     return len(SHOTS) - 1 if t >= SHOTS[-1]['t0'] else None
 def _blend(c, t, prev, cur, k, kind):
     if kind == 'whip':
-        e = ease(k); bl = 40 * math.sin(math.pi * k); c.saveLayer(None, skia.Paint(ImageFilter=skia.ImageFilters.Blur(bl + .01, .01)))
-        c.save(); c.translate(-W * e, 0); prev['draw'](c, min(t, prev['t1'] - 1e-3)); c.restore()
-        c.save(); c.translate(W * (1 - e), 0); cur['draw'](c, t); c.restore(); c.restore()
+        TAG_SAFE[0] = False
+        try: _whip(c, t, prev, cur, k)
+        finally: TAG_SAFE[0] = True
     else:
         prev['draw'](c, min(t, prev['t1'] - 1e-3)); c.saveLayerAlpha(None, int(255 * ease(k))); cur['draw'](c, t); c.restore()
+def _whip(c, t, prev, cur, k):
+    e = ease(k); bl = 40 * math.sin(math.pi * k); c.saveLayer(None, skia.Paint(ImageFilter=skia.ImageFilters.Blur(bl + .01, .01)))
+    c.save(); c.translate(-W * e, 0); prev['draw'](c, min(t, prev['t1'] - 1e-3)); c.restore()
+    c.save(); c.translate(W * (1 - e), 0); cur['draw'](c, t); c.restore(); c.restore()
 def frame(c, t):
     c.clear(skia.ColorBLACK); i = shot_at(t)
     if i is None: return

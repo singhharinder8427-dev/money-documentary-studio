@@ -31,7 +31,7 @@ def e1_street(c, t):
 T9 = K('n009', dt=-.1)
 @shot('E1 bedroom', T9, trans='through', beats=(T9,) + B('n009', 'Arion'))
 def e1_bedroom(c, t):
-    cam = cam_lerp(t, [(T9, dict(x=200, y=-60, zoom=1.35)), (L1('n009') + .2, dict(x=120, y=-20, zoom=1.15))])
+    cam = cam_lerp(t, [(T9, dict(x=-190, y=-60, zoom=1.35)), (L1('n009') + .2, dict(x=-250, y=-20, zoom=1.15))])   # Kurtaj clear of his name tag
     BEDROOM.frame(c, t, cam, lives={'back': lambda k, tt: screens(k, tt)}, actors=lambda k: kur_seat(k, t, face=.5 + .1 * math.sin(t)))
     name_tag(c, t, K('n009', 'Arion', -.2), 'ARION KURTAJ', 'OXFORDSHIRE, 16')
 
@@ -43,7 +43,7 @@ def e1_chat(c, t):
     x0, y0, x1, y1 = SCR; g(c, x0, y0, x1, y1, '#101A36', '#0B1230'); g(c, x0, y0, x1, y0 + 70, '#2A3A7A', '#22306A')
     text(c, 'group chat', x0 + 30, y0 + 48, 34, '#BFE4FF', F_LABEL)
     t_name = K('n010', 'calls'); nm = 'LAPSUS$'; shown = int(clamp((t - t_name) / .5) * len(nm))
-    if shown: text(c, nm[:shown], (x0 + x1) / 2, y0 + 250, 150, WHITE, F_TITLE, 'center')
+    if shown: text(c, nm[:shown], (x0 + x1) / 2, y0 + 250, 160, WHITE, F_LABEL, 'center')   # Barlow: the slab $ read as 'LAPSUSS$'
     for i in range(6):                                                  # anonymous avatars pop in
         ti = K('n010', 'hacking') + i * .22
         if t >= ti:
@@ -68,7 +68,7 @@ def e1_giants(c, t):
         OF.pin(c, x, y - 120); pins.append((x, y - 120))
     for (a, b), (cc_, d) in zip(pins, pins[1:]):
         p = skia.Path(); p.moveTo(a, b); p.quadTo((a + cc_) / 2, b + 60, cc_, d); c.drawPath(p, kit.ink(5, RED))
-    text(c, 'LAPSUS$ TARGETS', 960, 230, 64, INK, TYPE_FONT, 'center')
+    text(c, 'LAPSUS$ TARGETS', 960, 364, 46, INK, TYPE_FONT, 'center')   # on the paper, under the stage's string
     c.restore()
 
 # n012 the tricks: fake caller ID, SIM card, cash envelope
@@ -101,7 +101,7 @@ def e1_shop(c, t):
     cam = cam_lerp(t, [(T13, dict(x=0, y=-40, zoom=1.0)), (L1('n013') + .1, dict(x=-120, y=-160, zoom=1.35))])
     SHOP.frame(c, t, cam, actors=lambda k: (contact(k, 1200, 900, 44), kit.draw_char(k, 1200, 900, .45, KUR, hat=True, rim=RIM_NIGHT, face=-.6, pupil=-.8, eyes='dot', mouth='flat',
                                                                                       legs=walk_legs(t) if t < K('n013', 'phone') else None)))
-    if t >= K('n013', 'phone'): WG.tag(c, 'BT  /  EE', 960, 900, ku(t, K('n013', 'phone'), .4), rot=-4, size=44)
+    if t >= K('n013', 'phone'): WG.tag(c, 'BT  /  EE', 1060, 860, ku(t, K('n013', 'phone'), .4), rot=-4, size=44)
 
 # n014 through the shop door into the server aisle; two racks turn red
 T14 = K('n014', dt=-.1)
@@ -139,27 +139,31 @@ T17 = K('n017', dt=-.1)
 @shot('E1 ransom 4M', T17, trans='whip', beats=(T17,) + B('n017', 'ransom', 'million') + B('n018', 'Nobody'))
 def e1_ransom(c, t):
     desk_top(c, t); z = 1.0 + .08 * ku(t, T17, 3.5); c.save(); zoom_c(c, z)
-    sl = ku(t, K('n017', 'ransom', -.25), .35); ransom_note(c, 960 + 900 * (1 - sl), 600, 500, -4, demand='', to='TO: BT / EE', u=1.0)
+    sl = ku(t, K('n017', 'ransom', -.25), .35); ransom_note(c, 960 + 900 * (1 - sl), 540, 500, -4, demand='', to='TO: BT / EE', u=1.0)
     v = 4e6 * ease_out(clamp((t - K('n017', 'million', -.5)) / .8)) if t > K('n017', 'million', -.5) else 0
-    WG.counter(c, 0, 0, 0, v, 1.0, unit='$', loss=False, size=58, panel=False, box=(760, 600, 1150, 700))
-    if t >= K('n018', 'Nobody', -.05): round_stamp(c, 'RANSOM', 'UNPAID', 1120, 860, 120, rot=-14)
+    dx_ = 900 * (1 - sl); WG.counter(c, 0, 0, 0, v, 1.0, unit='$', loss=False, size=58, panel=False, box=(760 + dx_, 540, 1150 + dx_, 640))   # rides on the note
+    if t >= K('n018', 'Nobody', -.05): round_stamp(c, 'RANSOM', 'UNPAID', 1050, 790, 105, rot=-14)
     c.restore()
     typed(c, 'NOBODY PAYS.', t, K('n018', 'Nobody'), .6, y=110, size=64, gold_words=('PAYS.',))
 
 # n019 Nvidia: the glass door, the badge roll spills out
 T19 = K('n019', dt=-.1)
+SIGN_X, SIGN_S = 915, 1.0
 @shot('E1 nvidia door', T19, trans='whip', beats=(T19,) + B('n019', 'February', 'Nvidia', 'Logins', '71,000'))
 def e1_nvidia(c, t):
     cam = ku(t, T19, 4.5); c.save(); zoom_c(c, 1.0 + .12 * cam, 960, 420 + 260 * cam)
     g(c, 0, 0, W, 860, '#2A2F4A', '#1C2036'); g(c, 0, 860, W, H, '#3A3E58', '#24283E')
-    g(c, 560, 120, 1360, 860, '#9FB8CC', '#6E8AA4'); c.drawRect(skia.Rect(950, 120, 970, 860), fp('#2A2F4A'))   # glass double door
-    for x in (560, 960): c.drawLine(x + 60, 140, x + 220, 840, kit.ink(10, '#FFFFFF', 40))
-    nvidia_logo(c, 960, 360, 1.3, 'NVIDIA', on_dark=False)
-    if t >= K('n019', 'Logins', -.2): badge_roll(c, 960, 820, ku(t, K('n019', 'Logins', -.2), 1.4), 14, 150)
+    g(c, 560, 300, 1360, 860, '#9FB8CC', '#6E8AA4'); c.drawRect(skia.Rect(950, 300, 970, 860), fp('#2A2F4A'))   # glass double door
+    for x in (560, 960): c.drawLine(x + 60, 320, x + 200, 840, kit.ink(10, '#FFFFFF', 40))
+    g(c, 540, 280, 1380, 300, '#3A3E58', '#2A2F4A')                                                              # door frame head
+    shadow(c, 500, 110, 1420, 240, 60, 12); g(c, 500, 110, 1420, 240, '#14161E', '#0B0C12', r=10)                 # lit sign plate above the door (QA 13 Dec: the logo hung off the glass)
+    glow(c, 960, 175, 520, '#76B900', 40)
+    nvidia_logo(c, SIGN_X, 175, SIGN_S, 'NVIDIA', on_dark=True)
+    if t >= K('n019', 'Logins', -.2): badge_roll(c, 960, 560, ku(t, K('n019', 'Logins', -.2), 1.4), 14, 100)   # smaller spill: stays above the captions
     c.restore()
     dtag(c, t, K('n019', 'February'), 'FEB 2022')
     if t >= K('n019', '71,000'):
-        WG.counter(c, 960, 160, 0, 71000 * ease_out(clamp((t - K('n019', '71,000')) / .7)), 1.0, unit='', size=70, suffix='+ LOGINS')
+        WG.counter(c, 960, 400, 0, 71000 * ease_out(clamp((t - K('n019', '71,000')) / .7)), 1.0, unit='', size=70, suffix='+ LOGINS')
 
 # n020 the graphics card + the strange note
 T20 = K('n020', dt=-.1)
@@ -168,8 +172,9 @@ def e1_gpu(c, t):
     desk_top(c, t); c.save(); zoom_c(c, 1.0 + .07 * ku(t, T20, 4))
     gpu(c, 900, 560, 760, -3, lock=1 - ku(t, K('n020', 'Unlock'), .5))
     if t >= K('n020', 'crypto', -.2):
-        k = pop_k2(t, K('n020', 'crypto', -.2)); c.save(); c.translate(1420, 300); c.scale(k, k); card(c, 0, 0, 380, 220, 6, kind='lined')
-        T(c, 'UNLOCK THE', 80, 100, 40, INK, TYPE_FONT); T(c, 'CARDS - OR ELSE', 80, 150, 40, INK, TYPE_FONT); c.restore(); c.restore(); OF.pin(c, 1420, 200)
+        k = pop_k2(t, K('n020', 'crypto', -.2)); c.save(); c.translate(1340, 300); c.scale(k, k); card(c, 0, 0, 470, 220, 6, kind='lined')
+        T(c, 'UNLOCK THE', 60, 100, 40, INK, TYPE_FONT); T(c, 'CARDS - OR ELSE', 60, 150, 40, INK, TYPE_FONT); c.restore(); c.restore()
+        if k > .6: OF.pin(c, 1340, 200)
     c.restore()
     typed(c, 'THE STRANGEST RANSOM NOTE', t, K('n020', 'strangest', -.2), 1.0, y=940, size=56, gold_words=('STRANGEST',))
 
@@ -205,11 +210,11 @@ T22 = K('n022', dt=-.1)
 @shot('E1 bitcoin chest', T22, trans='dissolve', beats=(T22,) + B('n022', '300', 'About') + B('n023', 'Nobody', 'proven'))
 def e1_chest(c, t):
     desk_top(c, t, .8); c.save(); zoom_c(c, 1.0 + .08 * ku(t, T22, 5), 960, 620)
-    btc_chest(c, 960, 860, 700, fill_=1.0, lid=ku(t, K('n022', '300', -.2), .5), t=t)
+    btc_chest(c, 960, 900, 620, fill_=1.0, lid=ku(t, K('n022', '300', -.2), .5), t=t)
     if t >= K('n022', 'About'): WG.tag(c, 'CLAIMED: $14M?', 1380, 430, ku(t, K('n022', 'About'), .4), rot=6, size=46)
     if t >= K('n023', 'Nobody', -.1): WG.sticky(c, '?', 700, 420, ku(t, K('n023', 'Nobody', -.1), .3), rot=-8, w=200)
     c.restore()
-    typed(c, 'NEVER PROVEN', t, K('n023', 'proven', -.4), .6, y=150, size=70)
+    typed(c, 'NEVER PROVEN', t, K('n023', 'proven', -.4), .6, y=75, size=60)
 
 # n024 the dad in the doorway
 T24 = K('n024', dt=-.1)
@@ -236,7 +241,7 @@ def e1_arrests(c, t):
             ti = K('n025', 'seven', -.1) + i * .1
             if t < ti: continue
             x = 450 + i * 170; sw = math.sin((t - ti) * 6) * 6 * (1 - clamp((t - ti) / 1.2))
-            c.save(); c.translate(x, 330); c.rotate(sw); c.drawLine(0, 0, 0, 60, kit.ink(3, '#D8D2C2'))
+            c.save(); c.translate(x, 330); c.rotate(sw); kk = pop_k2(t, ti, .3); c.scale(kk, kk); c.drawLine(0, 0, 0, 60, kit.ink(3, '#D8D2C2'))
             young = age == 16 and t >= K('n025', 'youngest', -.1)
             card(c, 0, 150, 130, 190, 0, col='#FFF6D8' if young else '#F4EFE2'); T(c, 'LAPSUS$', 18, 60, 22, INK, TYPE_FONT); T(c, f'AGE {age}', 18, 120, 34, RED if young else INK, F_LABEL)
             c.restore(); c.restore(); c.drawCircle(x, 330, 8, fp(GOLD))

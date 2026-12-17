@@ -148,7 +148,7 @@ def _uber_back(c):
     for x in range(-OX, LW - OX, 300): c.drawRect(skia.Rect(x, -OY, x + 14, 660), fp('#2A2F44'))   # window mullions
     c.drawRect(skia.Rect(-OX, 640, LW - OX, 660), fp('#2A2F44'))
     # black feature wall (right) with the white Uber wordmark
-    g(c, 1460, -OY, LW - OX, 900, '#111111', UBER_BLK); uber_mark(c, 1700, 360, 130)
+    g(c, 1460, -OY, LW - OX, 900, '#111111', UBER_BLK)   # wordmark drawn live (uber_wall_mark): fades instead of being cut
     g(c, -OX, 660, LW - OX, LH - OY, '#4A4E5E', '#33364A')                              # floor
     # plants
     for px in (70, 1800):
@@ -160,7 +160,10 @@ def _uber_desks(c):
         g(c, x - 230, y, x + 230, y + 22, '#F6F6F4', '#DCDCD8'); g(c, x - 222, y + 22, x - 210, y + 172, '#BFC2CA', '#9EA2AA'); g(c, x + 210, y + 22, x + 222, y + 172, '#BFC2CA', '#9EA2AA')
         for k in (-1, 1):
             mx = x + k * 105; g(c, mx - 90, y - 130, mx + 90, y - 22, '#15161E', '#0B0C12', r=5); g(c, mx - 6, y - 22, mx + 6, y, '#2A2C36', '#1A1B22')
-UBER = Set25('uber', [('back', .6, _uber_back), ('desks', .85, _uber_desks)], actors_after='desks', subject=(960, 600))
+def uber_wall_mark(c, t=0):
+    a = edge_alpha(c, 1580, 300, 1820, 420)
+    if a > 0: c.saveLayerAlpha(None, int(255 * a)); uber_mark(c, 1700, 360, 130); c.restore()
+UBER = Set25('uber', [('back', .6, _uber_back), ('desks', .85, _uber_desks)], actors_after='desks', subject=(960, 600)); UBER.always = {'back': uber_wall_mark}
 def uber_screens(c, t, off=0.0):
     """desks layer: the chat on every monitor; off 0..1 = all screens go dark one after another (Uber shuts its chat down)."""
     for i, (x, y) in enumerate(UBER_DESKS):

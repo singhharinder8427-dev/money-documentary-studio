@@ -51,6 +51,7 @@ class Set25:
         for nm, k, _ in self.layers:
             if nm in skip: continue
             c.save(); cam_apply(c, cam, k); c.save(); c.translate(-OX, -OY); c.scale(1 / SC, 1 / SC); c.drawImage(img[nm], 0, 0); c.restore()
+            if nm in getattr(self, 'always', {}): self.always[nm](c, t)
             if nm in lives: lives[nm](c, t)
             c.restore()
             if nm == self.actors_after:
@@ -61,6 +62,12 @@ class Set25:
             if brandvig.ON: brandvig.paint(c, *(subject or self.subject))
             c.restore()
             if actors: c.save(); cam_apply(c, cam, .9); actors(c); c.restore()
+
+def edge_alpha(c, x0, y0, x1, y1, m=20):
+    """0..1: fades a sign/word out as the camera starts to cut it (fully inside = 1, 10% cut = 0). QA 13 Dec v3."""
+    r = c.getTotalMatrix().mapRect(skia.Rect(x0, y0, x1, y1))
+    vis = max(0, min(r.right(), W - m) - max(r.left(), m)) * max(0, min(r.bottom(), H - m) - max(r.top(), m)) / max(1, r.width() * r.height())
+    return clamp((vis - .9) / .1)
 
 # ------------------------------------------------------------------ small drawing helpers
 def text(c, s, x, y, size, colr, tf=F_LABEL, align='left', a=255):

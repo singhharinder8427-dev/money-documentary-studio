@@ -25,6 +25,7 @@ def _court_sky(c):
         x = -240 + k * 64; c.drawCircle(x, 640 - (k % 3) * 10, 58 + (k % 4) * 8, fp('#6E9A72'))
     g(c, -OX, 640, LW - OX, 760, '#7FA585', '#5F8A69')
 def _court_building(c):
+    g(c, -OX, 740, LW - OX, LH - OY, '#D2CCC0', '#A8A294')                    # paving under the building too: no gap when the camera tilts
     x0, x1, y0, y1 = 140, 1780, 330, 770
     shadow(c, x0, y1 - 30, x1, y1 + 12, 120, 16)
     g(c, x0, y0, x1, y1, '#E3E6EA', '#B8BEC6')                                # light-grey cladding
@@ -70,15 +71,22 @@ def _court_fore(c):
         for k, (dx, dy, r) in enumerate(((0, -h, 110), (-70, -h + 60, 90), (70, -h + 50, 95), (0, -h + 120, 80))):
             c.drawCircle(x + dx, 860 + dy, r, sp(linear(0, 860 + dy - r, 0, 860 + dy + r, [col('#5FA868'), col('#3E7D48')])))
     # name sign (monolith) on the forecourt
-    sx = 1640; shadow(c, sx - 150, 800, sx + 170, 860, 110, 10)
-    g(c, sx - 160, 690, sx + 160, 850, '#20305A', '#141F3D', r=6)
-    text(c, 'WOOLWICH', sx, 748, 40, WHITE, F_TITLE, 'center'); text(c, 'CROWN COURT', sx, 800, 40, WHITE, F_TITLE, 'center')
-    c.drawRect(skia.Rect(sx - 120, 818, sx + 120, 822), fp(GOLD))
     # railings + lamp post
     for x in range(-200, 600, 26): c.drawLine(x, 900, x, 960, kit.ink(4, '#2A2E36'))
     c.drawLine(-200, 904, 600, 904, kit.ink(5, '#2A2E36')); c.drawLine(-200, 956, 600, 956, kit.ink(5, '#2A2E36'))
     g(c, 1840 - 7, 520, 1840 + 7, 940, '#3A3F4A', '#22262E'); g(c, 1810, 500, 1870, 530, '#3A3F4A', '#22262E', r=8); contact(c, 1840, 940, 30)
+def court_sign(c, t=0):
+    """WOOLWICH CROWN COURT monolith, drawn live on the forecourt: it fades out when the camera would cut it (QA 13 Dec v3)."""
+    sx = 1530; r = c.getTotalMatrix().mapRect(skia.Rect(sx - 150, 680, sx + 150, 860))
+    vis = max(0, min(r.right(), W - 20) - max(r.left(), 20)) * max(0, min(r.bottom(), H - 20) - max(r.top(), 20)) / max(1, r.width() * r.height())
+    a = clamp((vis - .9) / .1)
+    if a <= 0: return
+    c.saveLayerAlpha(None, int(255 * a)); shadow(c, sx - 130, 800, sx + 150, 860, 110, 10)
+    g(c, sx - 140, 690, sx + 140, 850, '#20305A', '#141F3D', r=6)
+    text(c, 'WOOLWICH', sx, 750, 32, WHITE, F_TITLE, 'center'); text(c, 'CROWN COURT', sx, 798, 28, WHITE, F_TITLE, 'center')
+    c.drawRect(skia.Rect(sx - 105, 818, sx + 105, 822), fp(GOLD)); c.restore()
 COURT = Set25('court', [('sky', .3, _court_sky), ('building', .7, _court_building), ('fore', 1.0, _court_fore)], actors_after='fore', subject=(960, 620))
+COURT.always = {'fore': court_sign}
 COURT_DOORS = (880, 640, 1040, 770)            # the double doors (building layer coords)
 
 def court_doors(c, t, open_k=0.0):
@@ -91,7 +99,7 @@ def court_doors(c, t, open_k=0.0):
     if open_k > 0: glow(c, mx, y0 + 60, 60 * open_k, '#FFF2C8', int(90 * open_k))
 def press(c, t, flash_t=()):
     """Press photographers on both sides of the steps (faceless silhouettes), camera flashes at the given times."""
-    spots = ((560, 905, 1.6, 1), (650, 935, 1.7, 2), (1290, 915, 1.65, 3), (1380, 945, 1.75, 4), (470, 950, 1.8, 5))
+    spots = ((560, 905, 1.6, 1), (650, 935, 1.7, 2), (1240, 915, 1.65, 3), (1320, 945, 1.75, 4), (470, 950, 1.8, 5))   # right pair moved in: they hid the court sign
     for i, (x, feet, sc_, seed) in enumerate(spots):
         sil(c, x, feet, 100 * sc_, seed=seed, a=165, arms_up=1.0)
         cx_, cy_ = x + 14 * sc_, feet - 100 * sc_
@@ -170,7 +178,7 @@ def forum(c, r, t, t0=0.0, n_tiles=90, title='GTA 6 footage', year='2022'):
     x0, y0, x1, y1 = r; w, h = x1 - x0, y1 - y0; c.save(); c.clipRect(skia.Rect(x0, y0, x1, y1))
     g(c, x0, y0, x1, y1, '#1B2130', '#121826')
     c.drawRect(skia.Rect(x0, y0, x1, y0 + h * .09), fp('#263452'))
-    text(c, 'FORUM', x0 + w * .03, y0 + h * .065, h * .05, WHITE, F_TITLE); text(c, 'Thread', x1 - w * .03, y0 + h * .062, h * .035, '#AFC0E2', F_LABEL, 'right')
+    text(c, 'FORUM', x0 + w * .03, y0 + h * .065, h * .05, WHITE, F_TITLE); text(c, 'Thread', x1 - w * .17, y0 + h * .062, h * .035, '#AFC0E2', F_LABEL, 'right')
     text(c, title, x0 + w * .03, y0 + h * .17, h * .055, WHITE, F_LABEL)
     c.drawCircle(x0 + w * .05, y0 + h * .235, h * .03, fp('#3A4A6A')); rrect(c, x0 + w * .08, y0 + h * .215, x0 + w * .3, y0 + h * .235, 4, fp('#3A4A6A'))
     cols, rows = 10, 9; gx0, gy0, gx1, gy1 = x0 + w * .03, y0 + h * .28, x1 - w * .03, y1 - h * .09

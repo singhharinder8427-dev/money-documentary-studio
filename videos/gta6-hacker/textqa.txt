@@ -1,0 +1,1875 @@
+   0.00-   0.00  EDGE-OFF  S1 office                  "PRIVATE INVESTIGATOR" 2063,368,2205,388   x1
+   0.00-   0.00  EDGE-OFF  S1 office                  "LICENSE  No. 001" 2087,394,2197,414   x1
+   0.00-   0.00  EDGE-OFF  S1 office                  "A - F" 2044,598,2081,615   x1
+   0.00-   0.00  EDGE-OFF  S1 office                  "G - M" 2044,702,2081,719   x1
+   0.00-   0.00  EDGE-OFF  S1 office                  "N - S" 2044,806,2082,823   x1
+   0.00-   0.00  EDGE-OFF  S1 office                  "T - Z" 2044,910,2081,927   x1
+   0.40-   0.80  OVERLAP   S1 office                  "Four " x "days " 81x76   x3
+   0.40-   0.80  OVERLAP   S1 office                  "days " x "after " 81x76   x3
+   0.40-   0.80  OVERLAP   S1 office                  "after " x "GTA " 81x76   x3
+   0.40-   0.80  OVERLAP   S1 office                  "GTA " x "6 " 81x76   x6
+   0.40-   0.80  OVERLAP   S1 office                  "6 " x "made " 81x76   x3
+   1.00-   1.00  EDGE-OFF  S1b case file              "THE DIRTY DOLLAR FILES" 1022,295,2072,410   x1
+   1.00-   2.40  OVERLAP   S1b case file              "Four " x "days " 81x76   x8
+   1.00-   2.40  OVERLAP   S1b case file              "days " x "after " 81x76   x8
+   1.00-   2.40  OVERLAP   S1b case file              "after " x "GTA " 81x76   x8
+   1.00-   2.40  OVERLAP   S1b case file              "GTA " x "6 " 81x76   x16
+   1.00-   2.40  OVERLAP   S1b case file              "6 " x "made " 81x76   x8
+   1.20-   1.20  CLIPPED   S1b case file              "F" 943,469,1081,621 clip (0, 0, 0, 0)   x1
+   1.20-   1.20  CLIPPED   S1b case file              "O" 954,428,1101,586 clip (0, 0, 0, 0)   x3
+   1.20-   1.20  CLIPPED   S1b case file              "L" 973,387,1128,548 clip (0, 0, 0, 0)   x2
+   1.20-   1.20  CLIPPED   S1b case file              "W" 1061,299,1221,453 clip (0, 0, 0, 0)   x1
+   1.20-   1.20  CLIPPED   S1b case file              "T" 1140,268,1293,406 clip (0, 0, 0, 0)   x1
+   1.20-   1.20  CLIPPED   S1b case file              "H" 1189,262,1332,387 clip (0, 0, 0, 0)   x1
+   1.20-   1.20  CLIPPED   S1b case file              "E" 1240,263,1372,373 clip (0, 0, 0, 0)   x2
+   1.20-   1.20  CLIPPED   S1b case file              "M" 1304,260,1442,379 clip (0, 0, 0, 0)   x1
+   1.20-   1.20  CLIPPED   S1b case file              "N" 1388,273,1544,417 clip (0, 0, 0, 0)   x1
+   1.20-   1.20  CLIPPED   S1b case file              "Y" 1464,313,1625,471 clip (0, 0, 0, 0)   x1
+   1.20-   1.20  CLIPPED   S1b case file              "CASE 002" 968,448,1762,823 clip (0, 0, 0, 0)   x1
+   1.20-   2.40  OVERLAP   S1b case file              "CONFIDENTIAL" x "THE DIRTY DOLLAR FILES" 381x12   x7
+   1.20-   1.20  OVERLAP   S1b case file              "THE DIRTY DOLLAR FILES" x "L" 155x43   x12
+   1.20-   2.40  OVERLAP   S1b case file              "F" x "O" 127x117   x28
+   1.20-   2.40  OVERLAP   S1b case file              "O" x "L" 128x120   x63
+   1.20-   2.40  OVERLAP   S1b case file              "L" x "O" 104x97   x42
+   1.20-   2.40  OVERLAP   S1b case file              "W" x "T" 81x107   x14
+   1.20-   2.40  OVERLAP   S1b case file              "T" x "H" 104x119   x14
+   1.20-   2.40  OVERLAP   S1b case file              "H" x "E" 92x110   x14
+   1.20-   2.40  OVERLAP   S1b case file              "E" x "M" 68x110   x21
+   1.20-   2.40  OVERLAP   S1b case file              "M" x "O" 94x116   x14
+   1.20-   2.40  OVERLAP   S1b case file              "N" x "E" 115x127   x14
+   1.20-   2.40  OVERLAP   S1b case file              "Y" x "CASE 002" 161x23   x7
+   2.40-   3.60  CLIPPED   S1b case file              "VI" 644,397,901,566 clip (602, 360, 870, 688)   x14
+   2.40-   3.60  OVERLAP   S1b case file              "VI" x "GRAND THEFT AUTO" 125x35   x14
+   2.40-   2.40  OVERLAP   S1b case file              "CODE IN BOX" x "THE DIRTY DOLLAR FILES" 87x23   x1
+   2.40-   3.60  OVERLAP   S1b case file              "$" x "0" 50x76   x22
+   2.40-   3.60  OVERLAP   S1b case file              "0" x "CASE 002" 60x63   x3
+   2.60-   3.00  OVERLAP   S1b case file              "1" x "," 26x46   x2
+   2.60-   3.60  OVERLAP   S1b case file              "," x "5" 36x45   x22
+   2.60-   3.00  OVERLAP   S1b case file              "2" x "," 25x46   x4
+   2.60-   3.40  OVERLAP   S1b case file              "9" x "," 25x45   x3
+   2.60-   3.60  OVERLAP   S1b case file              "$3.79 " x "billion... " 81x76   x6
+   2.80-   2.80  OVERLAP   S1b case file              "7" x "," 26x46   x1
+   3.00-   3.60  OVERLAP   S1b case file              "3" x "," 25x46   x5
+   3.20-   3.20  OVERLAP   S1b case file              "6" x "," 25x45   x1
+   3.40-   3.40  OVERLAP   S1b case file              "5" x "," 25x45   x1
+   3.80-   5.20  CLIPPED   S1c counter lands          "VI" 126,419,512,672 clip (64, 364, 467, 856)   x16
+   3.80-   4.40  EDGE      S1c counter lands          "DAY ONE" 197,941,449,1043   x4
+   3.80-   5.20  OVERLAP   S1c counter lands          "VI" x "GRAND THEFT AUTO" 187x52   x16
+   3.80-   5.20  OVERLAP   S1c counter lands          "$" x "3" 45x65   x16
+   3.80-   5.20  OVERLAP   S1c counter lands          "3" x "," 37x65   x8
+   3.80-   5.20  OVERLAP   S1c counter lands          "," x "7" 52x65   x39
+   3.80-   5.20  OVERLAP   S1c counter lands          "0" x "," 36x66   x16
+   3.80-   4.80  OVERLAP   S1c counter lands          "$3.79 " x "billion... " 81x76   x6
+   5.40-   5.60  CLIPPED   S2 court                   "VI" 320,394,582,566 clip (277, 357, 551, 691)   x4
+   5.40-   5.40  EDGE-OFF  S2 court                   "WOOLWICH" 3468,1577,4085,1702   x1
+   5.40-   5.40  EDGE-OFF  S2 court                   "CROWN COURT" 3388,1681,4171,1806   x1
+   5.40-   5.60  OVERLAP   S2 court                   "VI" x "GRAND THEFT AUTO" 127x35   x4
+   5.40-   5.60  OVERLAP   S2 court                   "$" x "3" 30x45   x4
+   5.40-   5.60  OVERLAP   S2 court                   "3" x "," 25x45   x2
+   5.40-   5.60  OVERLAP   S2 court                   "," x "7" 35x44   x6
+   5.40-   5.60  OVERLAP   S2 court                   "0" x "," 25x45   x4
+   5.40-   5.40  OVERLAP   S2 court                   "WOOLWICH" x "CROWN COURT" 617x21   x1
+   5.40-   6.60  OVERLAP   S2 court                   "...the " x "guy " 81x76   x7
+   5.40-   6.60  OVERLAP   S2 court                   "guy " x "who " 81x76   x7
+   5.40-   6.60  OVERLAP   S2 court                   "who " x "leaked " 81x76   x7
+   5.40-   6.60  OVERLAP   S2 court                   "leaked " x "it " 81x76   x14
+   5.40-   6.60  OVERLAP   S2 court                   "it " x "walked " 81x76   x7
+   5.60-   5.60  EDGE-OFF  S2 court                   "VI" -1262,394,-1000,566   x2
+   5.60-   5.60  EDGE-OFF  S2 court                   "GRAND THEFT AUTO" -1242,423,-1114,458   x1
+   5.60-   5.60  CLIPPED   S2 court                   "GRAND THEFT AUTO" -1242,423,-1114,458 clip (0, 0, 0, 0)   x1
+   5.60-   5.60  EDGE-OFF  S2 court                   "CODE IN BOX" -1233,341,-1144,372   x1
+   5.60-   5.60  CLIPPED   S2 court                   "CODE IN BOX" -1233,341,-1144,372 clip (0, 0, 0, 0)   x1
+   5.60-   5.60  EDGE-OFF  S2 court                   "DAY ONE" -1214,749,-1042,818   x1
+   5.60-   5.60  CLIPPED   S2 court                   "DAY ONE" -1214,749,-1042,818 clip (0, 0, 0, 0)   x1
+   5.60-   5.60  EDGE-OFF  S2 court                   "$" -857,465,-776,532   x1
+   5.60-   5.60  CLIPPED   S2 court                   "$" -857,465,-776,532 clip (0, 0, 0, 0)   x1
+   5.60-   5.60  EDGE-OFF  S2 court                   "3" -806,473,-771,518   x1
+   5.60-   5.60  CLIPPED   S2 court                   "3" -806,473,-771,518 clip (0, 0, 0, 0)   x1
+   5.60-   5.60  EDGE-OFF  S2 court                   "," -796,462,-715,529   x3
+   5.60-   5.60  CLIPPED   S2 court                   "," -796,462,-715,529 clip (0, 0, 0, 0)   x3
+   5.60-   5.60  EDGE-OFF  S2 court                   "7" -756,471,-720,515   x1
+   5.60-   5.60  CLIPPED   S2 court                   "7" -756,471,-720,515 clip (0, 0, 0, 0)   x1
+   5.60-   5.60  EDGE-OFF  S2 court                   "9" -721,469,-685,514   x1
+   5.60-   5.60  CLIPPED   S2 court                   "9" -721,469,-685,514 clip (0, 0, 0, 0)   x1
+   5.60-   5.60  EDGE-OFF  S2 court                   "0" -686,467,-650,512   x7
+   5.60-   5.60  CLIPPED   S2 court                   "0" -686,467,-650,512 clip (0, 0, 0, 0)   x7
+   5.60-   5.60  EDGE-OFF  S2 court                   "TAKE-TWO" -673,699,-511,760   x1
+   5.60-   5.60  CLIPPED   S2 court                   "TAKE-TWO" -673,699,-511,760 clip (0, 0, 0, 0)   x1
+   5.60-   5.60  EDGE-OFF  S2 court                   "DAY ONE SALES" -714,240,-517,278   x1
+   5.60-   5.60  CLIPPED   S2 court                   "DAY ONE SALES" -714,240,-517,278 clip (0, 0, 0, 0)   x1
+   6.40-   7.20  OVERLAP   S2 court                   "ARION KURTAJ" x "GTA 6 HACKER, 21" 383x11   x5
+   6.80-   7.20  OVERLAP   S2 court                   "out " x "of " 81x76   x6
+   6.80-   7.20  OVERLAP   S2 court                   "of " x "court. " 81x76   x3
+   7.40-   8.40  OVERLAP   S3 sentence                "Seven " x "years. " 81x76   x6
+   8.60-  10.00  OVERLAP   S3 sentence                "Out " x "the " 81x76   x8
+   8.60-  10.00  OVERLAP   S3 sentence                "the " x "same " 81x76   x8
+   8.60-  10.00  OVERLAP   S3 sentence                "same " x "day. " 81x76   x8
+   9.20-   9.20  CLIPPED   S3 sentence                "RELEASED" 456,633,1667,965 clip (0, 0, 0, 0)   x2
+   9.20-   9.20  OVERLAP   S3 sentence                "Six offences - guilty pleas" x "RELEASED" 538x66   x2
+   9.20-   9.20  OVERLAP   S3 sentence                "7 YEARS" x "RELEASED" 562x35   x4
+  10.20-  10.60  EDGE      S4 forum                   "FORUM" 122,36,364,112   x3
+  10.20-  10.40  OVERLAP   S4 forum                   "WOOLWICH CROWN COURT" x "GTA 6 footage  -  leaked" 142x39   x2
+  10.20-  11.00  OVERLAP   S4 forum                   "Back " x "in " 81x76   x10
+  10.20-  11.00  OVERLAP   S4 forum                   "in " x "2022, " 81x76   x5
+  10.60-  14.00  OVERLAP   S4 forum                   "Thread" x "SEPT 2022" 126x34   x18
+  11.20-  13.20  OVERLAP   S4 forum                   "he " x "stole " 81x76   x11
+  11.20-  13.20  OVERLAP   S4 forum                   "stole " x "ninety " 81x76   x11
+  11.20-  13.20  OVERLAP   S4 forum                   "ninety " x "clips " 81x76   x11
+  11.20-  13.20  OVERLAP   S4 forum                   "clips " x "of " 81x76   x22
+  11.20-  13.20  OVERLAP   S4 forum                   "of " x "the " 81x76   x11
+  13.20-  14.60  OVERLAP   S4 forum                   "VI" x "GRAND THEFT AUTO" 117x19   x16
+  13.40-  14.60  OVERLAP   S4 forum                   "most " x "wanted " 81x76   x7
+  13.40-  14.60  OVERLAP   S4 forum                   "wanted " x "game " 81x76   x7
+  13.40-  14.60  OVERLAP   S4 forum                   "game " x "on " 81x76   x7
+  13.40-  14.60  OVERLAP   S4 forum                   "on " x "Earth. " 81x76   x7
+  14.80-  14.80  OVERLAP   S5 hotel                   "VI" x "GRAND THEFT AUTO" 92x15   x2
+  14.80-  15.80  OVERLAP   S5 hotel                   "From " x "a " 81x76   x12
+  14.80-  17.60  OVERLAP   S5 hotel                   "a " x "hotel " 81x76   x15
+  14.80-  15.80  OVERLAP   S5 hotel                   "hotel " x "room. " 81x76   x6
+  16.00-  17.60  OVERLAP   S5 hotel                   "With " x "a " 81x76   x18
+  16.00-  17.60  OVERLAP   S5 hotel                   "TV " x "streaming " 81x76   x9
+  16.00-  17.60  OVERLAP   S5 hotel                   "streaming " x "stick. " 81x76   x9
+  17.80-  17.80  EDGE      S6 cost sheet              "R" 1779,192,1908,300   x1
+  17.80-  17.80  EDGE-OFF  S6 cost sheet              "COST OF THE 2022 HACK" 1892,227,2292,289   x1
+  17.80-  17.80  EDGE-OFF  S6 cost sheet              "Rockstar's estimate" 1899,271,2102,306   x1
+  17.80-  17.80  EDGE-OFF  S6 cost sheet              "Recovery costs" 1794,355,1984,393   x1
+  17.80-  17.80  EDGE-OFF  S6 cost sheet              "Staff time" 1791,407,1923,442   x1
+  17.80-  17.80  EDGE-OFF  S6 cost sheet              "thousands of hours" 2006,418,2245,459   x1
+  17.80-  17.80  EDGE-OFF  S6 cost sheet              "TOTAL" 1773,509,1962,576   x1
+  17.80-  17.80  EDGE-OFF  S6 cost sheet              "$0" 2148,522,2266,597   x1
+  17.80-  20.60  CLIPPED   S6 cost sheet              "VI" 1409,198,1524,271 clip (1391, 181, 1508, 326)   x30
+  17.80-  20.60  SMALL     S6 cost sheet              "CODE IN BOX" h=13   x15
+  17.80-  20.60  OVERLAP   S6 cost sheet              "COST OF THE 2022 HACK" x "Rockstar's estimate" 203x18   x15
+  17.80-  20.60  OVERLAP   S6 cost sheet              "VI" x "GRAND THEFT AUTO" 56x14   x30
+  17.80-  19.40  OVERLAP   S6 cost sheet              "Rockstar " x "says " 81x76   x9
+  17.80-  19.40  OVERLAP   S6 cost sheet              "says " x "it " 81x76   x18
+  17.80-  19.40  OVERLAP   S6 cost sheet              "it " x "cost " 81x76   x9
+  17.80-  19.40  OVERLAP   S6 cost sheet              "cost " x "them " 81x76   x9
+  17.80-  19.40  OVERLAP   S6 cost sheet              "them " x "$5 " 81x76   x9
+  18.80-  20.60  SMALL     S6 cost sheet              "GRAND THEFT AUTO" h=13   x8
+  19.40-  20.60  OVERLAP   S6 cost sheet              "TOTAL" x "$4,999,680" 23x63   x7
+  20.80-  23.00  CLIPPED   S7 follow the money        "VI" 158,196,259,260 clip (142, 180, 245, 309)   x24
+  20.80-  23.00  SMALL     S7 follow the money        "GRAND THEFT AUTO" h=13   x12
+  20.80-  23.00  SMALL     S7 follow the money        "CODE IN BOX" h=11   x12
+  20.80-  23.00  OVERLAP   S7 follow the money        "COST OF THE 2022 HACK" x "Rockstar's estimate" 180x16   x12
+  20.80-  23.00  OVERLAP   S7 follow the money        "TOTAL" x "$5,000,000" 27x58   x12
+  20.80-  23.00  OVERLAP   S7 follow the money        "VI" x "GRAND THEFT AUTO" 49x13   x24
+  20.80-  22.20  OVERLAP   S7 follow the money        "So " x "who " 81x76   x8
+  20.80-  22.20  OVERLAP   S7 follow the money        "who " x "really " 81x76   x8
+  20.80-  22.20  OVERLAP   S7 follow the money        "really " x "paid? " 81x76   x8
+  22.40-  23.00  OVERLAP   S7 follow the money        "Let's " x "follow " 81x76   x4
+  22.40-  23.00  OVERLAP   S7 follow the money        "follow " x "the " 81x76   x4
+  22.40-  23.00  OVERLAP   S7 follow the money        "the " x "money. " 81x76   x4
+  23.20-  23.40  CLIPPED   E1 street                  "VI" 153,173,234,225 clip (140, 160, 223, 264)   x4
+  23.20-  23.40  SMALL     E1 street                  "GRAND THEFT AUTO" h=9   x2
+  23.20-  23.40  SMALL     E1 street                  "CODE IN BOX" h=9   x2
+  23.20-  23.20  EDGE-OFF  E1 street                  "THE HOTEL ROOM" 437,1070,1495,1221   x1
+  23.20-  23.40  EDGE-OFF  E1 street                  "THE DIRTY DOLLAR FILES  -  CASE No. 002" 599,1287,1310,1331   x2
+  23.20-  23.40  OVERLAP   E1 street                  "COST OF THE 2022 HACK" x "Rockstar's estimate" 144x13   x2
+  23.20-  23.40  OVERLAP   E1 street                  "TOTAL" x "$5,000,000" 22x47   x2
+  23.20-  23.40  OVERLAP   E1 street                  "VI" x "GRAND THEFT AUTO" 40x9   x4
+  23.20-  23.20  OVERLAP   E1 street                  "Let's " x "follow " 81x76   x1
+  23.20-  23.20  OVERLAP   E1 street                  "follow " x "the " 81x76   x1
+  23.20-  23.20  OVERLAP   E1 street                  "the " x "money. " 81x76   x1
+  23.40-  23.40  OVERLAP   E1 street                  "THE HOTEL ROOM" x "Rewind " 246x40   x3
+  23.40-  24.80  OVERLAP   E1 street                  "Rewind " x "to " 81x76   x16
+  23.40-  24.80  OVERLAP   E1 street                  "to " x "2021. " 81x76   x8
+  25.00-  26.00  OVERLAP   E1 street                  "OXFORDSHIRE, ENGLAND" x "Oxfordshire, " 182x7   x6
+  26.20-  26.40  OVERLAP   E1 bedroom                 "OXFORDSHIRE, ENGLAND" x "England. " 273x26   x4
+  26.40-  28.40  OVERLAP   E1 bedroom                 "A " x "sixteen-year-old " 81x76   x11
+  26.40-  28.40  OVERLAP   E1 bedroom                 "sixteen-year-old " x "named " 81x76   x11
+  26.40-  28.40  OVERLAP   E1 bedroom                 "named " x "Arion " 81x76   x11
+  26.40-  28.40  OVERLAP   E1 bedroom                 "Arion " x "Kurtaj. " 81x76   x11
+  26.60-  26.60  EDGE-OFF  E1 bedroom                 "EXHIBIT 1" 453,-186,728,-112   x1
+  26.60-  26.60  EDGE      E1 bedroom                 "THE HOTEL ROOM" 435,14,1497,201   x1
+  27.40-  28.40  OVERLAP   E1 bedroom                 "ARION KURTAJ" x "OXFORDSHIRE, 16" 374x11   x6
+  28.60-  29.80  OVERLAP   E1 lapsus chat             "He's " x "part " 81x76   x7
+  28.60-  29.80  OVERLAP   E1 lapsus chat             "part " x "of " 81x76   x14
+  28.60-  29.80  OVERLAP   E1 lapsus chat             "of " x "a " 81x76   x14
+  28.60-  29.80  OVERLAP   E1 lapsus chat             "a " x "hacking " 81x76   x7
+  28.60-  29.80  OVERLAP   E1 lapsus chat             "hacking " x "crew " 81x76   x7
+  30.00-  31.80  OVERLAP   E1 lapsus chat             "that " x "calls " 81x76   x10
+  30.00-  31.80  OVERLAP   E1 lapsus chat             "calls " x "itself " 81x76   x10
+  30.00-  31.80  OVERLAP   E1 lapsus chat             "itself " x "Lapsus$. " 81x76   x10
+  32.00-  32.20  EDGE-OFF  E1 giants                  "group chat" -125,111,62,158   x2
+  32.00-  32.00  EDGE-OFF  E1 giants                  "LAPSUS$ TARGETS" 2275,154,2878,239   x1
+  32.00-  32.00  OVERLAP   E1 giants                  "that " x "calls " 81x76   x1
+  32.00-  32.00  OVERLAP   E1 giants                  "calls " x "itself " 81x76   x1
+  32.00-  32.00  OVERLAP   E1 giants                  "itself " x "Lapsus$. " 81x76   x1
+  32.20-  32.20  EDGE-OFF  E1 giants                  "LAPSUS$" -1384,167,-402,413   x1
+  32.20-  32.20  EDGE-OFF  E1 giants                  "?" -1463,631,-1403,681   x6
+  32.20-  33.80  OVERLAP   E1 giants                  "The " x "crew " 81x76   x9
+  32.20-  33.80  OVERLAP   E1 giants                  "crew " x "goes " 81x76   x9
+  32.20-  33.80  OVERLAP   E1 giants                  "goes " x "after " 81x76   x9
+  32.20-  33.80  OVERLAP   E1 giants                  "after " x "giants. " 81x76   x9
+  36.20-  37.20  OVERLAP   E1 tricks                  "Their " x "tricks " 81x76   x6
+  36.20-  37.20  OVERLAP   E1 tricks                  "tricks " x "aren't " 81x76   x6
+  36.20-  37.20  OVERLAP   E1 tricks                  "aren't " x "fancy. " 81x76   x6
+  37.40-  38.40  OVERLAP   E1 tricks                  "Fake " x "phone " 81x76   x6
+  37.40-  39.80  OVERLAP   E1 tricks                  "phone " x "calls. " 81x76   x13
+  38.60-  39.80  OVERLAP   E1 tricks                  "Stolen " x "phone " 81x76   x7
+  40.00-  42.20  OVERLAP   E1 tricks                  "Even " x "paying " 81x76   x12
+  40.00-  42.20  OVERLAP   E1 tricks                  "paying " x "insiders " 81x76   x12
+  40.00-  42.20  OVERLAP   E1 tricks                  "insiders " x "for " 81x76   x12
+  40.00-  42.20  OVERLAP   E1 tricks                  "for " x "their " 81x76   x12
+  40.00-  42.20  OVERLAP   E1 tricks                  "their " x "passwords. " 81x76   x12
+  42.40-  42.40  EDGE-OFF  E1 phone shop              "OPEN" 1016,1346,1198,1414   x1
+  42.40-  42.40  EDGE-OFF  E1 phone shop              "CAFE" 575,1030,819,1124   x1
+  42.40-  42.40  EDGE-OFF  E1 phone shop              "Shop" 3208,1066,3444,1171   x1
+  42.40-  42.40  EDGE-OFF  E1 phone shop              "SIM ONLY" 1601,1411,2094,1524   x1
+  42.40-  42.40  EDGE-OFF  E1 phone shop              "5G" 3216,1411,3399,1524   x1
+  42.40-  42.40  EDGE-OFF  E1 phone shop              "PUSH" 1447,1666,1542,1708   x1
+  42.40-  42.40  EDGE-OFF  E1 phone shop              "BUS" 3807,1330,4013,1424   x1
+  42.40-  42.40  OVERLAP   E1 phone shop              "CAFE" x "His " 158x14   x2
+  42.40-  43.80  OVERLAP   E1 phone shop              "His " x "own " 81x76   x8
+  42.40-  43.80  OVERLAP   E1 phone shop              "own " x "target " 81x76   x8
+  42.40-  43.80  OVERLAP   E1 phone shop              "target " x "that " 81x76   x8
+  42.40-  43.80  OVERLAP   E1 phone shop              "that " x "summer? " 81x76   x8
+  44.00-  44.60  OVERLAP   E1 phone shop              "A " x "phone " 81x76   x4
+  44.00-  44.60  OVERLAP   E1 phone shop              "phone " x "company. " 81x76   x4
+  44.80-  44.80  EDGE-OFF  E1 server                  "FIRE SUPPRESSION ZONE" 2241,930,2558,972   x1
+  44.80-  44.80  OVERLAP   E1 server                  "A " x "phone " 81x76   x1
+  44.80-  44.80  OVERLAP   E1 server                  "phone " x "company. " 81x76   x1
+  45.00-  46.20  OVERLAP   E1 server                  "He " x "breaks " 81x76   x7
+  45.00-  46.20  OVERLAP   E1 server                  "breaks " x "into " 81x76   x7
+  45.00-  46.20  OVERLAP   E1 server                  "into " x "BT " 81x76   x7
+  45.00-  46.20  OVERLAP   E1 server                  "BT " x "and " 81x76   x7
+  45.00-  46.20  OVERLAP   E1 server                  "and " x "its " 81x76   x7
+  46.40-  47.00  OVERLAP   E1 server                  "mobile " x "network, " 81x76   x4
+  48.00-  48.60  OVERLAP   E1 hijacked phones         "Weeks " x "later, " 81x76   x4
+  48.80-  50.80  OVERLAP   E1 hijacked phones         "customers' " x "phone " 81x76   x11
+  48.80-  50.80  OVERLAP   E1 hijacked phones         "phone " x "numbers " 81x76   x11
+  48.80-  50.80  OVERLAP   E1 hijacked phones         "numbers " x "start " 81x76   x11
+  48.80-  50.80  OVERLAP   E1 hijacked phones         "start " x "getting " 81x76   x11
+  48.80-  50.80  OVERLAP   E1 hijacked phones         "getting " x "hijacked. " 81x76   x11
+  51.00-  51.00  OVERLAP   E1 bank code               "customers' " x "phone " 81x76   x1
+  51.00-  51.00  OVERLAP   E1 bank code               "phone " x "numbers " 81x76   x1
+  51.00-  51.00  OVERLAP   E1 bank code               "numbers " x "start " 81x76   x1
+  51.00-  51.00  OVERLAP   E1 bank code               "start " x "getting " 81x76   x1
+  51.00-  51.00  OVERLAP   E1 bank code               "getting " x "hijacked. " 81x76   x1
+  51.20-  52.80  OVERLAP   E1 bank code               "Whoever " x "controls " 81x76   x9
+  51.20-  52.80  OVERLAP   E1 bank code               "controls " x "your " 81x76   x9
+  51.20-  55.20  OVERLAP   E1 bank code               "your " x "number " 81x76   x17
+  51.20-  52.80  OVERLAP   E1 bank code               "number " x "gets " 81x76   x9
+  51.20-  52.80  OVERLAP   E1 bank code               "gets " x "your " 81x76   x9
+  53.80-  55.20  OVERLAP   E1 bank code               "Including " x "your " 81x76   x8
+  53.80-  55.20  OVERLAP   E1 bank code               "bank " x "codes. " 81x76   x8
+  54.00-  55.20  OVERLAP   E1 bank code               "CODE:" x "4819" 33x83   x14
+  55.40-  55.60  EDGE-OFF  E1 ransom 4M               "TO: BT / EE" 3467,317,3635,364   x2
+  55.40-  55.60  EDGE-OFF  E1 ransom 4M               "PAY US" 3456,367,3726,463   x2
+  55.40-  55.60  EDGE-OFF  E1 ransom 4M               "OR ELSE." 3502,822,3658,871   x2
+  55.40-  55.40  EDGE-OFF  E1 ransom 4M               "$" 2715,609,2816,691   x1
+  55.40-  55.40  EDGE-OFF  E1 ransom 4M               "0" 2781,620,2825,676   x1
+  55.40-  55.60  OVERLAP   E1 ransom 4M               "CODE:" x "4819" 33x83   x4
+  55.40-  59.60  OVERLAP   E1 ransom 4M               "$" x "0" 35x56   x36
+  55.40-  55.40  OVERLAP   E1 ransom 4M               "Including " x "your " 81x76   x1
+  55.40-  55.40  OVERLAP   E1 ransom 4M               "your " x "bank " 81x76   x1
+  55.40-  55.40  OVERLAP   E1 ransom 4M               "bank " x "codes. " 81x76   x1
+  55.60-  55.60  EDGE-OFF  E1 ransom 4M               "YOUR" -982,267,-794,361   x1
+  55.60-  55.60  EDGE-OFF  E1 ransom 4M               "BANK" -809,255,-621,349   x1
+  55.60-  55.60  EDGE-OFF  E1 ransom 4M               "CODE:" -988,351,-758,448   x1
+  55.60-  55.60  EDGE-OFF  E1 ransom 4M               "4819" -791,340,-604,434   x2
+  55.60-  55.60  EDGE-OFF  E1 ransom 4M               "HIS PHONE NOW" -357,223,-103,294   x1
+  55.60-  58.20  OVERLAP   E1 ransom 4M               "Then " x "a " 81x76   x28
+  55.60-  58.20  OVERLAP   E1 ransom 4M               "a " x "ransom " 81x76   x14
+  55.60-  58.20  OVERLAP   E1 ransom 4M               "ransom " x "demand: " 81x76   x14
+  55.60-  58.20  OVERLAP   E1 ransom 4M               "demand: " x "$4 " 81x76   x14
+  55.60-  58.20  OVERLAP   E1 ransom 4M               "$4 " x "million. " 81x76   x14
+  57.00-  57.00  OVERLAP   E1 ransom 4M               "1" x "," 27x51   x1
+  57.00-  59.60  OVERLAP   E1 ransom 4M               "," x "9" 40x51   x28
+  57.00-  57.40  OVERLAP   E1 ransom 4M               "2" x "," 27x51   x2
+  57.20-  57.60  OVERLAP   E1 ransom 4M               "3" x "," 25x49   x3
+  57.20-  59.60  OVERLAP   E1 ransom 4M               "4" x "," 26x49   x11
+  57.60-  57.60  OVERLAP   E1 ransom 4M               "9" x "," 26x49   x1
+  57.80-  59.60  OVERLAP   E1 ransom 4M               "0" x "," 26x50   x10
+  58.60-  59.60  OVERLAP   E1 ransom 4M               "R" x "A" 40x43   x12
+  58.60-  59.60  OVERLAP   E1 ransom 4M               "A" x "N" 37x41   x12
+  58.60-  59.60  OVERLAP   E1 ransom 4M               "N" x "S" 34x40   x12
+  58.60-  59.60  OVERLAP   E1 ransom 4M               "S" x "O" 31x36   x12
+  58.60-  59.60  OVERLAP   E1 ransom 4M               "O" x "M" 29x36   x6
+  58.60-  59.60  OVERLAP   E1 ransom 4M               "Nobody " x "pays. " 81x76   x6
+  59.80-  60.00  OVERLAP   E1 nvidia door             "$" x "4" 32x50   x4
+  59.80-  64.20  OVERLAP   E1 nvidia door             "4" x "," 26x50   x3
+  59.80-  66.60  OVERLAP   E1 nvidia door             "," x "0" 39x50   x20
+  59.80-  66.60  OVERLAP   E1 nvidia door             "0" x "," 26x50   x15
+  59.80-  60.00  OVERLAP   E1 nvidia door             "R" x "A" 40x42   x4
+  59.80-  60.00  OVERLAP   E1 nvidia door             "A" x "N" 37x41   x4
+  59.80-  60.00  OVERLAP   E1 nvidia door             "N" x "S" 34x39   x4
+  59.80-  60.00  OVERLAP   E1 nvidia door             "S" x "O" 30x37   x4
+  59.80-  60.00  OVERLAP   E1 nvidia door             "O" x "M" 29x37   x2
+  59.80-  59.80  OVERLAP   E1 nvidia door             "Nobody " x "pays. " 81x76   x1
+  60.00-  61.40  OVERLAP   E1 nvidia door             "In " x "February " 81x76   x8
+  60.00-  61.40  OVERLAP   E1 nvidia door             "February " x "2022, " 81x76   x8
+  61.60-  62.80  OVERLAP   E1 nvidia door             "the " x "crew " 81x76   x7
+  61.60-  62.80  OVERLAP   E1 nvidia door             "crew " x "hits " 81x76   x7
+  61.60-  62.80  OVERLAP   E1 nvidia door             "hits " x "Nvidia. " 81x76   x7
+  63.00-  65.60  OVERLAP   E1 nvidia door             "Logins " x "for " 81x76   x14
+  63.00-  65.60  OVERLAP   E1 nvidia door             "for " x "more " 81x76   x14
+  63.00-  65.60  OVERLAP   E1 nvidia door             "more " x "than " 81x76   x14
+  63.00-  65.60  OVERLAP   E1 nvidia door             "than " x "71,000 " 81x76   x14
+  63.00-  65.60  OVERLAP   E1 nvidia door             "71,000 " x "employees " 81x76   x14
+  64.00-  64.20  OVERLAP   E1 nvidia door             "5" x "," 36x70   x3
+  64.20-  66.60  OVERLAP   E1 nvidia door             "1" x "+ LOGINS" 36x70   x12
+  64.40-  64.40  OVERLAP   E1 nvidia door             "3" x "+ LOGINS" 36x70   x1
+  64.60-  66.60  OVERLAP   E1 nvidia door             "7" x "1" 22x70   x11
+  65.80-  66.60  OVERLAP   E1 nvidia door             "end " x "up " 81x76   x5
+  65.80-  66.60  OVERLAP   E1 nvidia door             "up " x "online. " 81x76   x5
+  66.80-  67.40  OVERLAP   E1 gpu note                "Their " x "demand? " 81x76   x4
+  67.60-  69.80  OVERLAP   E1 gpu note                "Unlock " x "Nvidia's " 81x76   x12
+  67.60-  69.80  OVERLAP   E1 gpu note                "Nvidia's " x "graphics " 81x76   x12
+  67.60-  69.80  OVERLAP   E1 gpu note                "graphics " x "cards " 81x76   x12
+  67.60-  69.80  OVERLAP   E1 gpu note                "cards " x "for " 81x76   x12
+  67.60-  69.80  OVERLAP   E1 gpu note                "for " x "crypto " 81x76   x12
+  69.40-  72.60  OVERLAP   E1 gpu note                "UNLOCK THE" x "CARDS - OR ELSE" 289x31   x17
+  70.60-  70.60  CLIPPED   E1 gpu note                "T" 669,914,712,965 clip (0, 0, 0, 0)   x1
+  70.60-  72.00  OVERLAP   E1 gpu note                "One " x "of " 81x76   x16
+  70.60-  72.00  OVERLAP   E1 gpu note                "of " x "the " 81x76   x8
+  70.60-  72.00  OVERLAP   E1 gpu note                "the " x "strangest " 81x76   x8
+  70.60-  72.00  OVERLAP   E1 gpu note                "strangest " x "ransom " 81x76   x8
+  70.60-  72.00  OVERLAP   E1 gpu note                "ransom " x "notes " 81x76   x8
+  72.80-  74.40  OVERLAP   E1 doxxed                  "By " x "March " 81x76   x9
+  72.80-  74.40  OVERLAP   E1 doxxed                  "March " x "2022, " 81x76   x9
+  74.60-  75.80  OVERLAP   E1 doxxed                  "rival " x "hackers " 81x76   x7
+  74.60-  75.80  OVERLAP   E1 doxxed                  "hackers " x "turn " 81x76   x7
+  74.60-  75.80  OVERLAP   E1 doxxed                  "turn " x "on " 81x76   x7
+  74.60-  75.80  OVERLAP   E1 doxxed                  "on " x "him. " 81x76   x7
+  76.00-  77.20  OVERLAP   E1 doxxed                  "They " x "post " 81x76   x7
+  76.00-  77.20  OVERLAP   E1 doxxed                  "post " x "his " 81x76   x7
+  76.00-  77.20  OVERLAP   E1 doxxed                  "his " x "name " 81x76   x7
+  76.00-  77.20  OVERLAP   E1 doxxed                  "name " x "and " 81x76   x7
+  76.00-  77.20  OVERLAP   E1 doxxed                  "and " x "home " 81x76   x7
+  77.40-  78.00  OVERLAP   E1 doxxed                  "address " x "online. " 81x76   x4
+  78.20-  78.40  OVERLAP   E1 bitcoin chest           "NAME + HOME ADDRESS" x "B" 63x40   x10
+  78.20-  78.20  OVERLAP   E1 bitcoin chest           "address " x "online. " 81x76   x1
+  78.40-  80.00  OVERLAP   E1 bitcoin chest           "They " x "claim " 81x76   x9
+  78.40-  80.00  OVERLAP   E1 bitcoin chest           "claim " x "he's " 81x76   x9
+  78.40-  80.00  OVERLAP   E1 bitcoin chest           "he's " x "sitting " 81x76   x9
+  78.40-  80.00  OVERLAP   E1 bitcoin chest           "sitting " x "on " 81x76   x9
+  78.40-  80.00  OVERLAP   E1 bitcoin chest           "on " x "300 " 81x76   x9
+  81.20-  84.80  OVERLAP   E1 bitcoin chest           "B" x "CLAIMED: $14M?" 25x91   x163
+  81.20-  82.80  OVERLAP   E1 bitcoin chest           "About " x "$14 " 81x76   x9
+  81.20-  82.80  OVERLAP   E1 bitcoin chest           "$14 " x "million. " 81x76   x9
+  83.40-  84.80  OVERLAP   E1 bitcoin chest           "Nobody " x "has " 81x76   x8
+  83.40-  84.80  OVERLAP   E1 bitcoin chest           "has " x "ever " 81x76   x8
+  83.40-  84.80  OVERLAP   E1 bitcoin chest           "ever " x "proven " 81x76   x8
+  83.40-  84.80  OVERLAP   E1 bitcoin chest           "proven " x "that. " 81x76   x8
+  85.00-  85.00  OVERLAP   E1 dad                     "Nobody " x "has " 81x76   x1
+  85.00-  85.00  OVERLAP   E1 dad                     "has " x "ever " 81x76   x1
+  85.00-  85.00  OVERLAP   E1 dad                     "ever " x "proven " 81x76   x1
+  85.00-  85.00  OVERLAP   E1 dad                     "proven " x "that. " 81x76   x1
+  85.20-  86.60  OVERLAP   E1 dad                     "His " x "dad " 81x76   x8
+  85.20-  86.60  OVERLAP   E1 dad                     "dad " x "tells " 81x76   x8
+  85.20-  86.60  OVERLAP   E1 dad                     "tells " x "the " 81x76   x8
+  85.20-  86.60  OVERLAP   E1 dad                     "the " x "BBC " 81x76   x8
+  85.20-  86.60  OVERLAP   E1 dad                     "BBC " x "he " 81x76   x8
+  86.80-  87.80  OVERLAP   E1 dad                     "thought " x "his " 81x76   x6
+  86.80-  87.80  OVERLAP   E1 dad                     "his " x "son " 81x76   x6
+  86.80-  87.80  OVERLAP   E1 dad                     "son " x "was " 81x76   x6
+  86.80-  87.80  OVERLAP   E1 dad                     "was " x "just " 81x76   x6
+  86.80-  87.80  OVERLAP   E1 dad                     "just " x "playing " 81x76   x6
+  88.00-  88.80  OVERLAP   E1 dad                     "video " x "games. " 81x76   x5
+  89.00-  89.00  EDGE-OFF  E1 seven arrests           "HIS DAD, TO THE BBC" -296,894,30,961   x1
+  89.00-  89.60  OVERLAP   E1 seven arrests           "That " x "same " 81x76   x4
+  89.00-  89.60  OVERLAP   E1 seven arrests           "same " x "month, " 81x76   x4
+  89.60-  94.20  OVERLAP   E1 seven arrests           "POLICE" x "same " 107x40   x48
+  89.80-  91.60  OVERLAP   E1 seven arrests           "police " x "arrest " 81x76   x10
+  89.80-  91.60  OVERLAP   E1 seven arrests           "arrest " x "seven " 81x76   x10
+  89.80-  91.60  OVERLAP   E1 seven arrests           "seven " x "people " 81x76   x10
+  89.80-  91.60  OVERLAP   E1 seven arrests           "people " x "in " 81x76   x20
+  89.80-  91.60  OVERLAP   E1 seven arrests           "in " x "the " 81x76   x10
+  91.80-  92.60  OVERLAP   E1 seven arrests           "Lapsus$ " x "case. " 81x76   x5
+  92.80-  94.20  OVERLAP   E1 seven arrests           "The " x "youngest " 81x76   x8
+  92.80-  94.20  OVERLAP   E1 seven arrests           "youngest " x "is " 81x76   x16
+  92.80-  94.20  OVERLAP   E1 seven arrests           "is " x "16. " 81x76   x8
+  94.40-  95.40  OVERLAP   E1 laptop seized           "The " x "youngest " 81x76   x6
+  94.40-  94.40  OVERLAP   E1 laptop seized           "youngest " x "is " 81x76   x2
+  94.40-  94.40  OVERLAP   E1 laptop seized           "is " x "16. " 81x76   x1
+  94.60-  95.40  OVERLAP   E1 laptop seized           "police " x "catch " 81x76   x5
+  94.60-  95.40  OVERLAP   E1 laptop seized           "catch " x "up. " 81x76   x5
+  95.60-  96.20  OVERLAP   E1 laptop seized           "He's " x "charged. " 81x76   x4
+  95.80-  97.40  OVERLAP   E1 laptop seized           "P" x "O" 23x25   x18
+  95.80-  97.40  OVERLAP   E1 laptop seized           "O" x "L" 21x24   x27
+  95.80-  97.40  OVERLAP   E1 laptop seized           "L" x "I" 20x23   x18
+  95.80-  97.40  OVERLAP   E1 laptop seized           "I" x "C" 22x22   x18
+  95.80-  97.40  OVERLAP   E1 laptop seized           "C" x "E" 17x22   x9
+  96.40-  97.40  OVERLAP   E1 laptop seized           "They " x "take " 81x76   x6
+  96.40-  97.40  OVERLAP   E1 laptop seized           "take " x "his " 81x76   x6
+  96.40-  97.40  OVERLAP   E1 laptop seized           "his " x "laptop. " 81x76   x6
+  97.20-  97.40  OVERLAP   E1 laptop seized           "POLICE" x "CHARGED" 31x32   x2
+  97.60-  97.60  OVERLAP   E1 police car              "POLICE" x "CHARGED" 31x32   x1
+  97.60-  97.60  OVERLAP   E1 police car              "P" x "O" 23x24   x2
+  97.60-  97.60  OVERLAP   E1 police car              "O" x "L" 21x24   x3
+  97.60-  97.60  OVERLAP   E1 police car              "L" x "I" 20x24   x2
+  97.60-  97.60  OVERLAP   E1 police car              "I" x "C" 22x21   x2
+  97.60-  97.60  OVERLAP   E1 police car              "C" x "E" 17x21   x1
+  97.60-  98.60  OVERLAP   E1 police car              "In " x "September " 81x76   x6
+  97.60-  98.60  OVERLAP   E1 police car              "September " x "2022, " 81x76   x6
+  98.80- 100.40  OVERLAP   E1 police car              "they " x "move " 81x76   x9
+  98.80- 100.40  OVERLAP   E1 police car              "move " x "him " 81x76   x9
+  98.80- 100.40  OVERLAP   E1 police car              "him " x "for " 81x76   x9
+  98.80- 100.40  OVERLAP   E1 police car              "for " x "his " 81x76   x9
+  98.80- 100.40  OVERLAP   E1 police car              "his " x "own " 81x76   x9
+ 101.20- 103.00  OVERLAP   E1 hotel room              "To " x "a " 81x76   x20
+ 101.20- 103.00  OVERLAP   E1 hotel room              "a " x "budget " 81x76   x10
+ 101.20- 103.00  OVERLAP   E1 hotel room              "budget " x "hotel " 81x76   x10
+ 101.20- 103.00  OVERLAP   E1 hotel room              "hotel " x "in " 81x76   x20
+ 101.20- 103.00  OVERLAP   E1 hotel room              "in " x "Bicester. " 81x76   x10
+ 103.20- 104.60  OVERLAP   E1 hotel room              "One " x "bed. " 81x76   x8
+ 104.80- 105.60  OVERLAP   E1 hotel rules             "No " x "laptop. " 81x76   x5
+ 105.00- 105.00  SMALL     E1 hotel rules             "NO LAPTOP" h=13   x1
+ 105.80- 106.40  OVERLAP   E1 hotel rules             "Out " x "on " 81x76   x4
+ 105.80- 106.40  OVERLAP   E1 hotel rules             "on " x "bail. " 81x76   x4
+ 106.60- 107.60  OVERLAP   E1 hotel rules             "Watched " x "by " 81x76   x6
+ 106.60- 107.60  OVERLAP   E1 hotel rules             "by " x "police. " 81x76   x6
+ 107.80- 107.80  OVERLAP   E1 detective tv            "Watched " x "by " 81x76   x1
+ 107.80- 107.80  OVERLAP   E1 detective tv            "by " x "police. " 81x76   x1
+ 108.00- 109.60  OVERLAP   E1 detective tv            "They " x "took " 81x76   x9
+ 108.00- 108.80  OVERLAP   E1 detective tv            "took " x "his " 81x76   x5
+ 108.00- 108.80  OVERLAP   E1 detective tv            "his " x "laptop. " 81x76   x5
+ 109.00- 109.60  OVERLAP   E1 detective tv            "left " x "him " 81x76   x4
+ 109.00- 109.60  OVERLAP   E1 detective tv            "him " x "a " 81x76   x8
+ 109.00- 109.60  OVERLAP   E1 detective tv            "a " x "TV. " 81x76   x4
+ 109.40- 109.60  OVERLAP   E1 detective tv            "A" x "T" 12x62   x2
+ 109.80- 109.80  EDGE-OFF  E2 uber office             "Uber" 3504,715,4276,1056   x1
+ 109.80- 113.20  EDGE-OFF  E2 uber office             "NINETY CLIPS" 542,1010,1435,1164   x2
+ 109.80- 109.80  EDGE-OFF  E2 uber office             "THE DIRTY DOLLAR FILES  -  CASE No. 002" 599,1227,1310,1273   x1
+ 109.80- 110.00  OVERLAP   E2 uber office             "A" x "TV." 12x62   x2
+ 109.80- 109.80  OVERLAP   E2 uber office             "NINETY CLIPS" x "They " 196x34   x5
+ 109.80- 109.80  OVERLAP   E2 uber office             "They " x "left " 81x76   x1
+ 109.80- 109.80  OVERLAP   E2 uber office             "left " x "him " 81x76   x1
+ 109.80- 109.80  OVERLAP   E2 uber office             "him " x "a " 81x76   x2
+ 109.80- 113.20  OVERLAP   E2 uber office             "a " x "TV. " 81x76   x18
+ 110.00- 110.00  OVERLAP   E2 uber office             "THE DIRTY DOLLAR FILES  -  CASE No. 002" x "So " 145x22   x6
+ 110.00- 111.40  OVERLAP   E2 uber office             "So " x "what " 81x76   x8
+ 110.00- 111.40  OVERLAP   E2 uber office             "what " x "can " 81x76   x8
+ 110.00- 111.40  OVERLAP   E2 uber office             "can " x "a " 81x76   x16
+ 110.00- 111.40  OVERLAP   E2 uber office             "kid " x "with " 81x76   x8
+ 111.60- 113.20  OVERLAP   E2 uber office             "no " x "laptop " 81x76   x9
+ 111.60- 113.20  OVERLAP   E2 uber office             "laptop " x "do " 81x76   x9
+ 111.60- 113.20  OVERLAP   E2 uber office             "do " x "from " 81x76   x9
+ 111.60- 113.20  OVERLAP   E2 uber office             "from " x "a " 81x76   x18
+ 113.20- 113.20  EDGE-OFF  E2 uber office             "EXHIBIT 2" 453,-331,728,-258   x1
+ 114.20- 114.80  OVERLAP   E2 uber office             "September " x "15, " 81x76   x4
+ 116.00- 116.80  OVERLAP   E2 uber office             "San " x "Francisco. " 81x76   x5
+ 117.00- 118.60  OVERLAP   E2 stranger inside         "Uber's " x "staff " 81x76   x9
+ 117.00- 118.60  OVERLAP   E2 stranger inside         "staff " x "open " 81x76   x9
+ 117.00- 118.60  OVERLAP   E2 stranger inside         "open " x "their " 81x76   x9
+ 117.00- 118.60  OVERLAP   E2 stranger inside         "their " x "work " 81x76   x9
+ 117.00- 118.60  OVERLAP   E2 stranger inside         "work " x "chat. " 81x76   x9
+ 118.80- 120.20  OVERLAP   E2 stranger inside         "Someone " x "is " 81x76   x16
+ 118.80- 120.20  OVERLAP   E2 stranger inside         "is " x "already " 81x76   x8
+ 118.80- 120.20  OVERLAP   E2 stranger inside         "already " x "inside. " 81x76   x8
+ 120.40- 120.40  OVERLAP   E2 data copied             "Someone " x "is " 81x76   x2
+ 120.40- 120.40  OVERLAP   E2 data copied             "is " x "already " 81x76   x1
+ 120.40- 120.40  OVERLAP   E2 data copied             "already " x "inside. " 81x76   x1
+ 120.60- 121.80  OVERLAP   E2 data copied             "Data " x "gets " 81x76   x7
+ 120.60- 121.80  OVERLAP   E2 data copied             "gets " x "copied. " 81x76   x7
+ 122.00- 122.60  OVERLAP   E2 data copied             "Accounts " x "get " 81x76   x4
+ 122.00- 122.60  OVERLAP   E2 data copied             "get " x "deleted. " 81x76   x4
+ 122.20- 122.20  SMALL     E2 data copied             "ACCOUNTS DELETED" h=8   x1
+ 122.40- 122.60  OVERLAP   E2 data copied             "ACCOUNTS DELETED" x "Accounts " 148x52   x2
+ 122.80- 122.80  OVERLAP   E2 announces               "Accounts " x "get " 81x76   x1
+ 122.80- 122.80  OVERLAP   E2 announces               "get " x "deleted. " 81x76   x1
+ 123.00- 124.40  OVERLAP   E2 announces               "The " x "hacker " 81x76   x8
+ 123.00- 124.40  OVERLAP   E2 announces               "hacker " x "even " 81x76   x8
+ 123.00- 124.40  OVERLAP   E2 announces               "even " x "announces " 81x76   x8
+ 123.00- 124.40  OVERLAP   E2 announces               "announces " x "the " 81x76   x8
+ 123.00- 124.40  OVERLAP   E2 announces               "the " x "breach " 81x76   x8
+ 125.00- 126.60  OVERLAP   E2 announces               "right " x "in " 81x76   x18
+ 125.00- 126.60  OVERLAP   E2 announces               "in " x "Uber's " 81x76   x9
+ 125.00- 126.60  OVERLAP   E2 announces               "Uber's " x "own " 81x76   x9
+ 125.00- 126.60  OVERLAP   E2 announces               "own " x "chat. " 81x76   x9
+ 126.80- 126.80  EDGE-OFF  E2 shut down               "MAIN" 3040,599,3115,633   x1
+ 126.80- 126.80  EDGE-OFF  E2 shut down               "ON" 3150,683,3196,712   x1
+ 126.80- 126.80  EDGE-OFF  E2 shut down               "OFF" 3147,813,3201,842   x1
+ 126.80- 126.80  OVERLAP   E2 shut down               "right " x "in " 81x76   x2
+ 126.80- 126.80  OVERLAP   E2 shut down               "in " x "Uber's " 81x76   x1
+ 126.80- 126.80  OVERLAP   E2 shut down               "Uber's " x "own " 81x76   x1
+ 126.80- 126.80  OVERLAP   E2 shut down               "own " x "chat. " 81x76   x1
+ 127.00- 127.00  EDGE-OFF  E2 shut down               "IN UBER'S OWN CHAT" -812,114,-452,181   x1
+ 127.00- 128.00  OVERLAP   E2 shut down               "Uber " x "has " 81x76   x6
+ 127.00- 128.00  OVERLAP   E2 shut down               "has " x "to " 81x76   x12
+ 127.00- 129.40  OVERLAP   E2 shut down               "to " x "shut " 81x76   x13
+ 127.00- 128.00  OVERLAP   E2 shut down               "shut " x "its " 81x76   x6
+ 127.00- 128.00  OVERLAP   E2 shut down               "its " x "own " 81x76   x6
+ 128.20- 129.40  OVERLAP   E2 shut down               "chat " x "down " 81x76   x7
+ 128.20- 129.40  OVERLAP   E2 shut down               "down " x "to " 81x76   x14
+ 128.20- 129.40  OVERLAP   E2 shut down               "get " x "him " 81x76   x7
+ 128.20- 129.40  OVERLAP   E2 shut down               "him " x "out. " 81x76   x7
+ 129.60- 129.60  EDGE-OFF  E2 uber bill               "Uber" -258,280,-9,397   x1
+ 129.60- 129.60  EDGE-OFF  E2 uber bill               "$2.8M+" -224,452,431,664   x1
+ 129.60- 129.60  EDGE-OFF  E2 uber bill               "prosecutors say" -91,679,239,739   x1
+ 129.60- 132.60  OVERLAP   E2 uber bill               "Uber's " x "bill: " 81x76   x16
+ 129.60- 132.60  OVERLAP   E2 uber bill               "bill: " x "more " 81x76   x16
+ 129.60- 132.60  OVERLAP   E2 uber bill               "more " x "than " 81x76   x16
+ 129.60- 132.60  OVERLAP   E2 uber bill               "than " x "$2.8 " 81x76   x16
+ 129.60- 132.60  OVERLAP   E2 uber bill               "$2.8 " x "million, " 81x76   x16
+ 133.00- 133.80  OVERLAP   E2 uber bill               "prosecutors " x "say. " 81x76   x5
+ 134.00- 134.00  EDGE-OFF  E2 rockstar door           "R" 3644,656,3919,881   x1
+ 134.00- 134.80  OVERLAP   E2 rockstar door           "Three " x "days " 81x76   x5
+ 134.00- 134.80  OVERLAP   E2 rockstar door           "days " x "later, " 81x76   x5
+ 135.00- 136.60  OVERLAP   E2 rockstar door           "the " x "same " 81x76   x9
+ 135.00- 136.60  OVERLAP   E2 rockstar door           "same " x "hacker " 81x76   x9
+ 135.00- 136.60  OVERLAP   E2 rockstar door           "hacker " x "gets " 81x76   x9
+ 135.00- 136.60  OVERLAP   E2 rockstar door           "gets " x "into " 81x76   x9
+ 135.00- 136.60  OVERLAP   E2 rockstar door           "into " x "Rockstar. " 81x76   x9
+ 136.80- 138.00  OVERLAP   E2 studio slack            "Into " x "the " 81x76   x7
+ 136.80- 139.60  OVERLAP   E2 studio slack            "the " x "private " 81x76   x15
+ 136.80- 138.00  OVERLAP   E2 studio slack            "private " x "Slack, " 81x76   x7
+ 138.20- 139.60  OVERLAP   E2 studio slack            "where " x "the " 81x76   x8
+ 138.20- 139.60  OVERLAP   E2 studio slack            "game's " x "developers " 81x76   x8
+ 138.20- 139.60  OVERLAP   E2 studio slack            "developers " x "talk. " 81x76   x8
+ 139.80- 139.80  OVERLAP   E2 stick tv phone          "where " x "the " 81x76   x1
+ 139.80- 139.80  OVERLAP   E2 stick tv phone          "the " x "game's " 81x76   x1
+ 139.80- 139.80  OVERLAP   E2 stick tv phone          "game's " x "developers " 81x76   x1
+ 139.80- 139.80  OVERLAP   E2 stick tv phone          "developers " x "talk. " 81x76   x1
+ 140.00- 141.40  OVERLAP   E2 stick tv phone          "All " x "with " 81x76   x8
+ 140.00- 141.40  OVERLAP   E2 stick tv phone          "with " x "a " 81x76   x16
+ 140.00- 143.20  OVERLAP   E2 stick tv phone          "a " x "TV " 81x76   x26
+ 140.00- 143.20  OVERLAP   E2 stick tv phone          "TV " x "streaming " 81x76   x17
+ 140.00- 141.40  OVERLAP   E2 stick tv phone          "streaming " x "stick, " 81x76   x8
+ 141.60- 143.20  OVERLAP   E2 stick tv phone          "hotel " x "TV " 81x76   x9
+ 141.60- 143.20  OVERLAP   E2 stick tv phone          "and " x "a " 81x76   x18
+ 143.40- 144.80  OVERLAP   E2 message                 "a " x "hotel " 81x76   x9
+ 143.40- 143.40  OVERLAP   E2 message                 "hotel " x "TV " 81x76   x1
+ 143.40- 143.40  OVERLAP   E2 message                 "TV " x "and " 81x76   x1
+ 143.40- 143.40  OVERLAP   E2 message                 "and " x "a " 81x76   x2
+ 143.60- 144.80  OVERLAP   E2 message                 "He " x "leaves " 81x76   x7
+ 143.60- 144.80  OVERLAP   E2 message                 "leaves " x "the " 81x76   x7
+ 143.60- 144.80  OVERLAP   E2 message                 "the " x "staff " 81x76   x7
+ 143.60- 144.80  OVERLAP   E2 message                 "staff " x "a " 81x76   x14
+ 145.00- 145.00  OVERLAP   E2 24 hours                "He " x "leaves " 81x76   x1
+ 145.00- 145.00  OVERLAP   E2 24 hours                "leaves " x "the " 81x76   x1
+ 145.00- 148.40  OVERLAP   E2 24 hours                "the " x "staff " 81x76   x9
+ 145.00- 145.00  OVERLAP   E2 24 hours                "staff " x "a " 81x76   x2
+ 145.00- 145.00  OVERLAP   E2 24 hours                "a " x "message. " 81x76   x1
+ 145.20- 145.20  OVERLAP   E2 24 hours                "CONTACT" x "M" 9x54   x1
+ 145.20- 146.80  OVERLAP   E2 24 hours                "Contact " x "him " 81x76   x9
+ 145.20- 146.80  OVERLAP   E2 24 hours                "him " x "within " 81x76   x9
+ 145.20- 146.80  OVERLAP   E2 24 hours                "within " x "24 " 81x76   x9
+ 145.20- 146.80  OVERLAP   E2 24 hours                "24 " x "hours, " 81x76   x9
+ 147.00- 148.40  OVERLAP   E2 24 hours                "or " x "he " 81x76   x16
+ 147.00- 148.40  OVERLAP   E2 24 hours                "he " x "leaks " 81x76   x8
+ 147.00- 148.40  OVERLAP   E2 24 hours                "leaks " x "the " 81x76   x8
+ 147.00- 148.40  OVERLAP   E2 24 hours                "game's " x "source " 81x76   x8
+ 149.00- 150.20  OVERLAP   E2 no call                 "Rockstar " x "doesn't " 81x76   x7
+ 149.00- 150.20  OVERLAP   E2 no call                 "doesn't " x "call. " 81x76   x7
+ 150.40- 150.40  EDGE      E2 nine years              "ROCKSTAR DOESN'T CALL" 15,842,494,950   x1
+ 150.40- 150.40  EDGE-OFF  E2 nine years              "V" 2047,365,2410,662   x1
+ 150.40- 150.40  EDGE-OFF  E2 nine years              "GRAND THEFT AUTO" 2077,672,2286,706   x1
+ 150.40- 150.40  EDGE-OFF  E2 nine years              "SEPTEMBER" 2769,291,3196,395   x1
+ 150.40- 150.40  EDGE-OFF  E2 nine years              "2013" 2654,359,3392,694   x1
+ 150.40- 150.40  EDGE-OFF  E2 nine years              "WAITING" 2866,633,3038,694   x1
+ 150.40- 154.80  OVERLAP   E2 nine years              "SEPTEMBER" x "2013" 427x36   x23
+ 150.40- 151.20  OVERLAP   E2 nine years              "2013" x "WAITING" 172x61   x5
+ 150.40- 150.40  OVERLAP   E2 nine years              "Rockstar " x "doesn't " 81x76   x1
+ 150.40- 150.40  OVERLAP   E2 nine years              "doesn't " x "call. " 81x76   x1
+ 150.60- 150.60  EDGE-OFF  E2 nine years              "NO CALLS" -1038,420,-842,476   x1
+ 150.60- 150.60  EDGE-OFF  E2 nine years              "24 HOURS" -308,295,-211,323   x1
+ 150.60- 150.60  EDGE-OFF  E2 nine years              "ROCKSTAR DOESN'T CALL" -1566,842,-1087,950   x1
+ 150.60- 152.20  OVERLAP   E2 nine years              "Fans " x "have " 81x76   x9
+ 150.60- 152.20  OVERLAP   E2 nine years              "have " x "waited " 81x76   x9
+ 150.60- 152.20  OVERLAP   E2 nine years              "waited " x "nine " 81x76   x9
+ 150.60- 152.20  OVERLAP   E2 nine years              "nine " x "years " 81x76   x9
+ 150.60- 152.20  OVERLAP   E2 nine years              "years " x "for " 81x76   x9
+ 151.40- 151.60  OVERLAP   E2 nine years              "2014" x "WAITING" 172x61   x2
+ 151.80- 152.00  OVERLAP   E2 nine years              "2015" x "WAITING" 172x61   x2
+ 152.20- 152.40  OVERLAP   E2 nine years              "2016" x "WAITING" 172x61   x2
+ 152.40- 152.80  OVERLAP   E2 nine years              "this " x "game. " 81x76   x3
+ 152.60- 153.00  OVERLAP   E2 nine years              "2017" x "WAITING" 172x61   x3
+ 153.00- 154.80  OVERLAP   E2 nine years              "Since " x "GTA " 81x76   x10
+ 153.00- 154.80  OVERLAP   E2 nine years              "GTA " x "5 " 81x76   x20
+ 153.00- 154.80  OVERLAP   E2 nine years              "5 " x "in " 81x76   x20
+ 153.00- 154.80  OVERLAP   E2 nine years              "in " x "2013. " 81x76   x10
+ 153.20- 153.40  OVERLAP   E2 nine years              "2018" x "WAITING" 172x61   x2
+ 153.60- 153.80  OVERLAP   E2 nine years              "2019" x "WAITING" 172x61   x2
+ 154.00- 154.20  OVERLAP   E2 nine years              "2020" x "WAITING" 172x61   x2
+ 154.40- 154.60  OVERLAP   E2 nine years              "2021" x "WAITING" 172x61   x2
+ 154.80- 154.80  OVERLAP   E2 nine years              "2022" x "WAITING" 172x61   x1
+ 155.00- 156.60  EDGE      E2 forum post              "FORUM" 91,17,342,97   x9
+ 155.00- 155.00  EDGE      E2 forum post              "Thread" 1700,39,1833,85   x1
+ 155.00- 156.00  OVERLAP   E2 forum post              "September " x "18. " 81x76   x6
+ 155.20- 157.80  OVERLAP   E2 forum post              "Thread" x "SEPT 18, 2022" 132x16   x14
+ 156.20- 157.80  OVERLAP   E2 forum post              "A " x "fan " 81x76   x9
+ 156.20- 157.00  OVERLAP   E2 forum post              "fan " x "forum. " 81x76   x5
+ 157.20- 157.80  OVERLAP   E2 forum post              "new " x "post. " 81x76   x4
+ 158.00- 160.80  OVERLAP   E2 ninety videos           "Ninety " x "videos " 81x76   x15
+ 158.00- 160.80  OVERLAP   E2 ninety videos           "videos " x "of " 81x76   x30
+ 158.00- 160.80  OVERLAP   E2 ninety videos           "of " x "GTA " 81x76   x15
+ 158.00- 160.80  OVERLAP   E2 ninety videos           "GTA " x "6. " 81x76   x15
+ 161.80- 162.80  OVERLAP   E2 ninety videos           "90 VIDEOS" x "NEVER MEANT TO BE SEEN" 165x65   x6
+ 161.80- 162.80  OVERLAP   E2 ninety videos           "Never " x "meant " 81x76   x6
+ 161.80- 162.80  OVERLAP   E2 ninety videos           "meant " x "to " 81x76   x12
+ 161.80- 162.80  OVERLAP   E2 ninety videos           "to " x "be " 81x76   x12
+ 161.80- 162.80  OVERLAP   E2 ninety videos           "be " x "seen. " 81x76   x6
+ 163.00- 164.40  OVERLAP   E2 three clips             "There's " x "a " 81x76   x16
+ 163.00- 166.60  OVERLAP   E2 three clips             "a " x "robbery " 81x76   x22
+ 163.00- 164.40  OVERLAP   E2 three clips             "robbery " x "in " 81x76   x16
+ 163.00- 165.40  OVERLAP   E2 three clips             "in " x "a " 81x76   x21
+ 164.60- 166.60  OVERLAP   E2 three clips             "A " x "woman " 81x76   x11
+ 164.60- 165.40  OVERLAP   E2 three clips             "woman " x "in " 81x76   x10
+ 164.60- 165.40  OVERLAP   E2 three clips             "the " x "lead. " 81x76   x5
+ 165.60- 166.60  OVERLAP   E2 three clips             "city " x "that " 81x76   x6
+ 165.60- 166.60  OVERLAP   E2 three clips             "that " x "looks " 81x76   x6
+ 165.60- 166.60  OVERLAP   E2 three clips             "looks " x "a " 81x76   x12
+ 166.80- 167.60  OVERLAP   E2 three clips             "like " x "Miami. " 81x76   x5
+ 167.80- 169.40  EDGE-OFF  E2 signed                  "Thread" 1798,66,1932,113   x9
+ 167.80- 168.00  CLIPPED   E2 signed                  "Thread" 1798,66,1932,113 clip (130, 41, 1920, 1072)   x2
+ 167.80- 169.40  EDGE-OFF  E2 signed                  "90 VIDEOS" 1589,977,1958,1058   x9
+ 167.80- 168.00  CLIPPED   E2 signed                  "90 VIDEOS" 1589,977,1958,1058 clip (130, 41, 1920, 1072)   x2
+ 167.80- 169.40  OVERLAP   E2 signed                  "Signed: " x "teapotuberhacker. " 81x76   x9
+ 168.00- 169.40  EDGE-OFF  E2 signed                  "FORUM" 78,-126,507,10   x8
+ 168.00- 168.00  CLIPPED   E2 signed                  "FORUM" 78,-126,507,10 clip (13, 0, 1920, 1080)   x1
+ 168.20- 169.40  EDGE-OFF  E2 signed                  "GTA 6 footage  -  90 videos" -16,5,1288,162   x7
+ 169.60- 169.80  EDGE-OFF  E2 spreads                 "FORUM" 22,-231,559,-60   x2
+ 169.60- 169.80  EDGE-OFF  E2 spreads                 "Thread" 3471,-184,3754,-84   x2
+ 169.60- 169.80  EDGE-OFF  E2 spreads                 "GTA 6 footage  -  90 videos" -16,5,1288,162   x2
+ 169.60- 169.80  EDGE-OFF  E2 spreads                 "90 VIDEOS" 3029,1745,3811,1916   x2
+ 169.60- 169.60  CLIPPED   E2 spreads                 "00:08" 1179,594,1196,602 clip (0, 0, 0, 0)   x2
+ 169.60- 169.80  SMALL     E2 spreads                 "00:08" h=10   x2
+ 169.60- 169.60  OVERLAP   E2 spreads                 "teapotuberhacker" x "00:08" 17x7   x1
+ 169.60- 169.60  OVERLAP   E2 spreads                 "Signed: " x "teapotuberhacker. " 81x76   x1
+ 169.80- 171.40  OVERLAP   E2 spreads                 "The " x "internet " 81x76   x9
+ 169.80- 171.40  OVERLAP   E2 spreads                 "internet " x "loses " 81x76   x9
+ 169.80- 171.40  OVERLAP   E2 spreads                 "loses " x "it. " 81x76   x9
+ 170.00- 170.80  SMALL     E2 spreads                 "00:04" h=10   x5
+ 171.20- 171.80  SMALL     E2 spreads                 "00:05" h=10   x10
+ 171.60- 173.60  OVERLAP   E2 spreads                 "Clips " x "spread " 81x76   x11
+ 171.60- 173.60  OVERLAP   E2 spreads                 "spread " x "everywhere " 81x76   x11
+ 171.60- 173.60  OVERLAP   E2 spreads                 "everywhere " x "in " 81x76   x22
+ 171.60- 173.60  OVERLAP   E2 spreads                 "in " x "hours. " 81x76   x11
+ 172.00- 172.80  SMALL     E2 spreads                 "00:06" h=11   x55
+ 173.00- 173.60  SMALL     E2 spreads                 "00:07" h=9   x59
+ 173.00- 173.60  EDGE-OFF  E2 spreads                 "TAKEDOWN" -197,486,38,537   x6
+ 173.20- 173.60  OVERLAP   E2 spreads                 "00:07" x "TAKEDOWN" 14x8   x4
+ 173.80- 173.80  OVERLAP   E2 picked apart            "Clips " x "spread " 81x76   x1
+ 173.80- 173.80  OVERLAP   E2 picked apart            "spread " x "everywhere " 81x76   x1
+ 173.80- 173.80  OVERLAP   E2 picked apart            "everywhere " x "in " 81x76   x2
+ 173.80- 173.80  OVERLAP   E2 picked apart            "in " x "hours. " 81x76   x1
+ 174.00- 176.00  OVERLAP   E2 picked apart            "Rockstar's " x "developers " 81x76   x11
+ 174.00- 176.00  OVERLAP   E2 picked apart            "developers " x "watch " 81x76   x11
+ 174.00- 176.00  OVERLAP   E2 picked apart            "watch " x "years " 81x76   x11
+ 174.00- 176.00  OVERLAP   E2 picked apart            "years " x "of " 81x76   x22
+ 174.00- 176.00  OVERLAP   E2 picked apart            "of " x "unfinished " 81x76   x11
+ 176.20- 178.00  OVERLAP   E2 picked apart            "work " x "get " 81x76   x10
+ 176.20- 178.00  OVERLAP   E2 picked apart            "get " x "picked " 81x76   x10
+ 176.20- 178.00  OVERLAP   E2 picked apart            "picked " x "apart " 81x76   x10
+ 176.20- 178.00  OVERLAP   E2 picked apart            "apart " x "online. " 81x76   x10
+ 178.20- 178.20  EDGE-OFF  E2 stock drop              "MONDAY, SEPT 19" 2610,80,2848,135   x1
+ 178.20- 182.20  OVERLAP   E2 stock drop              "TTWO" x "TAKE-TWO INTERACTIVE" 44x42   x21
+ 178.20- 178.80  OVERLAP   E2 stock drop              "Monday " x "morning, " 81x76   x4
+ 179.00- 181.20  OVERLAP   E2 stock drop              "Take-Two " x "stock " 81x76   x12
+ 179.00- 181.20  OVERLAP   E2 stock drop              "stock " x "drops " 81x76   x12
+ 179.00- 181.20  OVERLAP   E2 stock drop              "drops " x "more " 81x76   x12
+ 179.00- 181.20  OVERLAP   E2 stock drop              "more " x "than " 81x76   x12
+ 179.00- 181.20  OVERLAP   E2 stock drop              "than " x "6% " 81x76   x12
+ 181.40- 182.20  OVERLAP   E2 stock drop              "before " x "the " 81x76   x5
+ 181.40- 182.20  OVERLAP   E2 stock drop              "the " x "bell. " 81x76   x5
+ 182.40- 186.20  OVERLAP   E2 statement               ""We are extremely" x "disappointed..."" 509x14   x20
+ 182.40- 184.80  OVERLAP   E2 statement               "Rockstar " x "says " 81x76   x13
+ 182.40- 184.80  OVERLAP   E2 statement               "says " x "it's " 81x76   x13
+ 182.40- 184.80  OVERLAP   E2 statement               "it's " x "extremely " 81x76   x13
+ 182.40- 184.80  OVERLAP   E2 statement               "extremely " x "disappointed. " 81x76   x13
+ 185.00- 186.20  OVERLAP   E2 statement               "And " x "that " 81x76   x7
+ 185.00- 186.20  OVERLAP   E2 statement               "that " x "work " 81x76   x7
+ 185.00- 186.20  OVERLAP   E2 statement               "work " x "goes " 81x76   x7
+ 185.00- 186.20  OVERLAP   E2 statement               "goes " x "on. " 81x76   x7
+ 186.40- 186.40  OVERLAP   E2 arrest 17               ""We are extremely" x "disappointed..."" 499x14   x1
+ 186.40- 187.40  OVERLAP   E2 arrest 17               "Four " x "days " 81x76   x6
+ 186.40- 187.40  OVERLAP   E2 arrest 17               "days " x "after " 81x76   x6
+ 186.40- 187.40  OVERLAP   E2 arrest 17               "after " x "the " 81x76   x6
+ 186.40- 187.40  OVERLAP   E2 arrest 17               "the " x "leak, " 81x76   x6
+ 187.40- 188.60  EDGE-OFF  E2 arrest 17               "POLICE" 957,1108,1069,1141   x7
+ 187.60- 190.20  SMALL     E2 arrest 17               "POLICE" h=10   x14
+ 187.60- 190.20  OVERLAP   E2 arrest 17               "police " x "arrest " 81x76   x14
+ 187.60- 190.20  OVERLAP   E2 arrest 17               "arrest " x "a " 81x76   x28
+ 187.60- 190.20  OVERLAP   E2 arrest 17               "a " x "17-year-old " 81x76   x14
+ 187.60- 190.20  OVERLAP   E2 arrest 17               "17-year-old " x "in " 81x76   x14
+ 187.60- 190.20  OVERLAP   E2 arrest 17               "in " x "Oxfordshire. " 81x76   x14
+ 188.00- 190.20  OVERLAP   E2 arrest 17               "ARION KURTAJ" x "OXFORDSHIRE, AGE 17" 150x11   x12
+ 188.80- 189.40  EDGE      E2 arrest 17               "POLICE" 992,1041,1123,1080   x4
+ 189.00- 190.20  OVERLAP   E2 arrest 17               "POLICE" x "17-year-old " 134x15   x20
+ 190.40- 193.60  OVERLAP   E2 charges                 "CHARGE SHEET" x "THAMES VALLEY POLICE" 271x12   x17
+ 190.40- 190.40  OVERLAP   E2 charges                 "police " x "arrest " 81x76   x1
+ 190.40- 190.40  OVERLAP   E2 charges                 "arrest " x "a " 81x76   x2
+ 190.40- 190.40  OVERLAP   E2 charges                 "a " x "17-year-old " 81x76   x1
+ 190.40- 190.40  OVERLAP   E2 charges                 "17-year-old " x "in " 81x76   x1
+ 190.40- 190.40  OVERLAP   E2 charges                 "in " x "Oxfordshire. " 81x76   x1
+ 190.60- 191.80  OVERLAP   E2 charges                 "He's " x "charged " 81x76   x7
+ 190.60- 191.80  OVERLAP   E2 charges                 "charged " x "with " 81x76   x7
+ 190.60- 193.60  OVERLAP   E2 charges                 "with " x "breaking " 81x76   x16
+ 190.60- 191.80  OVERLAP   E2 charges                 "breaking " x "his " 81x76   x7
+ 190.60- 191.80  OVERLAP   E2 charges                 "his " x "bail. " 81x76   x7
+ 192.00- 193.60  OVERLAP   E2 charges                 "And " x "with " 81x76   x9
+ 192.00- 193.60  OVERLAP   E2 charges                 "computer " x "crimes. " 81x76   x9
+ 193.80- 193.80  OVERLAP   E2 locked up               "And " x "with " 81x76   x1
+ 193.80- 193.80  OVERLAP   E2 locked up               "with " x "computer " 81x76   x1
+ 193.80- 193.80  OVERLAP   E2 locked up               "computer " x "crimes. " 81x76   x1
+ 194.00- 194.20  OVERLAP   E2 locked up               "This " x "time, " 81x76   x2
+ 194.40- 195.60  OVERLAP   E2 locked up               "he " x "stays " 81x76   x7
+ 194.40- 195.60  OVERLAP   E2 locked up               "stays " x "locked " 81x76   x7
+ 194.40- 195.60  OVERLAP   E2 locked up               "locked " x "up. " 81x76   x7
+ 195.80- 196.80  OVERLAP   E2 detective envelope      "Ninety " x "clips. " 81x76   x6
+ 196.80- 200.40  OVERLAP   E2 detective envelope      "RANSOM" x "EMPTY" 73x10   x19
+ 197.00- 198.80  OVERLAP   E2 detective envelope      "Zero " x "dollars " 81x76   x10
+ 197.00- 198.80  OVERLAP   E2 detective envelope      "dollars " x "paid. " 81x76   x10
+ 199.00- 200.40  OVERLAP   E2 detective envelope      "So " x "who's " 81x76   x8
+ 199.00- 200.40  OVERLAP   E2 detective envelope      "who's " x "paying " 81x76   x8
+ 199.00- 200.40  OVERLAP   E2 detective envelope      "paying " x "for " 81x76   x8
+ 199.00- 200.40  OVERLAP   E2 detective envelope      "for " x "all " 81x76   x16
+ 199.00- 200.40  OVERLAP   E2 detective envelope      "all " x "this? " 81x76   x8
+ 200.60- 200.60  EDGE-OFF  E2 trailer                 "EXHIBIT 1" -336,396,-212,433   x1
+ 200.60- 200.60  EDGE-OFF  E2 trailer                 "EXHIBIT 2" -74,330,50,365   x1
+ 200.60- 200.60  EDGE-OFF  E2 trailer                 "VI" 2109,183,2988,693   x4
+ 200.60- 200.60  CLIPPED   E2 trailer                 "VI" 2109,183,2988,693 clip (0, 0, 0, 0)   x4
+ 200.60- 200.60  EDGE-OFF  E2 trailer                 "GRAND THEFT AUTO" 2174,240,2622,313   x2
+ 200.60- 200.60  CLIPPED   E2 trailer                 "GRAND THEFT AUTO" 2174,240,2622,313 clip (0, 0, 0, 0)   x2
+ 200.60- 200.60  EDGE-OFF  E2 trailer                 "DEC 5, 2023" 3154,110,3154,110   x1
+ 200.60- 200.60  OVERLAP   E2 trailer                 "RANSOM" x "EMPTY" 71x10   x1
+ 200.60- 205.40  OVERLAP   E2 trailer                 "VI" x "GRAND THEFT AUTO" 448x73   x150
+ 200.60- 205.40  OVERLAP   E2 trailer                 "GRAND THEFT AUTO" x "VI" 448x73   x50
+ 200.60- 202.20  OVERLAP   E2 trailer                 "December " x "2023. " 81x76   x9
+ 202.40- 204.60  OVERLAP   E2 trailer                 "Rockstar " x "finally " 81x76   x12
+ 202.40- 204.60  OVERLAP   E2 trailer                 "finally " x "drops " 81x76   x12
+ 202.40- 204.60  OVERLAP   E2 trailer                 "drops " x "the " 81x76   x12
+ 202.40- 204.60  OVERLAP   E2 trailer                 "the " x "real " 81x76   x12
+ 202.40- 204.60  OVERLAP   E2 trailer                 "real " x "GTA " 81x76   x12
+ 204.80- 205.40  OVERLAP   E2 trailer                 "6 " x "trailer. " 81x76   x4
+ 205.60- 205.60  OVERLAP   E2 trailer leaks           "6 " x "trailer. " 81x76   x1
+ 205.80- 206.40  OVERLAP   E2 trailer leaks           "And " x "yes, " 81x76   x4
+ 206.60- 208.20  OVERLAP   E2 trailer leaks           "even " x "that " 81x76   x9
+ 206.60- 208.20  OVERLAP   E2 trailer leaks           "that " x "trailer " 81x76   x9
+ 206.60- 208.20  OVERLAP   E2 trailer leaks           "trailer " x "leaks. " 81x76   x9
+ 208.40- 209.40  OVERLAP   E2 trailer leaks           "Rockstar " x "has " 81x76   x6
+ 208.40- 209.40  OVERLAP   E2 trailer leaks           "has " x "to " 81x76   x12
+ 208.40- 209.40  OVERLAP   E2 trailer leaks           "to " x "post " 81x76   x6
+ 208.40- 209.40  OVERLAP   E2 trailer leaks           "post " x "it " 81x76   x12
+ 208.40- 209.40  OVERLAP   E2 trailer leaks           "it " x "the " 81x76   x6
+ 209.00- 210.20  OVERLAP   E2 trailer leaks           "R" x "POSTED EARLY" 67x75   x7
+ 209.60- 209.60  SMALL     E2 trailer leaks           "THE NIGHT BEFORE" h=8   x1
+ 209.60- 210.20  OVERLAP   E2 trailer leaks           "night " x "before. " 81x76   x4
+ 210.40- 214.40  OVERLAP   E2 90M views               "VI" x "GRAND THEFT AUTO" 387x63   x126
+ 210.40- 214.40  OVERLAP   E2 90M views               "GRAND THEFT AUTO" x "VI" 387x63   x42
+ 210.40- 210.60  OVERLAP   E2 90M views               "6" x "," 35x67   x3
+ 210.40- 214.40  OVERLAP   E2 90M views               "," x "6" 52x67   x42
+ 210.40- 214.40  OVERLAP   E2 90M views               "0" x " VIEWS" 34x67   x53
+ 210.40- 213.40  OVERLAP   E2 90M views               "Ninety " x "million " 81x76   x16
+ 210.40- 213.40  OVERLAP   E2 90M views               "million " x "views " 81x76   x16
+ 210.40- 213.40  OVERLAP   E2 90M views               "views " x "in " 81x76   x32
+ 210.40- 213.40  OVERLAP   E2 90M views               "in " x "24 " 81x76   x32
+ 210.40- 213.40  OVERLAP   E2 90M views               "24 " x "hours. " 81x76   x16
+ 210.60- 210.60  OVERLAP   E2 90M views               "7" x "," 35x67   x1
+ 210.80- 210.80  OVERLAP   E2 90M views               "2" x "," 35x67   x1
+ 210.80- 210.80  OVERLAP   E2 90M views               "3" x "," 35x67   x1
+ 211.00- 211.00  OVERLAP   E2 90M views               "8" x "," 35x67   x1
+ 211.00- 211.00  OVERLAP   E2 90M views               "5" x "," 35x67   x1
+ 211.20- 211.20  OVERLAP   E2 90M views               "9" x "," 35x67   x1
+ 211.20- 211.20  OVERLAP   E2 90M views               "4" x "," 36x67   x1
+ 213.60- 214.40  OVERLAP   E2 90M views               "A" x "WOR" 10x56   x5
+ 213.60- 214.40  OVERLAP   E2 90M views               "A " x "world " 81x76   x5
+ 213.60- 214.40  OVERLAP   E2 90M views               "world " x "record. " 81x76   x5
+ 214.60- 214.60  EDGE-OFF  E2 sentencing court        "JURY" 585,1636,801,1717   x1
+ 214.60- 214.60  EDGE-OFF  E2 sentencing court        "DOCK" 3780,1996,4002,2077   x1
+ 214.60- 214.60  OVERLAP   E2 sentencing court        "A " x "world " 81x76   x1
+ 214.60- 214.60  OVERLAP   E2 sentencing court        "world " x "record. " 81x76   x1
+ 214.80- 215.60  OVERLAP   E2 sentencing court        "Two " x "weeks " 81x76   x5
+ 214.80- 215.60  OVERLAP   E2 sentencing court        "weeks " x "later, " 81x76   x5
+ 215.80- 217.20  OVERLAP   E2 sentencing court        "he's " x "in " 81x76   x16
+ 215.80- 217.20  OVERLAP   E2 sentencing court        "in " x "court " 81x76   x8
+ 215.80- 217.20  OVERLAP   E2 sentencing court        "court " x "to " 81x76   x16
+ 215.80- 217.20  OVERLAP   E2 sentencing court        "to " x "be " 81x76   x16
+ 215.80- 217.20  OVERLAP   E2 sentencing court        "be " x "sentenced. " 81x76   x8
+ 216.60- 216.60  SMALL     E2 sentencing court        "SENTENCING HEARING" h=10   x1
+ 217.40- 220.60  OVERLAP   E2 unfit + jury            "MEDICAL REPORT" x "DOCTOR A" 131x10   x29
+ 217.40- 218.20  OVERLAP   E2 unfit + jury            "Back " x "in " 81x76   x10
+ 217.40- 218.20  OVERLAP   E2 unfit + jury            "in " x "August, " 81x76   x5
+ 218.40- 219.60  OVERLAP   E2 unfit + jury            "doctors " x "said " 81x76   x7
+ 218.40- 224.60  OVERLAP   E2 unfit + jury            "said " x "he " 81x76   x12
+ 218.40- 223.60  OVERLAP   E2 unfit + jury            "he " x "wasn't " 81x76   x13
+ 218.40- 219.60  OVERLAP   E2 unfit + jury            "wasn't " x "fit " 81x76   x14
+ 218.40- 219.60  OVERLAP   E2 unfit + jury            "fit " x "to " 81x76   x7
+ 219.40- 220.60  OVERLAP   E2 unfit + jury            "A" x "U" 57x60   x14
+ 219.40- 220.60  OVERLAP   E2 unfit + jury            "U" x "G" 53x59   x14
+ 219.40- 220.60  OVERLAP   E2 unfit + jury            "G" x "2" 36x52   x14
+ 219.40- 220.60  OVERLAP   E2 unfit + jury            "2" x "0" 43x48   x14
+ 219.40- 220.60  OVERLAP   E2 unfit + jury            "0" x "2" 42x48   x14
+ 219.80- 220.40  OVERLAP   E2 unfit + jury            "stand " x "trial. " 81x76   x4
+ 220.60- 222.40  OVERLAP   E2 unfit + jury            "So " x "a " 81x76   x20
+ 220.60- 222.40  OVERLAP   E2 unfit + jury            "a " x "jury " 81x76   x10
+ 220.60- 222.40  OVERLAP   E2 unfit + jury            "jury " x "decided " 81x76   x10
+ 220.60- 222.40  OVERLAP   E2 unfit + jury            "decided " x "one " 81x76   x10
+ 220.60- 222.40  OVERLAP   E2 unfit + jury            "one " x "thing " 81x76   x10
+ 222.60- 223.60  OVERLAP   E2 unfit + jury            "only: " x "did " 81x76   x6
+ 222.60- 223.60  OVERLAP   E2 unfit + jury            "did " x "he " 81x76   x12
+ 222.60- 223.60  OVERLAP   E2 unfit + jury            "do " x "it? " 81x76   x6
+ 223.80- 224.60  OVERLAP   E2 unfit + jury            "They " x "said " 81x76   x5
+ 224.20- 224.60  OVERLAP   E2 unfit + jury            "DID HE DO IT?" x "PROVED" 311x22   x3
+ 224.80- 224.80  OVERLAP   E2 twelve offenses         "They " x "said " 81x76   x1
+ 224.80- 224.80  OVERLAP   E2 twelve offenses         "said " x "yes. " 81x76   x1
+ 225.00- 226.60  OVERLAP   E2 twelve offenses         "Twelve " x "offenses. " 81x76   x9
+ 226.80- 227.80  OVERLAP   E2 twelve offenses         "Including " x "the " 81x76   x6
+ 226.80- 227.80  OVERLAP   E2 twelve offenses         "the " x "hotel " 81x76   x6
+ 226.80- 227.80  OVERLAP   E2 twelve offenses         "hotel " x "room " 81x76   x6
+ 226.80- 227.80  OVERLAP   E2 twelve offenses         "room " x "hack. " 81x76   x6
+ 228.00- 231.60  OVERLAP   E2 defense trailer         "VI" x "GRAND THEFT AUTO" 111x18   x38
+ 228.00- 228.00  OVERLAP   E2 defense trailer         "Including " x "the " 81x76   x1
+ 228.00- 231.60  OVERLAP   E2 defense trailer         "the " x "hotel " 81x76   x4
+ 228.00- 228.00  OVERLAP   E2 defense trailer         "hotel " x "room " 81x76   x1
+ 228.00- 228.00  OVERLAP   E2 defense trailer         "room " x "hack. " 81x76   x1
+ 228.20- 229.20  OVERLAP   E2 defense trailer         "And " x "his " 81x76   x6
+ 228.20- 229.20  OVERLAP   E2 defense trailer         "his " x "side " 81x76   x6
+ 228.20- 229.20  OVERLAP   E2 defense trailer         "side " x "points " 81x76   x6
+ 228.20- 229.20  OVERLAP   E2 defense trailer         "points " x "to " 81x76   x12
+ 228.20- 229.20  OVERLAP   E2 defense trailer         "to " x "that " 81x76   x6
+ 230.00- 231.00  OVERLAP   E2 defense trailer         "Look " x "how " 81x76   x6
+ 230.00- 231.00  OVERLAP   E2 defense trailer         "how " x "well " 81x76   x6
+ 230.00- 231.00  OVERLAP   E2 defense trailer         "well " x "it " 81x76   x12
+ 230.00- 231.00  OVERLAP   E2 defense trailer         "it " x "did. " 81x76   x6
+ 231.20- 231.20  CLIPPED   E2 defense trailer         "W" 768,84,812,135 clip (0, 0, 0, 0)   x1
+ 231.20- 231.60  OVERLAP   E2 defense trailer         "Where's " x "the " 81x76   x3
+ 231.80- 233.60  OVERLAP   E2 leak defense            "VI" x "GRAND THEFT AUTO" 171x28   x20
+ 231.80- 231.80  OVERLAP   E2 leak defense            "Where's " x "the " 81x76   x1
+ 231.80- 231.80  OVERLAP   E2 leak defense            "the " x "harm? " 81x76   x1
+ 232.00- 233.60  OVERLAP   E2 leak defense            "The " x "leak " 81x76   x9
+ 232.00- 233.60  OVERLAP   E2 leak defense            "leak " x "became " 81x76   x9
+ 232.00- 233.60  OVERLAP   E2 leak defense            "became " x "his " 81x76   x9
+ 232.00- 233.60  OVERLAP   E2 leak defense            "his " x "defense. " 81x76   x9
+ 233.80- 235.40  OVERLAP   E2 judge rejects           "The " x "judge " 81x76   x9
+ 233.80- 235.40  OVERLAP   E2 judge rejects           "judge " x "doesn't " 81x76   x9
+ 233.80- 235.40  OVERLAP   E2 judge rejects           "doesn't " x "buy " 81x76   x9
+ 233.80- 235.40  OVERLAP   E2 judge rejects           "buy " x "it. " 81x76   x9
+ 235.60- 237.20  OVERLAP   E2 judge rejects           "Real " x "people " 81x76   x9
+ 235.60- 237.20  OVERLAP   E2 judge rejects           "people " x "and " 81x76   x9
+ 235.60- 237.20  OVERLAP   E2 judge rejects           "and " x "real " 81x76   x9
+ 235.60- 237.20  OVERLAP   E2 judge rejects           "real " x "companies " 81x76   x9
+ 235.60- 237.20  OVERLAP   E2 judge rejects           "companies " x "got " 81x76   x9
+ 237.40- 237.40  OVERLAP   E2 judge rejects           "REAL PEOPLE GOT HURT" x "hurt, " 193x22   x1
+ 238.00- 238.20  OVERLAP   E2 judge rejects           "she " x "says. " 81x76   x2
+ 238.40- 240.20  OVERLAP   E2 high risk               "His " x "skills " 81x76   x10
+ 238.40- 240.20  OVERLAP   E2 high risk               "skills " x "and " 81x76   x10
+ 238.40- 240.20  OVERLAP   E2 high risk               "and " x "his " 81x76   x10
+ 238.40- 240.20  OVERLAP   E2 high risk               "his " x "drive " 81x76   x10
+ 238.40- 240.20  OVERLAP   E2 high risk               "drive " x "make " 81x76   x10
+ 240.40- 241.40  OVERLAP   E2 high risk               "him " x "a " 81x76   x12
+ 240.40- 241.40  OVERLAP   E2 high risk               "a " x "high " 81x76   x6
+ 240.40- 241.40  OVERLAP   E2 high risk               "high " x "risk " 81x76   x6
+ 240.40- 241.40  OVERLAP   E2 high risk               "risk " x "to " 81x76   x12
+ 240.40- 241.40  OVERLAP   E2 high risk               "to " x "the " 81x76   x6
+ 241.80- 242.20  OVERLAP   E2 high risk               "she " x "says. " 81x76   x3
+ 242.40- 242.60  EDGE-OFF  E2 asap                    "He wants to go back to hacking" 589,1229,1269,1307   x2
+ 242.40- 242.80  EDGE-OFF  E2 asap                    ""as soon as possible"" 591,1309,1131,1389   x3
+ 242.40- 244.00  OVERLAP   E2 asap                    "And " x "the " 81x76   x9
+ 242.40- 244.00  OVERLAP   E2 asap                    "the " x "doctors " 81x76   x9
+ 242.40- 244.00  OVERLAP   E2 asap                    "doctors " x "add " 81x76   x9
+ 242.40- 244.00  OVERLAP   E2 asap                    "add " x "one " 81x76   x9
+ 242.40- 244.00  OVERLAP   E2 asap                    "one " x "more " 81x76   x9
+ 242.80- 242.80  EDGE      E2 asap                    "He wants to go back to hacking" 587,990,1271,1068   x1
+ 242.80- 242.80  OVERLAP   E2 asap                    "He wants to go back to hacking" x "And " 173x54   x6
+ 244.40- 245.40  OVERLAP   E2 asap                    "He " x "wants " 81x76   x6
+ 244.40- 245.40  OVERLAP   E2 asap                    "wants " x "to " 81x76   x12
+ 244.40- 245.40  OVERLAP   E2 asap                    "to " x "go " 81x76   x12
+ 244.40- 245.40  OVERLAP   E2 asap                    "go " x "back " 81x76   x6
+ 244.40- 245.40  OVERLAP   E2 asap                    "back " x "to " 81x76   x6
+ 246.00- 247.20  OVERLAP   E2 asap                    "as " x "soon " 81x76   x14
+ 246.00- 247.20  OVERLAP   E2 asap                    "soon " x "as " 81x76   x7
+ 247.40- 247.40  OVERLAP   E2 partner                 "as " x "soon " 81x76   x2
+ 247.40- 247.40  OVERLAP   E2 partner                 "soon " x "as " 81x76   x1
+ 247.60- 249.20  OVERLAP   E2 partner                 "His " x "17-year-old " 81x76   x9
+ 247.60- 249.20  OVERLAP   E2 partner                 "17-year-old " x "partner " 81x76   x9
+ 247.60- 249.20  OVERLAP   E2 partner                 "partner " x "in " 81x76   x18
+ 247.60- 249.20  OVERLAP   E2 partner                 "in " x "the " 81x76   x9
+ 247.60- 249.20  OVERLAP   E2 partner                 "the " x "case " 81x76   x9
+ 249.40- 250.00  OVERLAP   E2 partner                 "can't " x "be " 81x76   x4
+ 249.40- 250.00  OVERLAP   E2 partner                 "be " x "named. " 81x76   x4
+ 250.20- 251.80  OVERLAP   E2 partner                 "He " x "gets " 81x76   x9
+ 250.20- 251.80  OVERLAP   E2 partner                 "gets " x "an " 81x76   x9
+ 250.20- 251.80  OVERLAP   E2 partner                 "an " x "18-month " 81x76   x9
+ 250.20- 251.80  OVERLAP   E2 partner                 "18-month " x "youth " 81x76   x9
+ 250.20- 251.80  OVERLAP   E2 partner                 "youth " x "order. " 81x76   x9
+ 250.80- 250.80  OVERLAP   E2 partner                 "18-MONTH YOUTH ORDER" x "an " 118x17   x3
+ 252.00- 255.20  OVERLAP   E2 no calendar             "RELEASE" x "?" 298x22   x17
+ 252.00- 252.00  OVERLAP   E2 no calendar             "He " x "gets " 81x76   x1
+ 252.00- 254.80  OVERLAP   E2 no calendar             "gets " x "an " 81x76   x5
+ 252.00- 252.00  OVERLAP   E2 no calendar             "an " x "18-month " 81x76   x1
+ 252.00- 252.00  OVERLAP   E2 no calendar             "18-month " x "youth " 81x76   x1
+ 252.00- 252.00  OVERLAP   E2 no calendar             "youth " x "order. " 81x76   x1
+ 252.20- 254.00  OVERLAP   E2 no calendar             "A " x "hospital " 81x76   x10
+ 252.20- 254.00  OVERLAP   E2 no calendar             "hospital " x "order " 81x76   x10
+ 252.20- 254.00  OVERLAP   E2 no calendar             "order " x "means " 81x76   x10
+ 252.20- 254.00  OVERLAP   E2 no calendar             "means " x "doctors " 81x76   x10
+ 252.20- 254.00  OVERLAP   E2 no calendar             "doctors " x "decide " 81x76   x10
+ 253.20- 255.60  OVERLAP   E2 no calendar             "DOCTORS" x "DECIDE" 194x7   x12
+ 254.20- 254.80  OVERLAP   E2 no calendar             "when " x "he " 81x76   x4
+ 254.20- 254.80  OVERLAP   E2 no calendar             "he " x "gets " 81x76   x4
+ 255.00- 255.60  OVERLAP   E2 no calendar             "Not " x "a " 81x76   x8
+ 255.00- 255.60  OVERLAP   E2 no calendar             "a " x "calendar. " 81x76   x4
+ 255.80- 255.80  EDGE-OFF  E2 detective hospital      "WARD 3" 2314,877,2484,935   x1
+ 255.80- 255.80  OVERLAP   E2 detective hospital      "Not " x "a " 81x76   x2
+ 255.80- 259.40  OVERLAP   E2 detective hospital      "a " x "calendar. " 81x76   x10
+ 256.00- 257.60  OVERLAP   E2 detective hospital      "So " x "he " 81x76   x18
+ 256.00- 257.60  OVERLAP   E2 detective hospital      "he " x "isn't " 81x76   x9
+ 256.00- 257.60  OVERLAP   E2 detective hospital      "isn't " x "sent " 81x76   x9
+ 256.00- 259.40  OVERLAP   E2 detective hospital      "sent " x "to " 81x76   x36
+ 256.00- 259.40  OVERLAP   E2 detective hospital      "to " x "prison. " 81x76   x27
+ 257.80- 259.40  OVERLAP   E2 detective hospital      "He's " x "sent " 81x76   x9
+ 257.80- 259.40  OVERLAP   E2 detective hospital      "secure " x "hospital. " 81x76   x9
+ 259.60- 260.40  OVERLAP   E2 detective hospital      "With " x "no " 81x76   x5
+ 259.60- 260.40  OVERLAP   E2 detective hospital      "no " x "end " 81x76   x5
+ 259.60- 260.40  OVERLAP   E2 detective hospital      "end " x "date. " 81x76   x5
+ 259.80- 260.40  OVERLAP   E2 detective hospital      "NO END" x "DATE" 118x12   x4
+ 260.60- 260.60  EDGE-OFF  E3 cost sheet              "THE PRICE TAG" 512,1070,1455,1221   x1
+ 260.60- 260.80  EDGE-OFF  E3 cost sheet              "THE DIRTY DOLLAR FILES  -  CASE No. 002" 599,1287,1310,1331   x2
+ 260.60- 260.80  OVERLAP   E3 cost sheet              "NO END" x "DATE" 120x13   x2
+ 260.60- 268.20  OVERLAP   E3 cost sheet              "COST OF THE 2022 HACK" x "Rockstar's estimate" 125x7   x40
+ 260.60- 260.60  OVERLAP   E3 cost sheet              "With " x "no " 81x76   x1
+ 260.60- 260.60  OVERLAP   E3 cost sheet              "no " x "end " 81x76   x1
+ 260.60- 260.60  OVERLAP   E3 cost sheet              "end " x "date. " 81x76   x1
+ 260.80- 260.80  OVERLAP   E3 cost sheet              "NOT PRISON" x "THE PRICE TAG" 217x63   x1
+ 260.80- 260.80  OVERLAP   E3 cost sheet              "THE PRICE TAG" x "So " 145x39   x6
+ 260.80- 263.00  OVERLAP   E3 cost sheet              "So " x "what " 81x76   x12
+ 260.80- 263.00  OVERLAP   E3 cost sheet              "what " x "did " 81x76   x12
+ 260.80- 263.00  OVERLAP   E3 cost sheet              "did " x "ninety " 81x76   x12
+ 260.80- 263.00  OVERLAP   E3 cost sheet              "ninety " x "clips " 81x76   x12
+ 260.80- 263.00  OVERLAP   E3 cost sheet              "clips " x "really " 81x76   x12
+ 261.00- 261.00  OVERLAP   E3 cost sheet              "EXHIBIT 2" x "EXHIBIT 3" 79x33   x1
+ 261.20- 261.20  EDGE      E3 cost sheet              "EXHIBIT 1" 14,417,134,452   x1
+ 261.20- 268.20  OVERLAP   E3 cost sheet              "TOTAL" x "THE PRICE TAG" 126x21   x28
+ 261.20- 263.80  OVERLAP   E3 cost sheet              "$0" x "THE PRICE TAG" 79x32   x14
+ 261.40- 268.20  EDGE-OFF  E3 cost sheet              "EXHIBIT 1" -27,421,98,458   x35
+ 263.20- 263.80  OVERLAP   E3 cost sheet              "thousands of hours" x "THE PRICE TAG" 245x9   x4
+ 263.60- 266.40  OVERLAP   E3 cost sheet              "Rockstar's " x "answer: " 81x76   x15
+ 263.60- 266.40  OVERLAP   E3 cost sheet              "answer: " x "about " 81x76   x15
+ 263.60- 266.40  OVERLAP   E3 cost sheet              "about " x "$5 " 81x76   x15
+ 263.60- 266.40  OVERLAP   E3 cost sheet              "$5 " x "million. " 81x76   x15
+ 263.80- 263.80  OVERLAP   E3 cost sheet              "Staff time" x "THE PRICE TAG" 137x22   x1
+ 264.00- 264.00  EDGE-OFF  E3 cost sheet              "EXHIBIT 3" 453,-186,728,-112   x1
+ 264.00- 264.00  EDGE      E3 cost sheet              "THE PRICE TAG" 510,15,1457,198   x1
+ 264.00- 264.00  OVERLAP   E3 cost sheet              "R" x "THE PRICE TAG" 134x17   x2
+ 264.00- 264.00  OVERLAP   E3 cost sheet              "Rockstar's estimate" x "THE DIRTY DOLLAR FILES  -  CASE No. 002" 211x32   x1
+ 266.60- 268.20  OVERLAP   E3 cost sheet              "Plus " x "thousands " 81x76   x9
+ 266.60- 268.20  OVERLAP   E3 cost sheet              "thousands " x "of " 81x76   x18
+ 266.60- 268.20  OVERLAP   E3 cost sheet              "of " x "hours " 81x76   x18
+ 266.60- 268.20  OVERLAP   E3 cost sheet              "hours " x "of " 81x76   x18
+ 267.80- 267.80  EDGE      E3 cost sheet              "8" 1556,1038,1575,1059   x2
+ 267.80- 267.80  EDGE      E3 cost sheet              "9" 1567,1034,1585,1054   x1
+ 267.80- 267.80  EDGE      E3 cost sheet              "10" 1570,1030,1595,1050   x1
+ 267.80- 267.80  EDGE      E3 cost sheet              "11" 1580,1026,1606,1045   x1
+ 267.80- 268.20  OVERLAP   E3 cost sheet              "9" x "10" 13x17   x18
+ 267.80- 268.20  OVERLAP   E3 cost sheet              "10" x "11" 14x17   x18
+ 267.80- 268.20  OVERLAP   E3 cost sheet              "8" x "9" 8x16   x6
+ 267.80- 268.20  OVERLAP   E3 cost sheet              "11" x "8" 7x15   x6
+ 268.00- 268.20  OVERLAP   E3 cost sheet              "THOUSANDS OF HOURS" x "staff " 76x54   x2
+ 268.40- 268.40  EDGE-OFF  E3 per clip                "EXHIBIT 1" -1140,461,-967,513   x1
+ 268.40- 268.40  EDGE-OFF  E3 per clip                "EXHIBIT 2" -582,398,-410,447   x1
+ 268.40- 268.40  EDGE-OFF  E3 per clip                "R" -1,166,122,268   x1
+ 268.40- 268.40  EDGE      E3 per clip                "Recovery costs" 16,322,193,355   x1
+ 268.40- 268.40  EDGE      E3 per clip                "Staff time" 14,372,138,403   x1
+ 268.40- 268.40  EDGE-OFF  E3 per clip                "TOTAL" -1,470,180,532   x1
+ 268.40- 268.40  EDGE-OFF  E3 per clip                "ROCKSTAR SAYS" -281,859,16,935   x1
+ 268.40- 268.40  OVERLAP   E3 per clip                "COST OF THE 2022 HACK" x "Rockstar's estimate" 192x10   x1
+ 268.40- 268.40  OVERLAP   E3 per clip                "TOTAL" x "$5,000,000" 26x62   x1
+ 268.40- 268.40  OVERLAP   E3 per clip                "9" x "10" 12x17   x6
+ 268.40- 268.40  OVERLAP   E3 per clip                "10" x "11" 14x17   x6
+ 268.40- 268.40  OVERLAP   E3 per clip                "8" x "9" 7x17   x2
+ 268.40- 268.40  OVERLAP   E3 per clip                "11" x "8" 7x16   x2
+ 268.40- 268.40  OVERLAP   E3 per clip                "THOUSANDS OF HOURS" x "That's " 134x63   x3
+ 268.40- 272.00  OVERLAP   E3 per clip                "That's " x "over " 81x76   x19
+ 268.40- 272.00  OVERLAP   E3 per clip                "over " x "$55,000 " 81x76   x19
+ 268.40- 272.00  OVERLAP   E3 per clip                "$55,000 " x "for " 81x76   x19
+ 268.40- 272.00  OVERLAP   E3 per clip                "for " x "every " 81x76   x19
+ 268.40- 272.00  OVERLAP   E3 per clip                "every " x "single " 81x76   x19
+ 272.40- 272.40  OVERLAP   E3 per clip                "PER CLIP  ($5M / 90)" x "clip. " 182x18   x1
+ 272.80- 274.40  OVERLAP   E3 new car                 "That's " x "more " 81x76   x9
+ 272.80- 274.40  OVERLAP   E3 new car                 "more " x "than " 81x76   x9
+ 272.80- 274.40  OVERLAP   E3 new car                 "than " x "a " 81x76   x18
+ 272.80- 274.40  OVERLAP   E3 new car                 "a " x "brand-new " 81x76   x9
+ 272.80- 274.40  OVERLAP   E3 new car                 "brand-new " x "car. " 81x76   x9
+ 274.60- 275.00  OVERLAP   E3 new car                 "Per " x "clip. " 81x76   x3
+ 275.20- 278.40  OVERLAP   E3 judge number            "COST OF THE 2022 HACK" x "Rockstar's estimate" 210x10   x17
+ 275.20- 278.40  OVERLAP   E3 judge number            "TOTAL" x "$5,000,000" 33x69   x17
+ 275.20- 278.40  OVERLAP   E3 judge number            "THE COURT" x "the judge's figure" 244x19   x17
+ 275.20- 276.60  OVERLAP   E3 judge number            "The " x "judge's " 81x76   x8
+ 275.20- 276.60  OVERLAP   E3 judge number            "judge's " x "number " 81x76   x8
+ 275.20- 276.60  OVERLAP   E3 judge number            "number " x "is " 81x76   x16
+ 275.20- 276.60  OVERLAP   E3 judge number            "is " x "smaller. " 81x76   x8
+ 275.40- 278.40  OVERLAP   E3 judge number            "$5,000,000" x "LOSS" 31x69   x16
+ 276.80- 278.40  OVERLAP   E3 judge number            "About " x "$1.5 " 81x76   x9
+ 276.80- 278.40  OVERLAP   E3 judge number            "$1.5 " x "million. " 81x76   x9
+ 277.00- 278.40  OVERLAP   E3 judge number            "THE JUDGE" x "million. " 89x28   x8
+ 278.60- 282.60  OVERLAP   E3 per clip judge          "THE COURT" x "the judge's figure" 137x11   x21
+ 278.80- 280.00  OVERLAP   E3 per clip judge          "Even " x "that " 81x76   x7
+ 278.80- 280.00  OVERLAP   E3 per clip judge          "that " x "works " 81x76   x7
+ 278.80- 280.00  OVERLAP   E3 per clip judge          "works " x "out " 81x76   x7
+ 278.80- 280.00  OVERLAP   E3 per clip judge          "out " x "to " 81x76   x14
+ 278.80- 280.00  OVERLAP   E3 per clip judge          "to " x "about " 81x76   x7
+ 280.20- 282.60  OVERLAP   E3 per clip judge          "$16,700 " x "a " 81x76   x26
+ 280.20- 282.60  OVERLAP   E3 per clip judge          "a " x "clip. " 81x76   x13
+ 282.60- 282.60  OVERLAP   E3 per clip judge          "$1.5M / 90 CLIPS" x "$16,700 " 158x15   x1
+ 282.80- 286.80  OVERLAP   E3 millions                "COST OF THE 2022 HACK" x "Rockstar's estimate" 183x8   x21
+ 282.80- 286.80  OVERLAP   E3 millions                "TOTAL" x "$5,000,000" 27x59   x21
+ 282.80- 286.80  OVERLAP   E3 millions                "THE COURT" x "the judge's figure" 212x13   x21
+ 282.80- 282.80  OVERLAP   E3 millions                "$16,700 " x "a " 81x76   x2
+ 282.80- 282.80  OVERLAP   E3 millions                "a " x "clip. " 81x76   x1
+ 283.00- 284.40  OVERLAP   E3 millions                "Not " x "counting " 81x76   x8
+ 283.00- 284.40  OVERLAP   E3 millions                "counting " x "the " 81x76   x8
+ 283.00- 285.20  OVERLAP   E3 millions                "the " x "wider " 81x76   x12
+ 283.00- 284.40  OVERLAP   E3 millions                "wider " x "damage " 81x76   x8
+ 283.00- 284.40  OVERLAP   E3 millions                "damage " x "to " 81x76   x8
+ 285.40- 286.20  OVERLAP   E3 millions                "Either " x "way, " 81x76   x5
+ 286.00- 286.80  EDGE      E3 millions                "MILLIONS" 910,38,1021,80   x5
+ 287.00- 288.60  EDGE-OFF  E3 other bills             "EXHIBIT 1" -400,507,-227,558   x9
+ 287.00- 289.20  OVERLAP   E3 other bills             "COST OF THE 2022 HACK" x "Rockstar's estimate" 191x11   x11
+ 287.00- 289.20  OVERLAP   E3 other bills             "TOTAL" x "$5,000,000" 25x61   x12
+ 287.00- 288.40  OVERLAP   E3 other bills             "And " x "Rockstar " 81x76   x8
+ 287.00- 288.40  OVERLAP   E3 other bills             "Rockstar " x "isn't " 81x76   x8
+ 287.00- 288.40  OVERLAP   E3 other bills             "isn't " x "the " 81x76   x8
+ 287.00- 288.40  OVERLAP   E3 other bills             "the " x "only " 81x76   x8
+ 287.00- 288.40  OVERLAP   E3 other bills             "only " x "one " 81x76   x8
+ 288.60- 289.20  OVERLAP   E3 other bills             "with " x "a " 81x76   x8
+ 288.60- 289.20  OVERLAP   E3 other bills             "a " x "bill. " 81x76   x4
+ 288.80- 289.20  EDGE      E3 other bills             "EXHIBIT 1" 13,361,116,392   x3
+ 288.80- 288.80  EDGE      E3 other bills             "THE BILL" 1835,652,1913,676   x1
+ 288.80- 288.80  EDGE      E3 other bills             "DATA" 1671,709,1891,799   x1
+ 288.80- 288.80  EDGE      E3 other bills             "thousands of customers' exposed" 1637,798,1902,832   x1
+ 288.80- 289.20  OVERLAP   E3 other bills             "R" x "Revolut" 19x41   x3
+ 289.40- 291.80  EDGE-OFF  E3 uber bill               "EXHIBIT 1" -520,481,-390,520   x13
+ 289.40- 291.80  EDGE-OFF  E3 uber bill               "EXHIBIT 2" -101,433,29,470   x13
+ 289.40- 289.40  EDGE      E3 uber bill               "thousands of customers' exposed" 1538,1030,1859,1071   x1
+ 289.40- 291.80  EDGE-OFF  E3 uber bill               "NUMBERS" 988,974,1419,1084   x13
+ 289.40- 291.80  EDGE-OFF  E3 uber bill               "hijacked from customers" 1069,1088,1317,1121   x13
+ 289.40- 291.80  OVERLAP   E3 uber bill               "COST OF THE 2022 HACK" x "Rockstar's estimate" 145x8   x13
+ 289.40- 291.80  OVERLAP   E3 uber bill               "TOTAL" x "$5,000,000" 19x46   x13
+ 289.40- 291.80  OVERLAP   E3 uber bill               "R" x "Revolut" 23x49   x13
+ 289.40- 289.80  OVERLAP   E3 uber bill               "NUMBERS" x "than " 67x70   x9
+ 289.40- 291.80  OVERLAP   E3 uber bill               "Uber: " x "more " 81x76   x13
+ 289.40- 291.80  OVERLAP   E3 uber bill               "more " x "than " 81x76   x13
+ 289.40- 291.80  OVERLAP   E3 uber bill               "than " x "$2.8 " 81x76   x13
+ 289.40- 291.80  OVERLAP   E3 uber bill               "$2.8 " x "million. " 81x76   x13
+ 289.60- 290.40  EDGE      E3 uber bill               "THE BILL" 1789,862,1886,892   x3
+ 289.60- 289.80  EDGE      E3 uber bill               "DATA" 1587,933,1859,1044   x2
+ 289.60- 291.80  EDGE-OFF  E3 uber bill               "thousands of customers' exposed" 1544,1044,1872,1085   x12
+ 290.00- 291.80  EDGE-OFF  E3 uber bill               "THE BILL" 1840,905,1947,938   x17
+ 290.00- 291.80  EDGE-OFF  E3 uber bill               "DATA" 1617,983,1916,1105   x10
+ 290.00- 290.40  OVERLAP   E3 uber bill               "THE BILL" x "million. " 74x18   x3
+ 290.60- 291.80  EDGE-OFF  E3 uber bill               "R" -32,191,94,296   x13
+ 290.60- 291.80  EDGE-OFF  E3 uber bill               "Recovery costs" -16,352,168,386   x7
+ 290.60- 291.80  EDGE-OFF  E3 uber bill               "Staff time" -18,404,111,436   x7
+ 290.60- 291.80  EDGE-OFF  E3 uber bill               "TOTAL" -33,505,154,568   x7
+ 290.60- 290.60  EDGE      E3 uber bill               "R" 1617,965,1721,1052   x1
+ 290.60- 290.60  EDGE      E3 uber bill               "Revolut" 1689,982,1895,1049   x1
+ 290.80- 290.80  EDGE      E3 uber bill               "COST OF THE 2022 HACK" 8,213,417,270   x1
+ 290.80- 290.80  EDGE      E3 uber bill               "Rockstar's estimate" 15,259,224,291   x1
+ 290.80- 291.80  EDGE-OFF  E3 uber bill               "Revolut" 1704,1012,1922,1083   x6
+ 291.00- 291.80  EDGE-OFF  E3 uber bill               "COST OF THE 2022 HACK" -44,206,380,265   x5
+ 291.00- 291.80  EDGE-OFF  E3 uber bill               "Rockstar's estimate" -37,253,180,287   x5
+ 291.00- 291.00  EDGE      E3 uber bill               "$5,000,000" 8,512,367,600   x1
+ 291.20- 291.80  EDGE-OFF  E3 uber bill               "$5,000,000" -17,513,349,603   x4
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "EXHIBIT 1" -1506,505,-1307,564   x19
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "EXHIBIT 2" -865,432,-667,488   x19
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "R" -196,165,-56,282   x21
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "COST OF THE 2022 HACK" -71,202,361,262   x19
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "Rockstar's estimate" -64,250,157,284   x19
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "Recovery costs" -178,345,26,383   x19
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "Staff time" -180,402,-36,438   x19
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "TOTAL" -197,515,11,585   x19
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "$5,000,000" -18,514,348,603   x19
+ 292.00- 292.20  EDGE-OFF  E3 revolut                 "Revolut" 1720,1045,1949,1121   x2
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "THE BILL" 2004,1073,2149,1117   x21
+ 292.00- 292.20  EDGE-OFF  E3 revolut                 "DATA" 1702,1178,2107,1344   x2
+ 292.00- 292.20  EDGE-OFF  E3 revolut                 "thousands of customers' exposed" 1638,1343,2128,1406   x2
+ 292.00- 292.20  EDGE-OFF  E3 revolut                 "NUMBERS" 797,1258,1457,1426   x2
+ 292.00- 292.20  EDGE-OFF  E3 revolut                 "hijacked from customers" 921,1432,1300,1482   x2
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "thousands of hours" -480,-266,-222,-226   x17
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "Uber" 170,-374,361,-281   x17
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "$2.8M+" 199,-248,700,-78   x17
+ 292.00- 295.20  EDGE-OFF  E3 revolut                 "prosecutors say" 304,-73,555,-22   x17
+ 292.00- 295.20  OVERLAP   E3 revolut                 "COST OF THE 2022 HACK" x "Rockstar's estimate" 221x12   x19
+ 292.00- 295.20  OVERLAP   E3 revolut                 "TOTAL" x "$5,000,000" 29x70   x19
+ 292.00- 295.20  OVERLAP   E3 revolut                 "R" x "Revolut" 35x76   x19
+ 292.00- 292.20  OVERLAP   E3 revolut                 "$2.8M+" x "R" 115x19   x6
+ 292.00- 292.20  OVERLAP   E3 revolut                 "prosecutors say" x "NUMBERS" 63x50   x2
+ 292.20- 294.40  OVERLAP   E3 revolut                 "Revolut: " x "data " 81x76   x12
+ 292.20- 294.40  OVERLAP   E3 revolut                 "data " x "from " 81x76   x12
+ 292.20- 294.40  OVERLAP   E3 revolut                 "from " x "thousands " 81x76   x12
+ 292.20- 294.40  OVERLAP   E3 revolut                 "thousands " x "of " 81x76   x12
+ 292.20- 294.40  OVERLAP   E3 revolut                 "of " x "customers " 81x76   x12
+ 295.60- 298.20  OVERLAP   E3 ee phones               "EE " x "customers: " 81x76   x14
+ 295.60- 298.20  OVERLAP   E3 ee phones               "customers: " x "their " 81x76   x14
+ 295.60- 298.20  OVERLAP   E3 ee phones               "their " x "phone " 81x76   x14
+ 295.60- 298.20  OVERLAP   E3 ee phones               "phone " x "numbers " 81x76   x14
+ 295.60- 298.20  OVERLAP   E3 ee phones               "numbers " x "hijacked. " 81x76   x14
+ 298.40- 298.40  OVERLAP   E3 public pays             "EE " x "customers: " 81x76   x1
+ 298.40- 298.40  OVERLAP   E3 public pays             "customers: " x "their " 81x76   x1
+ 298.40- 298.40  OVERLAP   E3 public pays             "their " x "phone " 81x76   x1
+ 298.40- 298.40  OVERLAP   E3 public pays             "phone " x "numbers " 81x76   x1
+ 298.40- 298.40  OVERLAP   E3 public pays             "numbers " x "hijacked. " 81x76   x1
+ 298.60- 299.80  OVERLAP   E3 public pays             "And " x "the " 81x76   x7
+ 298.60- 299.80  OVERLAP   E3 public pays             "the " x "public " 81x76   x7
+ 298.60- 299.80  OVERLAP   E3 public pays             "public " x "pays " 81x76   x7
+ 298.60- 299.80  OVERLAP   E3 public pays             "pays " x "too. " 81x76   x7
+ 300.00- 301.40  OVERLAP   E3 public pays             "The " x "police. " 81x76   x8
+ 300.60- 300.60  OVERLAP   E3 public pays             "$" x "THE PUBLIC PAYS" 57x26   x1
+ 301.60- 302.80  OVERLAP   E3 public pays             "Years " x "of " 81x76   x14
+ 301.60- 302.80  OVERLAP   E3 public pays             "of " x "hospital " 81x76   x7
+ 301.60- 302.80  OVERLAP   E3 public pays             "hospital " x "care. " 81x76   x7
+ 303.00- 303.00  SMALL     E3 not calm                "MEANWHILE, LOCKED UP" h=8   x1
+ 303.80- 304.20  OVERLAP   E3 not calm                "locked " x "up, " 81x76   x3
+ 304.40- 306.00  OVERLAP   E3 not calm                "he " x "doesn't " 81x76   x9
+ 304.40- 306.00  OVERLAP   E3 not calm                "doesn't " x "exactly " 81x76   x9
+ 304.40- 306.00  OVERLAP   E3 not calm                "exactly " x "calm " 81x76   x9
+ 304.40- 306.00  OVERLAP   E3 not calm                "calm " x "down. " 81x76   x9
+ 306.20- 307.60  OVERLAP   E3 incidents               "The " x "court " 81x76   x8
+ 306.20- 307.60  OVERLAP   E3 incidents               "court " x "hears " 81x76   x8
+ 306.20- 307.60  OVERLAP   E3 incidents               "hears " x "about " 81x76   x8
+ 306.20- 307.60  OVERLAP   E3 incidents               "about " x "dozens " 81x76   x8
+ 306.20- 307.60  OVERLAP   E3 incidents               "dozens " x "of " 81x76   x8
+ 306.40- 308.80  OVERLAP   E3 incidents               "INCIDENT LOG" x "secure hospital" 244x7   x10
+ 307.80- 310.00  OVERLAP   E3 incidents               "incidents " x "of " 81x76   x12
+ 307.80- 310.00  OVERLAP   E3 incidents               "of " x "injuries " 81x76   x12
+ 307.80- 310.00  OVERLAP   E3 incidents               "injuries " x "and " 81x76   x12
+ 307.80- 310.00  OVERLAP   E3 incidents               "and " x "damage. " 81x76   x12
+ 310.20- 314.00  EDGE      E3 detective               "EXHIBIT 1" 5,482,126,519   x5
+ 310.20- 312.20  EDGE-OFF  E3 detective               "R" 1920,800,1990,859   x11
+ 310.20- 313.00  EDGE-OFF  E3 detective               "Revolut" 1968,812,2108,857   x15
+ 310.20- 314.00  EDGE-OFF  E3 detective               "THE BILL" 2141,828,2230,855   x20
+ 310.20- 313.80  EDGE-OFF  E3 detective               "DATA" 1958,892,2204,993   x19
+ 310.20- 314.00  EDGE-OFF  E3 detective               "thousands of customers' exposed" 1919,993,2217,1031   x20
+ 310.20- 310.20  EDGE      E3 detective               "NUMBERS" 1407,941,1808,1043   x1
+ 310.20- 310.40  EDGE      E3 detective               "hijacked from customers" 1482,1047,1713,1077   x2
+ 310.20- 313.00  OVERLAP   E3 detective               "COST OF THE 2022 HACK" x "Rockstar's estimate" 134x8   x13
+ 310.20- 314.00  OVERLAP   E3 detective               "TOTAL" x "$5,000,000" 18x43   x20
+ 310.20- 314.00  OVERLAP   E3 detective               "R" x "Revolut" 22x45   x20
+ 310.40- 311.20  OVERLAP   E3 detective               "Millions " x "in " 81x76   x5
+ 310.40- 311.20  OVERLAP   E3 detective               "in " x "damage. " 81x76   x5
+ 311.40- 312.80  OVERLAP   E3 detective               "Not " x "one " 81x76   x8
+ 311.40- 312.80  OVERLAP   E3 detective               "one " x "ransom " 81x76   x8
+ 311.40- 312.80  OVERLAP   E3 detective               "ransom " x "paid. " 81x76   x8
+ 312.40- 312.60  EDGE      E3 detective               "R" 1852,587,1916,641   x2
+ 313.00- 314.00  OVERLAP   E3 detective               "So " x "why " 81x76   x6
+ 313.00- 314.00  OVERLAP   E3 detective               "why " x "does " 81x76   x6
+ 313.00- 314.00  OVERLAP   E3 detective               "does " x "he " 81x76   x6
+ 313.00- 314.00  OVERLAP   E3 detective               "he " x "walk? " 81x76   x6
+ 313.20- 313.20  EDGE      E3 detective               "Revolut" 1777,639,1900,679   x1
+ 313.40- 313.60  EDGE      E3 detective               "WOOLWICH CROWN COURT" 1667,147,1910,178   x2
+ 313.40- 313.60  EDGE      E3 detective               "23 NOV 2026" 1838,189,1908,206   x2
+ 314.00- 314.00  EDGE      E3 detective               "DATA" 1707,729,1919,815   x1
+ 314.20- 314.40  EDGE      E4 hospital unlocks        "EXHIBIT 1" 34,378,137,409   x2
+ 314.20- 314.40  EDGE-OFF  E4 hospital unlocks        "THE BILL" 1865,674,1940,697   x2
+ 314.20- 314.40  EDGE      E4 hospital unlocks        "DATA" 1707,729,1918,816   x2
+ 314.20- 314.40  EDGE-OFF  E4 hospital unlocks        "thousands of customers' exposed" 1674,815,1929,848   x2
+ 314.20- 314.20  EDGE-OFF  E4 hospital unlocks        "FREE TO GO" 612,1077,1354,1228   x1
+ 314.20- 314.40  EDGE-OFF  E4 hospital unlocks        "THE DIRTY DOLLAR FILES  -  CASE No. 002" 599,1294,1310,1337   x2
+ 314.20- 314.40  OVERLAP   E4 hospital unlocks        "TOTAL" x "$5,000,000" 15x37   x2
+ 314.20- 314.40  OVERLAP   E4 hospital unlocks        "R" x "Revolut" 19x39   x2
+ 314.20- 314.20  OVERLAP   E4 hospital unlocks        "So " x "why " 81x76   x1
+ 314.20- 314.20  OVERLAP   E4 hospital unlocks        "why " x "does " 81x76   x1
+ 314.20- 314.20  OVERLAP   E4 hospital unlocks        "does " x "he " 81x76   x1
+ 314.20- 314.20  OVERLAP   E4 hospital unlocks        "he " x "walk? " 81x76   x1
+ 314.40- 314.40  OVERLAP   E4 hospital unlocks        "FREE TO GO" x "January " 267x68   x2
+ 314.40- 316.00  OVERLAP   E4 hospital unlocks        "January " x "2026. " 81x76   x9
+ 316.20- 316.20  SMALL     E4 hospital unlocks        "COURT RULING" h=10   x1
+ 316.20- 317.40  OVERLAP   E4 hospital unlocks        "A " x "court " 81x76   x7
+ 316.20- 317.40  OVERLAP   E4 hospital unlocks        "court " x "rules " 81x76   x7
+ 316.20- 317.40  OVERLAP   E4 hospital unlocks        "rules " x "the " 81x76   x7
+ 316.20- 317.40  OVERLAP   E4 hospital unlocks        "the " x "hospital " 81x76   x7
+ 316.20- 317.40  OVERLAP   E4 hospital unlocks        "hospital " x "order " 81x76   x7
+ 317.60- 317.60  EDGE-OFF  E4 hospital unlocks        "EXHIBIT 4" 453,-139,728,-66   x1
+ 317.60- 318.40  OVERLAP   E4 hospital unlocks        "can " x "be " 81x76   x5
+ 317.60- 318.40  OVERLAP   E4 hospital unlocks        "be " x "lifted. " 81x76   x5
+ 318.60- 320.00  OVERLAP   E4 fit to face             "ARION KURTAJ" x "THE GTA 6 HACKER" 313x11   x8
+ 318.60- 319.60  OVERLAP   E4 fit to face             "He's " x "fit " 81x76   x12
+ 318.60- 319.60  OVERLAP   E4 fit to face             "fit " x "to " 81x76   x12
+ 318.60- 319.60  OVERLAP   E4 fit to face             "to " x "face " 81x76   x6
+ 318.60- 319.60  OVERLAP   E4 fit to face             "face " x "the " 81x76   x6
+ 318.60- 319.60  OVERLAP   E4 fit to face             "the " x "charges " 81x76   x6
+ 320.20- 320.80  OVERLAP   E4 prison phone            "By " x "March, " 81x76   x4
+ 321.00- 323.00  OVERLAP   E4 prison phone            "he's " x "in " 81x76   x15
+ 321.00- 321.60  OVERLAP   E4 prison phone            "in " x "prison. " 81x76   x4
+ 321.80- 323.00  OVERLAP   E4 prison phone            "And " x "he's " 81x76   x7
+ 321.80- 323.00  OVERLAP   E4 prison phone            "caught " x "with " 81x76   x7
+ 321.80- 323.00  OVERLAP   E4 prison phone            "with " x "a " 81x76   x14
+ 321.80- 323.00  OVERLAP   E4 prison phone            "a " x "phone. " 81x76   x7
+ 323.20- 324.00  OVERLAP   E4 999 message             "He " x "uses " 81x76   x5
+ 323.20- 324.00  OVERLAP   E4 999 message             "uses " x "it " 81x76   x10
+ 323.20- 324.00  OVERLAP   E4 999 message             "it " x "to " 81x76   x10
+ 323.20- 326.20  OVERLAP   E4 999 message             "to " x "send " 81x76   x16
+ 323.20- 324.00  OVERLAP   E4 999 message             "send " x "a " 81x76   x5
+ 324.20- 326.20  OVERLAP   E4 999 message             "mocking " x "message " 81x76   x11
+ 324.20- 326.20  OVERLAP   E4 999 message             "message " x "to " 81x76   x22
+ 326.40- 326.40  SMALL     E4 999 message             "999 = BRITAIN'S 911" h=11   x1
+ 326.40- 327.60  OVERLAP   E4 999 message             "That's " x "Britain's " 81x76   x7
+ 326.40- 327.60  OVERLAP   E4 999 message             "Britain's " x "911. " 81x76   x7
+ 327.80- 327.80  SMALL     E4 trial date              "6-WEEK TRIAL" h=12   x1
+ 327.80- 329.00  OVERLAP   E4 trial date              "A " x "six-week " 81x76   x7
+ 327.80- 329.00  OVERLAP   E4 trial date              "six-week " x "trial " 81x76   x7
+ 327.80- 329.00  OVERLAP   E4 trial date              "trial " x "is " 81x76   x14
+ 327.80- 329.00  OVERLAP   E4 trial date              "is " x "set " 81x76   x7
+ 327.80- 329.00  OVERLAP   E4 trial date              "set " x "to " 81x76   x7
+ 329.20- 330.20  OVERLAP   E4 trial date              "start " x "on " 81x76   x6
+ 329.20- 330.20  OVERLAP   E4 trial date              "on " x "November " 81x76   x6
+ 329.20- 330.20  OVERLAP   E4 trial date              "November " x "9. " 81x76   x6
+ 330.40- 331.20  OVERLAP   E4 a week in               "A " x "week " 81x76   x5
+ 330.40- 331.20  OVERLAP   E4 a week in               "week " x "in, " 81x76   x5
+ 331.40- 332.40  OVERLAP   E4 a week in               "everything " x "changes. " 81x76   x6
+ 332.60- 333.40  OVERLAP   E4 guilty six              "November " x "16. " 81x76   x5
+ 333.60- 335.80  OVERLAP   E4 guilty six              "He " x "pleads " 81x76   x12
+ 333.60- 335.80  OVERLAP   E4 guilty six              "pleads " x "guilty " 81x76   x12
+ 333.60- 335.80  OVERLAP   E4 guilty six              "guilty " x "to " 81x76   x24
+ 333.60- 335.80  OVERLAP   E4 guilty six              "to " x "six " 81x76   x12
+ 333.60- 335.80  OVERLAP   E4 guilty six              "six " x "charges. " 81x76   x12
+ 336.00- 338.40  EDGE      E4 charges named           "R  v  ARION KURTAJ" 512,0,1003,82   x13
+ 336.00- 338.40  EDGE-OFF  E4 charges named           "CHARGES" 1080,-29,1414,62   x13
+ 336.00- 338.40  EDGE-OFF  E4 charges named           "+ 7 MORE CHARGES" 570,1084,1000,1157   x13
+ 336.80- 337.40  OVERLAP   E4 charges named           "Computer " x "crimes. " 81x76   x4
+ 337.60- 338.40  OVERLAP   E4 charges named           "And " x "that " 81x76   x5
+ 337.60- 338.40  OVERLAP   E4 charges named           "that " x "prison " 81x76   x5
+ 337.60- 338.40  OVERLAP   E4 charges named           "prison " x "phone. " 81x76   x5
+ 338.60- 338.80  CLIPPED   E4 on file                 "7 MORE CHARGES" 714,673,1234,745 clip (590, 0, 1330, 640)   x2
+ 338.60- 338.60  OVERLAP   E4 on file                 "And " x "that " 81x76   x1
+ 338.60- 338.60  OVERLAP   E4 on file                 "that " x "prison " 81x76   x1
+ 338.60- 338.60  OVERLAP   E4 on file                 "prison " x "phone. " 81x76   x1
+ 338.80- 340.40  OVERLAP   E4 on file                 "Seven " x "more " 81x76   x9
+ 338.80- 340.40  OVERLAP   E4 on file                 "more " x "charges " 81x76   x9
+ 338.80- 340.40  OVERLAP   E4 on file                 "charges " x "are " 81x76   x9
+ 338.80- 340.40  OVERLAP   E4 on file                 "are " x "left " 81x76   x9
+ 338.80- 340.40  OVERLAP   E4 on file                 "left " x "on " 81x76   x9
+ 340.80- 340.80  EDGE-OFF  E4 launch store            "ON FILE" -301,357,-95,415   x1
+ 340.80- 340.80  EDGE-OFF  E4 launch store            "MIDNIGHT LAUNCH" 1397,6,2273,118   x1
+ 340.80- 343.80  CLIPPED   E4 launch store            "VI" 1217,456,1381,551 clip (1192, 427, 1350, 631)   x192
+ 340.80- 343.80  SMALL     E4 launch store            "GRAND THEFT AUTO" h=13   x84
+ 340.80- 340.80  EDGE-OFF  E4 launch store            "VI" 1875,456,2039,551   x6
+ 340.80- 340.80  EDGE-OFF  E4 launch store            "GRAND THEFT AUTO" 1887,467,1971,480   x3
+ 340.80- 340.80  EDGE-OFF  E4 launch store            "CODE IN BOX" 1901,410,1957,424   x3
+ 340.80- 340.80  CLIPPED   E4 launch store            "GRAND THEFT AUTO" 2107,467,2190,480 clip (0, 0, 0, 0)   x2
+ 340.80- 340.80  EDGE-OFF  E4 launch store            "NOV 19, 2026" 2421,67,2706,146   x1
+ 340.80- 343.80  OVERLAP   E4 launch store            "VI" x "GRAND THEFT AUTO" 84x13   x192
+ 340.80- 341.80  OVERLAP   E4 launch store            "Three " x "days " 81x76   x6
+ 340.80- 341.80  OVERLAP   E4 launch store            "days " x "later, " 81x76   x6
+ 341.00- 342.60  EDGE      E4 launch store            "MIDNIGHT LAUNCH" 538,7,1412,119   x9
+ 341.00- 343.80  SMALL     E4 launch store            "CODE IN BOX" h=13   x72
+ 342.00- 343.80  OVERLAP   E4 launch store            "GTA " x "6 " 81x76   x20
+ 342.00- 343.80  OVERLAP   E4 launch store            "6 " x "finally " 81x76   x10
+ 342.00- 343.80  OVERLAP   E4 launch store            "finally " x "comes " 81x76   x10
+ 342.00- 343.80  OVERLAP   E4 launch store            "comes " x "out. " 81x76   x10
+ 344.00- 344.20  CLIPPED   E4 TV grid                 "VI" 411,462,560,548 clip (388, 436, 532, 621)   x34
+ 344.00- 346.60  SMALL     E4 TV grid                 "GRAND THEFT AUTO" h=13   x111
+ 344.00- 344.20  SMALL     E4 TV grid                 "CODE IN BOX" h=13   x12
+ 344.00- 344.20  EDGE-OFF  E4 TV grid                 "VI" 99,-6,534,247   x11
+ 344.00- 344.00  EDGE      E4 TV grid                 "GRAND THEFT AUTO" 131,23,353,58   x2
+ 344.00- 344.20  EDGE      E4 TV grid                 "VI" 94,823,529,1075   x4
+ 344.00- 346.60  OVERLAP   E4 TV grid                 "VI" x "GRAND THEFT AUTO" 76x13   x289
+ 344.00- 344.20  OVERLAP   E4 TV grid                 "NOV 19, 2026" x "VI" 240x74   x5
+ 344.00- 344.00  OVERLAP   E4 TV grid                 "GTA " x "6 " 81x76   x2
+ 344.00- 344.00  OVERLAP   E4 TV grid                 "6 " x "finally " 81x76   x1
+ 344.00- 344.00  OVERLAP   E4 TV grid                 "finally " x "comes " 81x76   x1
+ 344.00- 344.00  OVERLAP   E4 TV grid                 "comes " x "out. " 81x76   x1
+ 344.20- 344.60  OVERLAP   E4 TV grid                 "At " x "midnight, " 81x76   x3
+ 344.40- 346.60  OVERLAP   E4 TV grid                 "GRAND THEFT AUTO" x "12:00 AM" 108x28   x9
+ 344.80- 346.60  OVERLAP   E4 TV grid                 "it " x "unlocks " 81x76   x10
+ 344.80- 346.60  OVERLAP   E4 TV grid                 "unlocks " x "on " 81x76   x10
+ 344.80- 346.60  OVERLAP   E4 TV grid                 "on " x "millions " 81x76   x10
+ 344.80- 346.60  OVERLAP   E4 TV grid                 "millions " x "of " 81x76   x10
+ 344.80- 346.60  OVERLAP   E4 TV grid                 "of " x "consoles. " 81x76   x10
+ 345.80- 346.60  OVERLAP   E4 TV grid                 "MILLIONS OF CONSOLES" x "consoles. " 192x41   x5
+ 346.80- 346.80  SMALL     E4 day one                 "GRAND THEFT AUTO" h=11   x16
+ 346.80- 353.60  CLIPPED   E4 day one                 "VI" 610,390,868,549 clip (569, 348, 828, 673)   x70
+ 346.80- 353.60  OVERLAP   E4 day one                 "VI" x "GRAND THEFT AUTO" 69x11   x108
+ 346.80- 346.80  OVERLAP   E4 day one                 "GRAND THEFT AUTO" x "12:00 AM" 69x11   x1
+ 346.80- 349.20  OVERLAP   E4 day one                 "32.5 " x "million " 81x76   x13
+ 346.80- 349.20  OVERLAP   E4 day one                 "million " x "copies. " 81x76   x13
+ 349.40- 353.00  OVERLAP   E4 day one                 "About " x "$3.79 " 81x76   x19
+ 349.40- 353.00  OVERLAP   E4 day one                 "$3.79 " x "billion " 81x76   x19
+ 349.40- 353.00  OVERLAP   E4 day one                 "billion " x "on " 81x76   x19
+ 349.40- 353.00  OVERLAP   E4 day one                 "on " x "day " 81x76   x19
+ 349.40- 353.00  OVERLAP   E4 day one                 "day " x "one, " 81x76   x19
+ 349.80- 353.60  OVERLAP   E4 day one                 "$" x "0" 55x88   x40
+ 350.00- 350.80  OVERLAP   E4 day one                 "1" x "," 34x65   x2
+ 350.00- 353.60  OVERLAP   E4 day one                 "," x "1" 50x65   x61
+ 350.00- 350.00  OVERLAP   E4 day one                 "7" x "," 34x65   x1
+ 350.00- 353.60  OVERLAP   E4 day one                 "0" x "," 34x65   x28
+ 350.20- 350.60  OVERLAP   E4 day one                 "2" x "," 32x61   x2
+ 350.20- 350.60  OVERLAP   E4 day one                 "4" x "," 31x61   x2
+ 350.20- 351.00  OVERLAP   E4 day one                 "6" x "," 31x61   x3
+ 350.40- 353.60  OVERLAP   E4 day one                 "3" x "," 32x63   x17
+ 350.40- 351.00  OVERLAP   E4 day one                 "9" x "," 32x63   x2
+ 350.40- 350.40  OVERLAP   E4 day one                 "8" x "," 32x63   x1
+ 350.60- 350.80  OVERLAP   E4 day one                 "5" x "1" 21x65   x2
+ 353.20- 353.60  OVERLAP   E4 day one                 "Take-Two " x "says. " 81x76   x3
+ 353.80- 357.20  OVERLAP   E4 trophy                  "TAKE-TWO" x "INTERACTIVE" 152x15   x18
+ 353.80- 355.80  OVERLAP   E4 trophy                  "Take-Two " x "calls " 81x76   x11
+ 353.80- 355.80  OVERLAP   E4 trophy                  "calls " x "it " 81x76   x22
+ 353.80- 355.80  OVERLAP   E4 trophy                  "it " x "the " 81x76   x11
+ 353.80- 355.80  OVERLAP   E4 trophy                  "the " x "biggest " 81x76   x11
+ 353.80- 355.80  OVERLAP   E4 trophy                  "biggest " x "launch " 81x76   x11
+ 356.00- 357.20  OVERLAP   E4 trophy                  "in " x "entertainment " 81x76   x7
+ 356.00- 357.20  OVERLAP   E4 trophy                  "entertainment " x "history. " 81x76   x7
+ 357.40- 361.00  EDGE-OFF  E4 in hands                "MIDNIGHT LAUNCH" 450,-114,1507,21   x19
+ 357.40- 360.80  CLIPPED   E4 in hands                "VI" 233,429,430,543 clip (203, 394, 394, 640)   x184
+ 357.40- 360.80  OVERLAP   E4 in hands                "VI" x "GRAND THEFT AUTO" 100x16   x184
+ 357.40- 361.00  OVERLAP   E4 in hands                "in " x "entertainment " 81x76   x10
+ 357.40- 357.40  OVERLAP   E4 in hands                "entertainment " x "history. " 81x76   x1
+ 357.60- 359.20  OVERLAP   E4 in hands                "The " x "most " 81x76   x9
+ 357.60- 359.20  OVERLAP   E4 in hands                "most " x "wanted " 81x76   x9
+ 357.60- 359.20  OVERLAP   E4 in hands                "wanted " x "game " 81x76   x9
+ 357.60- 359.20  OVERLAP   E4 in hands                "game " x "on " 81x76   x9
+ 357.60- 359.20  OVERLAP   E4 in hands                "on " x "Earth. " 81x76   x9
+ 359.40- 361.00  OVERLAP   E4 in hands                "Finally " x "in " 81x76   x18
+ 359.40- 361.00  OVERLAP   E4 in hands                "people's " x "hands. " 81x76   x9
+ 359.60- 360.80  EDGE-OFF  E4 in hands                "VI" 233,-280,430,-165   x22
+ 359.60- 360.80  EDGE-OFF  E4 in hands                "GRAND THEFT AUTO" 248,-267,348,-251   x11
+ 359.60- 360.80  CLIPPED   E4 in hands                "GRAND THEFT AUTO" 248,-267,348,-251 clip (0, 0, 0, 0)   x11
+ 359.60- 360.80  EDGE-OFF  E4 in hands                "CODE IN BOX" 265,-335,332,-318   x11
+ 360.00- 360.40  OVERLAP   E4 in hands                "MIDNIGHT LAUNCH" x "VI" 198x39   x7
+ 361.20- 361.20  OVERLAP   E4 sentencing day          "Finally " x "in " 81x76   x2
+ 361.20- 361.20  OVERLAP   E4 sentencing day          "in " x "people's " 81x76   x1
+ 361.20- 361.20  OVERLAP   E4 sentencing day          "people's " x "hands. " 81x76   x1
+ 361.40- 362.20  OVERLAP   E4 sentencing day          "November " x "23. " 81x76   x5
+ 362.40- 363.20  OVERLAP   E4 sentencing day          "Woolwich " x "Crown " 81x76   x5
+ 362.40- 363.20  OVERLAP   E4 sentencing day          "Crown " x "Court. " 81x76   x5
+ 363.40- 365.20  OVERLAP   E4 nine minus two          "The " x "judge " 81x76   x10
+ 363.40- 365.20  OVERLAP   E4 nine minus two          "judge " x "starts " 81x76   x10
+ 363.40- 365.20  OVERLAP   E4 nine minus two          "starts " x "at " 81x76   x20
+ 363.40- 365.20  OVERLAP   E4 nine minus two          "at " x "nine " 81x76   x10
+ 363.40- 365.20  OVERLAP   E4 nine minus two          "nine " x "years. " 81x76   x10
+ 365.40- 366.60  OVERLAP   E4 nine minus two          "Takes " x "two " 81x76   x7
+ 365.40- 366.60  OVERLAP   E4 nine minus two          "two " x "off " 81x76   x7
+ 365.40- 366.60  OVERLAP   E4 nine minus two          "off " x "for " 81x76   x7
+ 365.40- 366.60  OVERLAP   E4 nine minus two          "for " x "his " 81x76   x7
+ 365.40- 366.60  OVERLAP   E4 nine minus two          "his " x "time " 81x76   x7
+ 366.80- 367.20  OVERLAP   E4 nine minus two          "in " x "hospital. " 81x76   x3
+ 367.40- 368.60  OVERLAP   E4 scales                  "He " x "has " 81x76   x7
+ 367.40- 368.60  OVERLAP   E4 scales                  "has " x "to " 81x76   x14
+ 367.40- 368.60  OVERLAP   E4 scales                  "to " x "weigh " 81x76   x7
+ 367.40- 368.60  OVERLAP   E4 scales                  "weigh " x "what " 81x76   x7
+ 367.40- 368.60  OVERLAP   E4 scales                  "what " x "Kurtaj " 81x76   x7
+ 368.80- 370.20  OVERLAP   E4 scales                  "did " x "against " 81x76   x8
+ 368.80- 370.20  OVERLAP   E4 scales                  "against " x "his " 81x76   x8
+ 368.80- 371.20  OVERLAP   E4 scales                  "his " x "young " 81x76   x13
+ 368.80- 370.20  OVERLAP   E4 scales                  "young " x "age " 81x76   x8
+ 368.80- 370.20  OVERLAP   E4 scales                  "age " x "and " 81x76   x8
+ 369.40- 372.20  OVERLAP   E4 scales                  "BORN" x "2005" 54x25   x15
+ 371.40- 372.20  OVERLAP   E4 scales                  "the " x "judge " 81x76   x5
+ 371.40- 372.20  OVERLAP   E4 scales                  "judge " x "says. " 81x76   x5
+ 372.40- 372.40  OVERLAP   E4 seven years             "Starting point:  9 YEARS" x "7 YEARS" 760x71   x2
+ 372.40- 373.20  OVERLAP   E4 seven years             "- 2 YEARS  (time in hospital)" x "7 YEARS" 784x94   x10
+ 372.40- 372.40  OVERLAP   E4 seven years             "the " x "judge " 81x76   x1
+ 372.40- 372.40  OVERLAP   E4 seven years             "judge " x "says. " 81x76   x1
+ 372.60- 373.20  OVERLAP   E4 seven years             "Seven " x "years. " 81x76   x4
+ 373.40- 374.20  OVERLAP   E4 four years              "2022" x "9" 208x19   x6
+ 373.40- 374.20  OVERLAP   E4 four years              "9" x "SEPT" 121x41   x6
+ 373.40- 373.40  OVERLAP   E4 four years              "Seven " x "years. " 81x76   x1
+ 373.60- 375.00  OVERLAP   E4 four years              "But " x "he's " 81x76   x8
+ 373.60- 375.00  OVERLAP   E4 four years              "he's " x "already " 81x76   x8
+ 373.60- 375.00  OVERLAP   E4 four years              "already " x "spent " 81x76   x8
+ 373.60- 375.00  OVERLAP   E4 four years              "spent " x "four " 81x76   x8
+ 373.60- 375.00  OVERLAP   E4 four years              "four " x "years " 81x76   x8
+ 374.20- 374.20  EDGE-OFF  E4 four years              "2022" 1242,-206,1466,-46   x1
+ 374.20- 374.20  EDGE-OFF  E4 four years              "9" 1085,-155,1545,271   x1
+ 374.40- 374.40  EDGE-OFF  E4 four years              "2023" 962,-59,1185,66   x1
+ 374.40- 374.40  EDGE      E4 four years              "1" 876,9,1302,384   x1
+ 374.40- 374.40  OVERLAP   E4 four years              "2023" x "7" 213x20   x2
+ 374.40- 375.00  OVERLAP   E4 four years              "7" x "JUL" 106x42   x9
+ 374.40- 375.00  OVERLAP   E4 four years              "1" x "JAN" 113x74   x6
+ 374.60- 374.80  OVERLAP   E4 four years              "2024" x "7" 214x21   x3
+ 374.60- 374.60  OVERLAP   E4 four years              "JUL" x "1" 106x38   x2
+ 374.80- 374.80  EDGE-OFF  E4 four years              "2024" 1103,-149,1332,-2   x1
+ 374.80- 374.80  EDGE-OFF  E4 four years              "7" 976,-87,1430,323   x1
+ 374.80- 375.00  OVERLAP   E4 four years              "2025" x "1" 216x21   x2
+ 375.00- 375.00  EDGE      E4 four years              "2025" 820,12,1042,120   x1
+ 375.00- 375.60  OVERLAP   E4 four years              "2026" x "1" 217x21   x5
+ 375.20- 375.60  OVERLAP   E4 four years              "11" x "NOV" 111x44   x3
+ 375.20- 375.60  OVERLAP   E4 four years              "locked " x "up. " 81x76   x3
+ 375.80- 375.80  OVERLAP   E4 time counted            "locked " x "up. " 81x76   x1
+ 376.00- 377.20  OVERLAP   E4 time counted            "Police " x "say " 81x76   x7
+ 376.00- 377.20  OVERLAP   E4 time counted            "say " x "his " 81x76   x7
+ 376.00- 377.20  OVERLAP   E4 time counted            "his " x "time " 81x76   x7
+ 376.00- 377.20  OVERLAP   E4 time counted            "time " x "in " 81x76   x14
+ 376.00- 378.60  OVERLAP   E4 time counted            "in " x "custody " 81x76   x14
+ 377.40- 378.60  OVERLAP   E4 time counted            "and " x "in " 81x76   x14
+ 377.40- 378.60  OVERLAP   E4 time counted            "hospital " x "was " 81x76   x7
+ 377.40- 378.60  OVERLAP   E4 time counted            "was " x "counted. " 81x76   x7
+ 378.80- 380.40  OVERLAP   E4 walks out               "So " x "he " 81x76   x18
+ 378.80- 380.40  OVERLAP   E4 walks out               "he " x "walks " 81x76   x9
+ 378.80- 380.40  OVERLAP   E4 walks out               "walks " x "out " 81x76   x9
+ 378.80- 380.40  OVERLAP   E4 walks out               "out " x "on " 81x76   x9
+ 378.80- 380.40  OVERLAP   E4 walks out               "on " x "licence. " 81x76   x9
+ 379.60- 381.40  OVERLAP   E4 walks out               "ARION KURTAJ" x "RELEASED ON LICENCE" 479x11   x10
+ 380.60- 381.40  OVERLAP   E4 walks out               "The " x "same " 81x76   x5
+ 380.60- 381.40  OVERLAP   E4 walks out               "same " x "day. " 81x76   x5
+ 381.60- 381.60  OVERLAP   E4 licence                 "The " x "same " 81x76   x1
+ 381.60- 381.60  OVERLAP   E4 licence                 "same " x "day. " 81x76   x1
+ 381.80- 383.40  OVERLAP   E4 licence                 "On " x "licence " 81x76   x9
+ 381.80- 383.40  OVERLAP   E4 licence                 "licence " x "is " 81x76   x18
+ 381.80- 383.40  OVERLAP   E4 licence                 "is " x "Britain's " 81x76   x9
+ 381.80- 383.40  OVERLAP   E4 licence                 "Britain's " x "version " 81x76   x9
+ 381.80- 383.40  OVERLAP   E4 licence                 "version " x "of " 81x76   x9
+ 383.80- 384.40  OVERLAP   E4 licence                 "Break " x "the " 81x76   x4
+ 383.80- 384.40  OVERLAP   E4 licence                 "the " x "rules, " 81x76   x4
+ 384.60- 385.60  OVERLAP   E4 licence                 "and " x "he " 81x76   x6
+ 384.60- 385.60  OVERLAP   E4 licence                 "he " x "goes " 81x76   x6
+ 384.60- 385.60  OVERLAP   E4 licence                 "goes " x "back " 81x76   x6
+ 384.60- 385.60  OVERLAP   E4 licence                 "back " x "inside. " 81x76   x6
+ 385.80- 385.80  OVERLAP   E4 free                    "and " x "he " 81x76   x1
+ 385.80- 385.80  OVERLAP   E4 free                    "he " x "goes " 81x76   x1
+ 385.80- 385.80  OVERLAP   E4 free                    "goes " x "back " 81x76   x1
+ 385.80- 385.80  OVERLAP   E4 free                    "back " x "inside. " 81x76   x1
+ 386.00- 387.60  OVERLAP   E4 free                    "Four " x "days " 81x76   x9
+ 386.00- 387.60  OVERLAP   E4 free                    "days " x "after " 81x76   x9
+ 386.00- 387.60  OVERLAP   E4 free                    "after " x "the " 81x76   x9
+ 386.00- 389.60  OVERLAP   E4 free                    "the " x "biggest " 81x76   x16
+ 386.00- 387.60  OVERLAP   E4 free                    "biggest " x "launch " 81x76   x9
+ 387.80- 388.20  OVERLAP   E4 free                    "in " x "history, " 81x76   x3
+ 388.40- 389.60  OVERLAP   E4 free                    "guy " x "who " 81x76   x7
+ 388.40- 389.60  OVERLAP   E4 free                    "who " x "leaked " 81x76   x7
+ 388.40- 389.60  OVERLAP   E4 free                    "leaked " x "it " 81x76   x14
+ 388.40- 389.60  OVERLAP   E4 free                    "it " x "is " 81x76   x7
+ 389.00- 390.80  EDGE-OFF  E4 free                    "VI" 1515,-92,1826,89   x20
+ 389.00- 390.80  CLIPPED   E4 free                    "VI" 1515,-92,1826,89 clip (1326, 0, 1909, 190)   x20
+ 389.00- 390.80  EDGE-OFF  E4 free                    "GRAND THEFT AUTO" 1538,-71,1696,-46   x10
+ 389.00- 390.80  CLIPPED   E4 free                    "GRAND THEFT AUTO" 1538,-71,1696,-46 clip (1326, 0, 1909, 190)   x10
+ 389.00- 390.80  OVERLAP   E4 free                    "VI" x "GRAND THEFT AUTO" 158x25   x20
+ 391.00- 392.60  OVERLAP   E4 judge quote             "The " x "judge " 81x76   x9
+ 391.00- 392.60  OVERLAP   E4 judge quote             "judge " x "has " 81x76   x9
+ 391.00- 392.60  OVERLAP   E4 judge quote             "has " x "one " 81x76   x9
+ 391.00- 392.60  OVERLAP   E4 judge quote             "one " x "warning " 81x76   x9
+ 391.00- 392.60  OVERLAP   E4 judge quote             "warning " x "for " 81x76   x9
+ 393.00- 394.00  OVERLAP   E4 judge quote             "Don't " x "waste " 81x76   x6
+ 393.00- 394.00  OVERLAP   E4 judge quote             "waste " x "those " 81x76   x6
+ 393.00- 394.00  OVERLAP   E4 judge quote             "those " x "talents. " 81x76   x6
+ 394.20- 395.60  OVERLAP   E4 talented                "He " x "also " 81x76   x8
+ 394.20- 395.60  OVERLAP   E4 talented                "also " x "calls " 81x76   x8
+ 394.20- 395.60  OVERLAP   E4 talented                "calls " x "him " 81x76   x8
+ 394.20- 395.60  OVERLAP   E4 talented                "him " x "a " 81x76   x16
+ 394.20- 395.60  OVERLAP   E4 talented                "a " x "very " 81x76   x8
+ 395.80- 396.80  OVERLAP   E4 talented                "talented " x "young " 81x76   x6
+ 395.80- 396.80  OVERLAP   E4 talented                "young " x "man. " 81x76   x6
+ 397.00- 398.60  OVERLAP   E4 online limits           "Police " x "want " 81x76   x9
+ 397.00- 398.60  OVERLAP   E4 online limits           "want " x "five " 81x76   x9
+ 397.00- 398.60  OVERLAP   E4 online limits           "five " x "years " 81x76   x9
+ 397.00- 398.60  OVERLAP   E4 online limits           "years " x "of " 81x76   x18
+ 397.00- 398.60  OVERLAP   E4 online limits           "of " x "tight " 81x76   x9
+ 398.80- 399.80  OVERLAP   E4 online limits           "limits " x "on " 81x76   x6
+ 398.80- 399.80  OVERLAP   E4 online limits           "on " x "what " 81x76   x6
+ 398.80- 399.80  OVERLAP   E4 online limits           "what " x "he " 81x76   x6
+ 398.80- 399.80  OVERLAP   E4 online limits           "he " x "does " 81x76   x6
+ 398.80- 399.80  OVERLAP   E4 online limits           "does " x "online. " 81x76   x6
+ 399.80- 399.80  OVERLAP   E4 online limits           "POLICE ASK FOR ONLINE LIMITS" x "limits " 88x22   x6
+ 400.00- 400.00  EDGE-OFF  V who paid                 "EXHIBIT 2" 2008,282,2124,315   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "R" 2401,126,2483,194   x2
+ 400.00- 400.00  EDGE-OFF  V who paid                 "COST OF THE 2022 HACK" 2474,147,2727,183   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "Rockstar's estimate" 2478,175,2608,196   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "Recovery costs" 2411,231,2531,253   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "Staff time" 2410,265,2494,286   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "thousands of hours" 2553,270,2704,293   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "TOTAL" 2400,331,2522,372   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "$5,000,000" 2505,330,2719,383   x1
+ 400.00- 400.60  EDGE-OFF  V who paid                 "Revolut" 3524,642,3659,686   x4
+ 400.00- 401.20  EDGE-OFF  V who paid                 "THE BILL" 3691,658,3776,684   x9
+ 400.00- 401.00  EDGE-OFF  V who paid                 "DATA" 3514,720,3751,817   x6
+ 400.00- 401.00  EDGE-OFF  V who paid                 "thousands of customers' exposed" 3476,817,3763,853   x6
+ 400.00- 400.00  EDGE-OFF  V who paid                 "Uber" 2935,206,3047,261   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "$2.8M+" 2951,280,3245,380   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "prosecutors say" 3013,383,3160,412   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "NUMBERS" 2983,767,3370,865   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "hijacked from customers" 3056,869,3278,898   x1
+ 400.00- 400.80  EDGE-OFF  V who paid                 "WOOLWICH CROWN COURT" 3429,87,3698,121   x5
+ 400.00- 400.20  EDGE-OFF  V who paid                 "R  v  ARION KURTAJ" 3431,137,3565,159   x2
+ 400.00- 400.80  EDGE-OFF  V who paid                 "23 NOV 2026" 3618,133,3696,152   x5
+ 400.00- 400.20  EDGE-OFF  V who paid                 "SENTENCE" 3426,159,3562,193   x2
+ 400.00- 400.20  EDGE-OFF  V who paid                 "Six offences - guilty pleas" 3437,291,3616,313   x2
+ 400.00- 400.40  EDGE-OFF  V who paid                 "7 YEARS" 3438,209,3626,282   x6
+ 400.00- 400.80  EDGE-OFF  V who paid                 "RELEASED" 3520,315,3704,366   x10
+ 400.00- 400.00  EDGE-OFF  V who paid                 "RANSOM" 2578,773,2706,821   x1
+ 400.00- 400.00  EDGE-OFF  V who paid                 "EMPTY" 2591,741,2677,778   x1
+ 400.00- 400.00  OVERLAP   V who paid                 "POLICE ASK FOR ONLINE LIMITS" x "limits " 211x23   x4
+ 400.00- 400.80  OVERLAP   V who paid                 "COST OF THE 2022 HACK" x "Rockstar's estimate" 130x8   x5
+ 400.00- 401.60  OVERLAP   V who paid                 "TOTAL" x "$5,000,000" 17x41   x9
+ 400.00- 401.60  OVERLAP   V who paid                 "R" x "Revolut" 21x44   x9
+ 400.00- 400.00  OVERLAP   V who paid                 "limits " x "on " 81x76   x1
+ 400.00- 400.00  OVERLAP   V who paid                 "on " x "what " 81x76   x1
+ 400.00- 400.00  OVERLAP   V who paid                 "what " x "he " 81x76   x1
+ 400.00- 400.00  OVERLAP   V who paid                 "he " x "does " 81x76   x1
+ 400.00- 400.00  OVERLAP   V who paid                 "does " x "online. " 81x76   x1
+ 400.20- 400.20  EDGE-OFF  V who paid                 "5 YEARS" -520,251,-284,344   x1
+ 400.20- 400.20  EDGE-OFF  V who paid                 "POLICE ASK FOR ONLINE LIMITS" -1171,924,-631,991   x1
+ 400.20- 400.60  EDGE      V who paid                 "EXHIBIT 1" 15,324,131,359   x2
+ 400.20- 400.20  EDGE      V who paid                 "R" 1843,628,1910,684   x1
+ 400.20- 401.60  OVERLAP   V who paid                 "So " x "who " 81x76   x8
+ 400.20- 401.60  OVERLAP   V who paid                 "who " x "really " 81x76   x8
+ 400.20- 401.60  OVERLAP   V who paid                 "really " x "paid? " 81x76   x8
+ 400.40- 400.40  EDGE-OFF  V who paid                 "EXHIBIT 1" -13,323,100,357   x1
+ 400.40- 400.60  EDGE      V who paid                 "Six offences - guilty pleas" 1741,290,1915,312   x2
+ 400.60- 400.60  EDGE      V who paid                 "7 YEARS" 1721,212,1898,281   x2
+ 400.80- 400.80  EDGE      V who paid                 "Revolut" 1774,609,1897,650   x1
+ 401.00- 401.00  EDGE      V who paid                 "WOOLWICH CROWN COURT" 1659,109,1896,139   x1
+ 401.00- 401.00  EDGE      V who paid                 "23 NOV 2026" 1826,150,1894,166   x1
+ 401.00- 401.00  EDGE      V who paid                 "RELEASED" 1739,310,1901,354   x2
+ 401.20- 401.20  EDGE      V who paid                 "DATA" 1705,651,1905,733   x1
+ 401.20- 401.40  EDGE      V who paid                 "thousands of customers' exposed" 1673,733,1916,764   x2
+ 401.40- 401.40  EDGE      V who paid                 "THE BILL" 1822,588,1891,609   x1
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "EXHIBIT 1" -450,9,-286,58   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "EXHIBIT 2" 79,-51,243,-5   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "R" 632,-271,748,-175   x48
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "COST OF THE 2022 HACK" 735,-241,1092,-191   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "Rockstar's estimate" 741,-201,924,-173   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "Recovery costs" 647,-123,816,-91   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "Staff time" 646,-76,764,-46   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "thousands of hours" 847,-69,1060,-35   x24
+ 401.80- 403.00  EDGE      V ransoms                  "TOTAL" 631,18,803,76   x7
+ 401.80- 403.00  EDGE      V ransoms                  "$5,000,000" 779,17,1081,91   x7
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "Revolut" 2215,456,2404,518   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "THE BILL" 2449,478,2569,515   x67
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "DATA" 2200,566,2535,703   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "thousands of customers' exposed" 2147,702,2552,754   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "Uber" 1384,-158,1542,-81   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "$2.8M+" 1408,-54,1822,87   x24
+ 401.80- 402.60  EDGE      V ransoms                  "THE BILL" 1789,535,1909,569   x5
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "NUMBERS" 1453,631,1997,770   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "WOOLWICH CROWN COURT" 2080,-326,2460,-278   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "R  v  ARION KURTAJ" 2083,-256,2272,-224   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "23 NOV 2026" 2347,-260,2457,-234   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "SENTENCE" 2077,-224,2268,-176   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "Six offences - guilty pleas" 2091,-38,2343,-7   x24
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "7 YEARS" 2093,-153,2358,-50   x48
+ 401.80- 406.40  EDGE-OFF  V ransoms                  "RELEASED" 2208,-4,2468,67   x48
+ 401.80- 406.40  OVERLAP   V ransoms                  "COST OF THE 2022 HACK" x "Rockstar's estimate" 183x10   x24
+ 401.80- 406.40  OVERLAP   V ransoms                  "TOTAL" x "$5,000,000" 24x58   x24
+ 401.80- 406.40  OVERLAP   V ransoms                  "R" x "Revolut" 28x62   x24
+ 401.80- 401.80  OVERLAP   V ransoms                  "So " x "who " 81x76   x1
+ 401.80- 401.80  OVERLAP   V ransoms                  "who " x "really " 81x76   x1
+ 401.80- 401.80  OVERLAP   V ransoms                  "really " x "paid? " 81x76   x1
+ 402.00- 403.00  OVERLAP   V ransoms                  "Start " x "with " 81x76   x6
+ 402.00- 403.00  OVERLAP   V ransoms                  "with " x "the " 81x76   x6
+ 402.00- 404.60  OVERLAP   V ransoms                  "the " x "ransoms. " 81x76   x14
+ 402.20- 406.00  OVERLAP   V ransoms                  "RANSOM" x "EMPTY" 121x7   x18
+ 403.00- 403.80  EDGE      V ransoms                  "hijacked from customers" 1567,774,1886,816   x5
+ 403.20- 406.40  EDGE-OFF  V ransoms                  "TOTAL" 623,-5,799,55   x17
+ 403.20- 406.40  EDGE-OFF  V ransoms                  "$5,000,000" 774,-6,1084,70   x17
+ 403.20- 404.60  OVERLAP   V ransoms                  "As " x "far " 81x76   x8
+ 403.20- 404.60  OVERLAP   V ransoms                  "far " x "as " 81x76   x16
+ 403.20- 404.60  OVERLAP   V ransoms                  "as " x "the " 81x76   x8
+ 403.20- 404.60  OVERLAP   V ransoms                  "record " x "shows, " 81x76   x8
+ 404.00- 406.40  EDGE-OFF  V ransoms                  "hijacked from customers" 1591,770,1923,814   x13
+ 404.20- 405.20  EDGE      V ransoms                  "prosecutors say" 1532,37,1754,81   x6
+ 404.80- 406.40  OVERLAP   V ransoms                  "nobody " x "ever " 81x76   x9
+ 404.80- 406.40  OVERLAP   V ransoms                  "ever " x "paid " 81x76   x9
+ 404.80- 406.40  OVERLAP   V ransoms                  "paid " x "him " 81x76   x9
+ 404.80- 406.40  OVERLAP   V ransoms                  "him " x "a " 81x76   x18
+ 404.80- 406.40  OVERLAP   V ransoms                  "a " x "cent. " 81x76   x9
+ 405.40- 406.40  EDGE-OFF  V ransoms                  "prosecutors say" 1562,-7,1796,39   x6
+ 406.60- 406.60  EDGE-OFF  V rockstar paid            "EXHIBIT 1" -169,418,-17,464   x1
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "R" 2237,818,2325,892   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "Revolut" 2298,832,2474,890   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "THE BILL" 2515,853,2626,887   x57
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "DATA" 2285,934,2594,1061   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "thousands of customers' exposed" 2236,1060,2610,1108   x22
+ 406.60- 408.20  EDGE      V rockstar paid            "THE BILL" 1797,268,1907,302   x9
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "$2.8M+" 1551,360,1934,490   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "NUMBERS" 1593,995,2097,1123   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "hijacked from customers" 1687,1128,1977,1166   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "WOOLWICH CROWN COURT" 2174,108,2525,153   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "R  v  ARION KURTAJ" 2177,173,2351,202   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "23 NOV 2026" 2421,169,2522,193   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "SENTENCE" 2171,203,2348,246   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "Six offences - guilty pleas" 2184,375,2417,403   x22
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "7 YEARS" 2186,268,2430,363   x44
+ 406.60- 410.80  EDGE-OFF  V rockstar paid            "RELEASED" 2292,406,2533,472   x44
+ 406.60- 406.60  EDGE      V rockstar paid            "RANSOM" 1064,1003,1231,1066   x1
+ 406.60- 410.80  OVERLAP   V rockstar paid            "COST OF THE 2022 HACK" x "Rockstar's estimate" 169x9   x22
+ 406.60- 410.80  OVERLAP   V rockstar paid            "TOTAL" x "$5,000,000" 22x54   x22
+ 406.60- 410.80  OVERLAP   V rockstar paid            "R" x "Revolut" 27x58   x22
+ 406.60- 406.60  OVERLAP   V rockstar paid            "RANSOM" x "with " 70x41   x2
+ 406.60- 406.60  OVERLAP   V rockstar paid            "EMPTY" x "with " 53x41   x2
+ 406.60- 408.00  OVERLAP   V rockstar paid            "Rockstar " x "paid " 81x76   x8
+ 406.60- 408.00  OVERLAP   V rockstar paid            "paid " x "with " 81x76   x8
+ 406.60- 409.40  OVERLAP   V rockstar paid            "with " x "money. " 81x76   x15
+ 406.80- 410.80  EDGE      V rockstar paid            "EXHIBIT 1" 13,323,151,365   x21
+ 407.80- 409.20  OVERLAP   V rockstar paid            "Uber" x "PAID: $5 MILLION" 41x29   x3
+ 408.20- 409.40  OVERLAP   V rockstar paid            "And " x "with " 81x76   x7
+ 408.20- 409.40  OVERLAP   V rockstar paid            "thousands " x "of " 81x76   x14
+ 408.20- 409.40  OVERLAP   V rockstar paid            "of " x "hours " 81x76   x7
+ 408.20- 409.40  OVERLAP   V rockstar paid            "hours " x "its " 81x76   x7
+ 409.20- 410.80  OVERLAP   V rockstar paid            "thousands of hours" x "+ THOUSANDS OF HOURS" 81x28   x9
+ 409.60- 410.80  OVERLAP   V rockstar paid            "people " x "spent " 81x76   x7
+ 409.60- 410.80  OVERLAP   V rockstar paid            "spent " x "cleaning " 81x76   x7
+ 409.60- 410.80  OVERLAP   V rockstar paid            "cleaning " x "up. " 81x76   x7
+ 409.80- 410.80  EDGE      V rockstar paid            "prosecutors say" 1705,358,1884,394   x6
+ 410.40- 410.80  EDGE      V rockstar paid            "R" 968,38,1069,121   x3
+ 411.00- 414.60  EDGE-OFF  V companies paid           "EXHIBIT 1" -914,473,-766,517   x19
+ 411.00- 414.60  EDGE-OFF  V companies paid           "EXHIBIT 2" -440,419,-293,461   x19
+ 411.00- 411.00  EDGE-OFF  V companies paid           "DATA" 1457,971,1757,1093   x1
+ 411.00- 411.20  EDGE-OFF  V companies paid           "thousands of customers' exposed" 1410,1093,1772,1139   x2
+ 411.00- 411.20  EDGE-OFF  V companies paid           "NUMBERS" 789,1030,1276,1154   x2
+ 411.00- 411.40  EDGE-OFF  V companies paid           "hijacked from customers" 880,1158,1160,1195   x3
+ 411.00- 411.00  EDGE-OFF  V companies paid           "RANSOM" 278,1038,439,1098   x1
+ 411.00- 411.00  EDGE      V companies paid           "EMPTY" 294,997,403,1044   x1
+ 411.00- 414.60  OVERLAP   V companies paid           "COST OF THE 2022 HACK" x "Rockstar's estimate" 163x9   x19
+ 411.00- 414.60  OVERLAP   V companies paid           "TOTAL" x "$5,000,000" 22x53   x19
+ 411.00- 414.60  OVERLAP   V companies paid           "R" x "Revolut" 26x55   x19
+ 411.00- 411.60  OVERLAP   V companies paid           "NUMBERS" x "spent " 211x14   x9
+ 411.00- 411.00  OVERLAP   V companies paid           "people " x "spent " 81x76   x1
+ 411.00- 411.00  OVERLAP   V companies paid           "spent " x "cleaning " 81x76   x1
+ 411.00- 411.00  OVERLAP   V companies paid           "cleaning " x "up. " 81x76   x1
+ 411.20- 411.20  EDGE      V companies paid           "DATA" 1435,951,1731,1072   x1
+ 411.20- 411.20  EDGE      V companies paid           "RANSOM" 268,1018,428,1077   x1
+ 411.40- 411.40  EDGE      V companies paid           "R" 30,183,130,266   x1
+ 411.40- 411.40  EDGE      V companies paid           "TOTAL" 29,432,177,482   x1
+ 411.40- 411.40  EDGE      V companies paid           "thousands of customers' exposed" 1336,1022,1684,1066   x1
+ 411.40- 411.40  EDGE      V companies paid           "NUMBERS" 737,961,1206,1080   x1
+ 411.60- 411.60  EDGE      V companies paid           "hijacked from customers" 860,1018,1120,1052   x1
+ 411.60- 411.80  OVERLAP   V companies paid           "hijacked from customers" x "and " 85x26   x5
+ 411.60- 413.00  OVERLAP   V companies paid           "EE " x "and " 81x76   x8
+ 411.60- 413.00  OVERLAP   V companies paid           "and " x "Revolut " 81x76   x8
+ 411.60- 413.00  OVERLAP   V companies paid           "Revolut " x "paid. " 81x76   x8
+ 412.20- 414.60  EDGE      V companies paid           "WOOLWICH CROWN COURT" 1347,37,1637,74   x13
+ 413.20- 414.60  OVERLAP   V companies paid           "Their " x "customers " 81x76   x8
+ 413.20- 414.60  OVERLAP   V companies paid           "customers " x "paid " 81x76   x8
+ 413.20- 414.60  OVERLAP   V companies paid           "paid " x "with " 81x76   x8
+ 413.20- 414.60  OVERLAP   V companies paid           "with " x "their " 81x76   x8
+ 413.20- 414.60  OVERLAP   V companies paid           "their " x "data. " 81x76   x8
+ 414.40- 414.60  OVERLAP   V companies paid           "Uber" x "CUSTOMERS PAID WITH THEIR DATA" 116x52   x2
+ 414.40- 414.60  OVERLAP   V companies paid           "THE BILL" x "CUSTOMERS PAID WITH THEIR DATA" 89x27   x2
+ 414.80- 417.80  EDGE-OFF  V public paid              "EXHIBIT 1" 157,-80,295,-39   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "EXHIBIT 2" 603,-131,741,-92   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "R" 1068,-316,1166,-235   x32
+ 414.80- 417.80  EDGE-OFF  V public paid              "COST OF THE 2022 HACK" 1155,-291,1455,-249   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "Rockstar's estimate" 1160,-257,1314,-233   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "Recovery costs" 1081,-191,1223,-165   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "Staff time" 1080,-151,1179,-126   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "thousands of hours" 1249,-145,1429,-118   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "TOTAL" 1068,-73,1212,-24   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "$5,000,000" 1192,-74,1446,-11   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "Revolut" 2401,296,2561,349   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "THE BILL" 2599,315,2699,346   x48
+ 414.80- 417.80  EDGE-OFF  V public paid              "DATA" 2389,389,2670,504   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "thousands of customers' exposed" 2344,504,2685,547   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "Uber" 1702,-221,1835,-156   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "$2.8M+" 1721,-133,2070,-15   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "prosecutors say" 1795,-11,1969,24   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "NUMBERS" 1759,444,2218,561   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "hijacked from customers" 1845,565,2109,600   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "WOOLWICH CROWN COURT" 2288,-363,2607,-322   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "R  v  ARION KURTAJ" 2290,-303,2449,-277   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "23 NOV 2026" 2512,-307,2605,-285   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "SENTENCE" 2285,-276,2446,-236   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "Six offences - guilty pleas" 2297,-120,2509,-94   x16
+ 414.80- 417.80  EDGE-OFF  V public paid              "7 YEARS" 2299,-217,2521,-130   x32
+ 414.80- 417.80  EDGE-OFF  V public paid              "RELEASED" 2395,-91,2614,-32   x32
+ 414.80- 417.80  OVERLAP   V public paid              "COST OF THE 2022 HACK" x "Rockstar's estimate" 154x8   x16
+ 414.80- 417.80  OVERLAP   V public paid              "TOTAL" x "$5,000,000" 20x49   x16
+ 414.80- 417.80  OVERLAP   V public paid              "R" x "Revolut" 24x53   x16
+ 414.80- 414.80  OVERLAP   V public paid              "Their " x "customers " 81x76   x1
+ 414.80- 414.80  OVERLAP   V public paid              "customers " x "paid " 81x76   x1
+ 414.80- 416.40  OVERLAP   V public paid              "paid " x "with " 81x76   x9
+ 414.80- 414.80  OVERLAP   V public paid              "with " x "their " 81x76   x1
+ 414.80- 414.80  OVERLAP   V public paid              "their " x "data. " 81x76   x1
+ 415.00- 416.40  OVERLAP   V public paid              "The " x "public " 81x76   x8
+ 415.00- 416.40  OVERLAP   V public paid              "public " x "paid " 81x76   x8
+ 415.00- 416.40  OVERLAP   V public paid              "for " x "the " 81x76   x8
+ 415.00- 417.80  OVERLAP   V public paid              "the " x "police, " 81x76   x22
+ 416.60- 417.80  OVERLAP   V public paid              "courts " x "and " 81x76   x7
+ 416.60- 417.80  OVERLAP   V public paid              "and " x "the " 81x76   x7
+ 417.60- 417.60  OVERLAP   V public paid              "RANSOM" x "EMPTY" 112x7   x1
+ 418.00- 419.80  EDGE-OFF  V four years               "R" 2740,809,2825,880   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "Revolut" 2800,823,2969,878   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "THE BILL" 3010,843,3117,876   x30
+ 418.00- 419.80  EDGE-OFF  V four years               "DATA" 2787,921,3086,1044   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "thousands of customers' exposed" 2739,1043,3101,1089   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "Uber" 2055,273,2197,341   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "$2.8M+" 2076,365,2448,492   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "prosecutors say" 2155,496,2340,533   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "NUMBERS" 2117,980,2605,1104   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "hijacked from customers" 2208,1109,2489,1146   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "WOOLWICH CROWN COURT" 2679,122,3019,165   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "R  v  ARION KURTAJ" 2682,185,2851,213   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "23 NOV 2026" 2918,181,3016,204   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "SENTENCE" 2676,213,2847,256   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "Six offences - guilty pleas" 2689,380,2915,408   x10
+ 418.00- 419.80  EDGE-OFF  V four years               "7 YEARS" 2691,277,2928,369   x20
+ 418.00- 419.80  EDGE-OFF  V four years               "RELEASED" 2794,410,3027,474   x20
+ 418.00- 418.60  EDGE      V four years               "RANSOM" 1605,988,1767,1049   x4
+ 418.00- 419.80  OVERLAP   V four years               "COST OF THE 2022 HACK" x "Rockstar's estimate" 164x9   x10
+ 418.00- 419.80  OVERLAP   V four years               "TOTAL" x "$5,000,000" 22x52   x10
+ 418.00- 419.80  OVERLAP   V four years               "R" x "Revolut" 25x55   x10
+ 418.00- 419.40  OVERLAP   V four years               "He " x "paid " 81x76   x8
+ 418.00- 419.40  OVERLAP   V four years               "paid " x "with " 81x76   x8
+ 418.00- 419.40  OVERLAP   V four years               "with " x "four " 81x76   x8
+ 418.00- 419.40  OVERLAP   V four years               "four " x "years " 81x76   x8
+ 418.00- 419.40  OVERLAP   V four years               "years " x "of " 81x76   x8
+ 418.80- 419.80  EDGE-OFF  V four years               "RANSOM" 1681,1020,1850,1083   x6
+ 419.00- 419.00  EDGE      V four years               "COST OF THE 2022 HACK" 1570,191,1911,238   x1
+ 419.00- 419.20  EDGE      V four years               "thousands of hours" 1677,355,1881,387   x2
+ 419.00- 419.00  EDGE      V four years               "$5,000,000" 1612,437,1901,507   x1
+ 419.20- 419.80  EDGE-OFF  V four years               "COST OF THE 2022 HACK" 1599,189,1946,237   x4
+ 419.20- 419.80  EDGE-OFF  V four years               "$5,000,000" 1641,439,1935,511   x4
+ 419.20- 419.40  EDGE      V four years               "EMPTY" 1759,1002,1877,1052   x2
+ 419.40- 419.80  EDGE-OFF  V four years               "thousands of hours" 1737,357,1947,390   x3
+ 419.60- 419.80  EDGE-OFF  V four years               "EMPTY" 1815,1025,1937,1077   x2
+ 419.60- 419.80  OVERLAP   V four years               "RANSOM" x "EMPTY" 122x7   x2
+ 419.60- 419.80  OVERLAP   V four years               "his " x "life. " 81x76   x2
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "EXHIBIT 1" 387,-51,526,-10   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "EXHIBIT 2" 833,-102,971,-63   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "R" 1298,-287,1396,-206   x44
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "COST OF THE 2022 HACK" 1385,-262,1686,-220   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "Rockstar's estimate" 1390,-228,1544,-204   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "Recovery costs" 1311,-162,1453,-136   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "Staff time" 1310,-123,1409,-97   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "thousands of hours" 1479,-117,1659,-89   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "TOTAL" 1298,-44,1442,5   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "$5,000,000" 1422,-45,1677,18   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "Revolut" 2631,325,2791,377   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "THE BILL" 2829,344,2930,375   x66
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "DATA" 2619,418,2901,533   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "thousands of customers' exposed" 2574,532,2915,576   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "Uber" 1932,-192,2065,-127   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "$2.8M+" 1952,-105,2300,14   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "prosecutors say" 2025,18,2200,53   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "NUMBERS" 1989,473,2448,590   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "hijacked from customers" 2075,594,2339,629   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "WOOLWICH CROWN COURT" 2518,-334,2837,-293   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "R  v  ARION KURTAJ" 2521,-274,2679,-248   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "23 NOV 2026" 2743,-278,2835,-256   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "SENTENCE" 2515,-247,2676,-207   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "Six offences - guilty pleas" 2527,-91,2739,-65   x22
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "7 YEARS" 2529,-188,2751,-101   x44
+ 420.00- 424.20  EDGE-OFF  V bitcoin claim            "RELEASED" 2626,-62,2844,-3   x44
+ 420.00- 424.20  OVERLAP   V bitcoin claim            "COST OF THE 2022 HACK" x "Rockstar's estimate" 154x8   x22
+ 420.00- 424.20  OVERLAP   V bitcoin claim            "TOTAL" x "$5,000,000" 20x49   x22
+ 420.00- 424.20  OVERLAP   V bitcoin claim            "R" x "Revolut" 24x52   x22
+ 420.00- 420.00  OVERLAP   V bitcoin claim            "his " x "life. " 81x76   x1
+ 420.20- 421.80  OVERLAP   V bitcoin claim            "And " x "the " 81x76   x9
+ 420.20- 421.80  OVERLAP   V bitcoin claim            "the " x "$14 " 81x76   x9
+ 420.20- 421.80  OVERLAP   V bitcoin claim            "$14 " x "million " 81x76   x9
+ 420.20- 421.80  OVERLAP   V bitcoin claim            "million " x "in " 81x76   x18
+ 420.20- 421.80  OVERLAP   V bitcoin claim            "in " x "bitcoin " 81x76   x9
+ 422.00- 423.20  OVERLAP   V bitcoin claim            "those " x "rivals " 81x76   x7
+ 422.00- 423.20  OVERLAP   V bitcoin claim            "rivals " x "talked " 81x76   x7
+ 422.00- 423.20  OVERLAP   V bitcoin claim            "talked " x "about? " 81x76   x7
+ 423.00- 423.20  EDGE      V bitcoin claim            "RANSOM" 1718,365,1891,430   x2
+ 423.00- 424.00  OVERLAP   V bitcoin claim            "RANSOM" x "EMPTY" 117x7   x3
+ 423.40- 424.20  EDGE-OFF  V bitcoin claim            "RANSOM" 1750,347,1926,412   x5
+ 423.40- 423.80  EDGE      V bitcoin claim            "EMPTY" 1767,302,1886,353   x3
+ 423.40- 424.20  OVERLAP   V bitcoin claim            "Still " x "just " 81x76   x5
+ 423.40- 424.20  OVERLAP   V bitcoin claim            "just " x "a " 81x76   x10
+ 423.40- 424.20  OVERLAP   V bitcoin claim            "a " x "claim. " 81x76   x5
+ 424.00- 424.20  EDGE-OFF  V bitcoin claim            "EMPTY" 1800,282,1921,334   x2
+ 424.40- 429.20  EDGE-OFF  V 3.79 billion             "EXHIBIT 1" -375,620,-220,667   x25
+ 424.40- 427.40  EDGE-OFF  V 3.79 billion             "THE STICK" -244,938,-87,988   x16
+ 424.40- 427.40  EDGE-OFF  V 3.79 billion             "R" 2086,1029,2176,1104   x24
+ 424.40- 429.40  EDGE-OFF  V 3.79 billion             "Revolut" 2148,1043,2328,1102   x26
+ 424.40- 429.60  EDGE-OFF  V 3.79 billion             "THE BILL" 2371,1065,2484,1100   x34
+ 424.40- 429.60  EDGE-OFF  V 3.79 billion             "DATA" 2135,1147,2451,1277   x27
+ 424.40- 429.60  EDGE-OFF  V 3.79 billion             "thousands of customers' exposed" 2084,1276,2467,1325   x27
+ 424.40- 427.20  EDGE-OFF  V 3.79 billion             "NUMBERS" 1427,1210,1942,1341   x15
+ 424.40- 427.60  EDGE-OFF  V 3.79 billion             "hijacked from customers" 1523,1346,1820,1385   x17
+ 424.40- 429.60  EDGE-OFF  V 3.79 billion             "WOOLWICH CROWN COURT" 2021,302,2380,348   x27
+ 424.40- 427.80  EDGE-OFF  V 3.79 billion             "R  v  ARION KURTAJ" 2024,369,2202,399   x18
+ 424.40- 429.60  EDGE-OFF  V 3.79 billion             "23 NOV 2026" 2274,365,2377,390   x27
+ 424.40- 427.80  EDGE-OFF  V 3.79 billion             "SENTENCE" 2018,400,2199,444   x18
+ 424.40- 429.00  EDGE-OFF  V 3.79 billion             "Six offences - guilty pleas" 2031,576,2270,605   x24
+ 424.40- 429.20  EDGE-OFF  V 3.79 billion             "7 YEARS" 2034,466,2284,564   x50
+ 424.40- 429.60  EDGE-OFF  V 3.79 billion             "RELEASED" 2142,607,2388,675   x54
+ 424.40- 427.80  EDGE-OFF  V 3.79 billion             "POLICE" -202,1341,-17,1396   x18
+ 424.40- 427.00  EDGE-OFF  V 3.79 billion             "COURT" 147,1265,274,1305   x14
+ 424.40- 429.60  EDGE-OFF  V 3.79 billion             "HOSPITAL" 432,1495,644,1543   x27
+ 424.40- 426.80  EDGE-OFF  V 3.79 billion             "RANSOM" 886,1219,1057,1282   x13
+ 424.40- 426.20  EDGE-OFF  V 3.79 billion             "EMPTY" 903,1175,1018,1225   x10
+ 424.40- 429.60  OVERLAP   V 3.79 billion             "COST OF THE 2022 HACK" x "Rockstar's estimate" 173x9   x26
+ 424.40- 429.60  OVERLAP   V 3.79 billion             "TOTAL" x "$5,000,000" 22x55   x27
+ 424.40- 429.60  OVERLAP   V 3.79 billion             "R" x "Revolut" 28x59   x27
+ 424.40- 424.40  OVERLAP   V 3.79 billion             "Still " x "just " 81x76   x1
+ 424.40- 424.40  OVERLAP   V 3.79 billion             "just " x "a " 81x76   x2
+ 424.40- 424.40  OVERLAP   V 3.79 billion             "a " x "claim. " 81x76   x1
+ 424.60- 428.00  OVERLAP   V 3.79 billion             "RANSOM" x "EMPTY" 115x7   x14
+ 424.60- 427.20  OVERLAP   V 3.79 billion             "And " x "GTA " 81x76   x14
+ 424.60- 427.20  OVERLAP   V 3.79 billion             "GTA " x "6 " 81x76   x28
+ 424.60- 427.20  OVERLAP   V 3.79 billion             "6 " x "still " 81x76   x14
+ 424.60- 427.20  OVERLAP   V 3.79 billion             "still " x "made " 81x76   x14
+ 424.60- 427.20  OVERLAP   V 3.79 billion             "made " x "$3.79 " 81x76   x14
+ 425.80- 426.00  EDGE      V 3.79 billion             "THE BILL" 1692,1042,1797,1072   x2
+ 425.80- 429.60  OVERLAP   V 3.79 billion             "Recovery costs" x "$3.79B IN ONE DAY" 91x20   x20
+ 425.80- 429.60  OVERLAP   V 3.79 billion             "Staff time" x "$3.79B IN ONE DAY" 45x26   x20
+ 425.80- 429.60  OVERLAP   V 3.79 billion             "thousands of hours" x "$3.79B IN ONE DAY" 188x30   x20
+ 425.80- 429.60  OVERLAP   V 3.79 billion             "VI" x "GRAND THEFT AUTO" 218x43   x40
+ 426.00- 428.20  EDGE      V 3.79 billion             "R" 469,926,650,1075   x6
+ 426.40- 426.60  EDGE      V 3.79 billion             "EMPTY" 910,1035,1011,1078   x2
+ 426.40- 427.40  OVERLAP   V 3.79 billion             "EMPTY" x "still " 101x9   x14
+ 427.00- 427.20  EDGE      V 3.79 billion             "RANSOM" 899,1010,1040,1063   x2
+ 427.20- 427.40  EDGE      V 3.79 billion             "COURT" 298,1030,402,1062   x2
+ 427.40- 427.80  EDGE      V 3.79 billion             "NUMBERS" 1333,967,1746,1072   x3
+ 427.60- 428.00  EDGE      V 3.79 billion             "THE STICK" 12,739,136,777   x3
+ 427.80- 428.40  EDGE      V 3.79 billion             "hijacked from customers" 1397,1044,1627,1075   x4
+ 428.00- 429.00  EDGE      V 3.79 billion             "R  v  ARION KURTAJ" 1776,283,1913,306   x6
+ 428.00- 429.00  EDGE      V 3.79 billion             "SENTENCE" 1771,306,1910,341   x6
+ 428.00- 428.80  EDGE      V 3.79 billion             "POLICE" 69,1028,211,1071   x5
+ 428.60- 429.60  OVERLAP   V 3.79 billion             "In " x "one " 81x76   x6
+ 428.60- 429.60  OVERLAP   V 3.79 billion             "one " x "day. " 81x76   x6
+ 429.20- 429.40  EDGE      V 3.79 billion             "Six offences - guilty pleas" 1743,421,1918,442   x2
+ 429.40- 429.60  EDGE      V 3.79 billion             "EXHIBIT 1" 6,443,117,476   x2
+ 429.40- 429.60  EDGE      V 3.79 billion             "7 YEARS" 1727,333,1905,403   x4
+ 429.60- 429.60  EDGE      V 3.79 billion             "Revolut" 1792,731,1918,772   x1
+ 429.80- 434.00  EDGE-OFF  V two minutes              "EXHIBIT 1" -205,401,-84,437   x22
+ 429.80- 431.40  EDGE      V two minutes              "Revolut" 1759,730,1898,776   x9
+ 429.80- 434.00  EDGE-OFF  V two minutes              "THE BILL" 1932,747,2020,774   x22
+ 429.80- 434.00  EDGE-OFF  V two minutes              "DATA" 1748,811,1994,912   x22
+ 429.80- 434.00  EDGE-OFF  V two minutes              "thousands of customers' exposed" 1709,911,2007,949   x22
+ 429.80- 434.00  EDGE-OFF  V two minutes              "WOOLWICH CROWN COURT" 1660,153,1939,189   x22
+ 429.80- 434.00  EDGE-OFF  V two minutes              "23 NOV 2026" 1856,202,1937,221   x22
+ 429.80- 434.00  EDGE-OFF  V two minutes              "RELEASED" 1754,391,1945,443   x44
+ 429.80- 434.00  OVERLAP   V two minutes              "COST OF THE 2022 HACK" x "Rockstar's estimate" 134x7   x44
+ 429.80- 434.00  OVERLAP   V two minutes              "Rockstar's estimate" x "$3.79B IN ONE DAY" 67x18   x22
+ 429.80- 434.00  OVERLAP   V two minutes              "TOTAL" x "$5,000,000" 17x43   x22
+ 429.80- 434.00  OVERLAP   V two minutes              "R" x "Revolut" 21x46   x22
+ 429.80- 434.00  OVERLAP   V two minutes              "VI" x "GRAND THEFT AUTO" 94x18   x44
+ 429.80- 430.40  OVERLAP   V two minutes              "At " x "that " 81x76   x4
+ 429.80- 430.40  OVERLAP   V two minutes              "that " x "pace, " 81x76   x4
+ 430.60- 432.00  EDGE      V two minutes              "VI" 766,39,954,152   x15
+ 430.60- 432.60  OVERLAP   V two minutes              "hijacked from customers" x "million " 118x26   x11
+ 430.60- 432.60  OVERLAP   V two minutes              "it " x "made " 81x76   x11
+ 430.60- 432.60  OVERLAP   V two minutes              "made " x "Rockstar's " 81x76   x11
+ 430.60- 432.60  OVERLAP   V two minutes              "Rockstar's " x "whole " 81x76   x11
+ 430.60- 432.60  OVERLAP   V two minutes              "whole " x "$5 " 81x76   x11
+ 430.60- 432.60  OVERLAP   V two minutes              "$5 " x "million " 81x76   x11
+ 431.40- 434.00  EDGE      V two minutes              "7 YEARS" 1683,258,1882,335   x28
+ 431.40- 432.60  EDGE      V two minutes              "GRAND THEFT AUTO" 777,37,873,56   x7
+ 431.60- 434.00  EDGE-OFF  V two minutes              "Revolut" 1778,715,1921,762   x13
+ 432.00- 434.00  EDGE      V two minutes              "Six offences - guilty pleas" 1690,331,1882,355   x11
+ 432.20- 434.00  EDGE-OFF  V two minutes              "VI" 757,-2,951,115   x20
+ 432.20- 434.00  CLIPPED   V two minutes              "VI" 755,-5,949,113 clip (648, 0, 998, 181)   x19
+ 432.80- 434.00  EDGE-OFF  V two minutes              "GRAND THEFT AUTO" 767,-3,866,16   x7
+ 432.80- 434.00  OVERLAP   V two minutes              "in " x "under " 81x76   x7
+ 432.80- 434.00  OVERLAP   V two minutes              "under " x "two " 81x76   x7
+ 432.80- 434.00  OVERLAP   V two minutes              "two " x "minutes. " 81x76   x7
+ 433.00- 434.00  CLIPPED   V two minutes              "GRAND THEFT AUTO" 766,-8,865,11 clip (641, 0, 996, 162)   x6
+ 434.20- 437.00  OVERLAP   V case closed              "The " x "leak " 81x76   x15
+ 434.20- 435.20  OVERLAP   V case closed              "leak " x "cost " 81x76   x6
+ 434.20- 435.20  OVERLAP   V case closed              "cost " x "millions. " 81x76   x6
+ 435.40- 437.00  OVERLAP   V case closed              "game " x "made " 81x76   x9
+ 435.40- 437.00  OVERLAP   V case closed              "made " x "billions. " 81x76   x9
+ 437.00- 437.00  SMALL     V case closed              "F" h=6   x1
+ 437.00- 437.00  SMALL     V case closed              "O" h=6   x3
+ 437.00- 437.00  SMALL     V case closed              "L" h=7   x2
+ 437.00- 437.00  SMALL     V case closed              "W" h=8   x1
+ 437.00- 437.00  SMALL     V case closed              "T" h=8   x1
+ 437.00- 437.00  SMALL     V case closed              "H" h=8   x1
+ 437.00- 437.00  SMALL     V case closed              "E" h=8   x2
+ 437.00- 437.00  SMALL     V case closed              "M" h=7   x1
+ 437.00- 437.00  SMALL     V case closed              "N" h=6   x1
+ 437.00- 437.00  SMALL     V case closed              "Y" h=7   x1
+ 437.00- 449.80  OVERLAP   V case closed              "CONFIDENTIAL" x "THE DIRTY DOLLAR FILES" 382x28   x115
+ 437.00- 449.80  OVERLAP   V case closed              "THE DIRTY DOLLAR FILES" x "L" 71x7   x184
+ 437.00- 449.80  OVERLAP   V case closed              "L" x "CASE 002" 71x7   x634
+ 437.00- 449.80  OVERLAP   V case closed              "O" x "CASE 002" 73x8   x949
+ 437.00- 449.80  OVERLAP   V case closed              "W" x "CASE 002" 73x8   x253
+ 437.00- 449.80  OVERLAP   V case closed              "T" x "CASE 002" 67x8   x253
+ 437.00- 449.80  OVERLAP   V case closed              "H" x "E" 40x7   x254
+ 437.00- 449.80  OVERLAP   V case closed              "E" x "CASE 002" 58x7   x441
+ 437.20- 449.80  OVERLAP   V case closed              "F" x "O" 58x52   x380
+ 437.20- 449.80  OVERLAP   V case closed              "M" x "O" 43x53   x252
+ 437.20- 449.80  OVERLAP   V case closed              "N" x "E" 52x57   x252
+ 437.20- 449.80  OVERLAP   V case closed              "Y" x "CASE 002" 73x11   x188
+ 437.20- 438.40  OVERLAP   V case closed              "Case " x "closed. " 81x76   x7
+ 437.60- 449.80  OVERLAP   V case closed              "CASE 002" x "CASE CLOSED" 362x172   x170
+ 440.20- 449.80  OVERLAP   V case closed              "CASE CLOSED" x "True money stories" 262x10   x98
+ 440.20- 449.80  OVERLAP   V case closed              "DIRTY " x "DOLLAR" 94x91   x98
+ 440.20- 449.80  OVERLAP   V case closed              "DOLLAR" x "True money stories" 169x9   x49
