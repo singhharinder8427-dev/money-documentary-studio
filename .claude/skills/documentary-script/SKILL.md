@@ -85,6 +85,9 @@ actually type and say - match the search terms from the search-demand rule.
    rule in `CLAUDE.md` and show the evidence before the owner settles on the topic and working title.
    If the owner has a script, fact-check it and fit it to Template A; wait for the owner to lock the final script.
    After it is locked, list the new characters, places and props it needs (see `CLAUDE.md` step 3).
+2a. **Direction brief (experiment, `CLAUDE.md` 3g).** Before the outlines, write `"direction"` for `script.json`: the verified event, the
+   emotional conflict, the stakes, and the question the viewer carries. Owner-supplied lines and qualifications stay verbatim; flag any change.
+   Also list `"clues"` (plant line, payoff line, what it means later).
 2. **Promise and research.** Write one sentence that says what the title leads the viewer to expect and what the
    story will let them understand. Note one thumbnail image or object that could express that promise. Use it
    to plan the hook and leave finished thumbnail work to the final stage. Build the fact sheet in section 3.

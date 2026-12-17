@@ -163,6 +163,22 @@ creativity without me limiting it." From now on:
 - **Library:** every place / prop Claude creates goes into `ASSET_LIBRARY.md` straight away with status **CREATED (Claude)**, so any
   video can reuse it. It becomes LOCKED when the owner approves the video it appears in; the owner can veto or ask for changes at any time.
 
+## 3g. Direction first, then plan.md, then shots (EXPERIMENT branch rule, proposed 17 Dec 2026 - NOT approved by the owner yet)
+Applies before any shot is coded, after the script is locked (section 3) and next to `beats.md`:
+1. **Direction brief** in `script.json` (`"direction": {"event", "conflict", "stakes", "viewer_question"}`): the verified event, the emotional
+   conflict, the stakes and the one question the viewer carries. Lines and qualifications the owner supplied stay verbatim; any change
+   forced by fact-checking is flagged. No fabricated evidence, nothing the sources do not support.
+2. **`videos/<slug>/plan.md`** (template: `.claude/skills/documentary-animator/template/plan.md`): for every major turn (hook, each
+   chapter, twist, ending) compare at least FIVE different physical situations, pick the one that reads when muted, carries one
+   distinctive detail across scales and earns its ending, and reject misleading metaphors in writing. The metaphor ban list in the
+   template (train, paper bird, scale, seated pair, hamster wheel) applies to NEW metaphor choices only; existing toolkit animations stay.
+3. **Shots:** open inside an action; plant a clue (`"clues"` in `script.json`: plant, payoff, new meaning); three poses per decision
+   (anticipation, commit, reaction); hand each shot to the next through something already moving on screen (name it in the plan);
+   gaze leads the gesture, blinks and brows land on decisions; supporting actors get their own goal and a delayed reaction;
+   natural colours per location, clue colours protected, no overall amber cast.
+Status: rules only. Engine helpers and QA checks for these are still to be built on this branch; hand-off, auto-zoom and amber-cast
+points conflict with locked rules (FIXES 45, brand vignette) and wait for the owner's decision.
+
 ## 4. Shot plan (the "Ponzi standard")
 Plan the shot list like `videos/ponzi-full`: a hook that starts mid-action, frequent visual changes, a visual beat
 (card / counter / stamp / chart / dialogue / place jump) every 20-30 s, moving camera, varied angles (no repeated wides),
