@@ -1,0 +1,13 @@
+# Shot card - <shot id> (lines nXXX-nYYY, ~X.X s)
+- Muted, the viewer understands:
+- What the viewer wants to see next (answered / withheld):
+- Candidate pictures: 1) ... 2) ... 3) ...   Pick: #   Others lose because:
+- First frame (inherited from previous exit):
+- Action in order (gaze -> gesture; blink / brow on the decision):
+- Decision poses: anticipation / commit / reaction
+- Supporting actors: goal, delayed reaction (s):
+- Camera: where, why it moves (the reason visible in the picture):
+- Colour plan: natural palette / clue colour appears at:
+- Sound that leads the join:
+- Exit carrier (moving on screen at the last frame):  -> next shot's first frame:
+- Join says (<= 6 words):   Swap test: pass / fail   No false claim: pass / fail

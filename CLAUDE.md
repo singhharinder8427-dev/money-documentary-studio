@@ -176,6 +176,8 @@ Applies before any shot is coded, after the script is locked (section 3) and nex
    (anticipation, commit, reaction); hand each shot to the next through something already moving on screen (name it in the plan);
    gaze leads the gesture, blinks and brows land on decisions; supporting actors get their own goal and a delayed reaction;
    natural colours per location, clue colours protected, no overall amber cast.
+**Shot-thinking experiment (owner, 17 Dec 2026):** `experiments/shot-thinking/README.md` is the method (shot cards + baton table of meaningful joins) and
+its rules apply ONLY there: cast locked, brand colours dropped, the asset library not read, edited or used. These do not change the locked rules above.
 Status: rules only. Engine helpers and QA checks for these are still to be built on this branch; hand-off, auto-zoom and amber-cast
 points conflict with locked rules (FIXES 45, brand vignette) and wait for the owner's decision.
 
