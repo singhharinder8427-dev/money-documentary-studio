@@ -1,0 +1,47 @@
+{
+  "1.png": {
+    "sha256": "77af3f57682eab697f26768197ac2818678e9786bcfdee40b87e87b02a0e4e17",
+    "reference": "v1.jpg",
+    "story": "Newspaper headline sits above the striped crosswalk",
+    "depth": "Taxi and readers overlap distant towers",
+    "light": "Warm light across cream stone facades",
+    "pose": "Hands cradle paper below glasses",
+    "finish": "Compared the clue against surrounding figures at thumbnail scale"
+  },
+  "2.png": {
+    "sha256": "32aeb1e44d772e32c5570a5901de1bf87e75848f0c78530d71bdddd90ac5fb6a",
+    "reference": "v4.jpg",
+    "story": "Profit bars fall beside the rising sales bars",
+    "depth": "Table edge leads toward wall display",
+    "light": "Cool daylight filters through glass wall",
+    "pose": "Extended arm points toward profit bars",
+    "finish": "Compared the clue against surrounding figures at thumbnail scale"
+  },
+  "3.png": {
+    "sha256": "4fabae43b5b746ba8f277ceb98d6de0a02b891462d963c25f8d2d78a6722ade2",
+    "reference": "v2.jpg",
+    "story": "Red closed sign hangs above the empty counter",
+    "depth": "Brass posts frame the teller windows",
+    "light": "Sunlit floor beneath warm brass fittings",
+    "pose": "Hand brings phone beside cheek",
+    "finish": "Compared the clue against surrounding figures at thumbnail scale"
+  },
+  "4.png": {
+    "sha256": "4d3f8661bc538823e0a51b0a400a98960c401fcb3ebe27d15074aa32a2349cb8",
+    "reference": "v3.jpg",
+    "story": "Crane cables suspend the box above the ship",
+    "depth": "Harbor water separates ship and dock",
+    "light": "Low sun silhouettes the harbor cranes",
+    "pose": "Gaze lifts toward the hanging cargo",
+    "finish": "Compared the clue against surrounding figures at thumbnail scale"
+  },
+  "5.png": {
+    "sha256": "8bcda5897f38a3788ee0b1a57021bbb90874bdf541a0b9fc19e725ea2e4b2dbc",
+    "reference": "v4.jpg",
+    "story": "Both invoices show the same circled number",
+    "depth": "Invoices overlap the monitor and skyline",
+    "light": "Desk lamp pools light across invoices",
+    "pose": "Inclined head studies the duplicate numbers",
+    "finish": "Compared the clue against surrounding figures at thumbnail scale"
+  }
+}

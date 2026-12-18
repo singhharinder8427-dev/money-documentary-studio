@@ -5,6 +5,8 @@ description: "Turns a finished documentary script (from the documentary-script s
 
 # Documentary animator (house style, locked)
 
+**Shot direction.** Use [Astra 1+3](../../../DIRECTION.md) before selecting assets or coding new scenes. It supersedes previous shot selection recipes. Keep existing production and approval rules.
+
 **Character style locked for all new cast members.** Follow the [approved lakeside detective](../../../characters/lakeside/README.md) over any conflicting character examples. Background selection, detail refinement and the animation prototype are separate, pending stages.
 
 **New scene work, all effort levels.** Follow the [File 07 detail standard](../../../SCENE_QUALITY.md) and its mandatory final review. The open-palette study is exempt from older palette and weather limits.
@@ -24,7 +26,7 @@ The owner's 7-point workflow in `CLAUDE.md` governs every video: (1) first read 
 files and past videos; (2) ask script own / research / idea, the video length and PC vs cloud; (3) when the script is
 final, plan new characters (real person -> 2D character in our brand kit; role characters with their attire, e.g. a
 judge with robe + gavel), places (cafe, shop, airport, police station, bus stand, courtroom) and props, and build them
-first; (4) Ponzi-standard shot plan, and ask whether to add the end screen; (5) never render anything - videos, Shorts,
+first; (4) Astra 1+3 shot plan, and ask whether to add the end screen; (5) never render anything - videos, Shorts,
 stills, contact sheets - without the owner's consent; (6) 3 thumbnail variations from the owner's references;
 (7) only ever commit/push to `money-documentary-v1`. Where this file differs, `CLAUDE.md` wins.
 
@@ -83,7 +85,7 @@ and the owner has approved the result, apply those instructions on every video. 
   mouths murmur (no words, at most a very quiet murmur bed), faces change, hands gesture. No Kokoro dialogue clips.
 - **The money detective (owner, 8 Dec 2026, `CLAUDE.md` 4f):** in every new video, cast `detective` appears at the hook, each
   chapter end and the ending (about 6-10 times) to draw the conclusion, inside the scene, acting (point / notebook / magnifier), mouth
-  on the narration, no name tag, rim light at night. Plan his moments in `beats.md` from the `"detective": true` lines.
+  on the narration, no name tag, rim light at night. Plan his moments in `direction.json` from the `"detective": true` lines.
 
 ## Setup (once per machine)
 
@@ -115,10 +117,9 @@ Work in `videos/<slug>/` (the video folder). The runner is `make_video.py` in th
    word timings) and makes every character line with that character's fixed Kokoro voice (`engine/voices.py`
    `CHARACTER_VOICES`). Without a narration file, narrator lines get a temporary Kokoro voice so work can start.
    Watch the log for `NOT MATCHED` lines and Kokoro OOV warnings (add the word to `lex_extra.txt`).
-4. **Beats plan, then shot list** - `python <skill>/make_video.py beats` writes `beats.md` (beats per line, key words,
-   library matches, metaphor callbacks). Fill every beat slot and show the owner. Then copy `template/shots.py` to the video
-   folder and code each line from its beats (`CLAUDE.md` §4 + 4a); give every shot `'beats': [times]`. Tools: `widgets.tag`,
-   `widgets.date_tag`, `stages.*` text stages, `shots.sepia` for flashbacks, `day/*` sets for ordinary life.
+4. **Astra 1+3 direction** - Follow DIRECTION.md. Draft turns before asset selection. After voices,
+   finish direction.json and run `python <skill>/make_video.py beats` again. Show the owner the board.
+   Implement the selected actions in shots.py with named draw functions and timed beats.
 5. **Creative quality check (mandatory, by Claude) - follow `QA_CHECKLIST.md` (repo root) item by item every time** - run `python <skill>/make_video.py qa` (3 frames per shot with the REAL camera zoom/pan, HUD and captions -> `out/qa_sheet_N.jpg`; `QA_ONLY=n012,n013` re-checks only changed shots). Never skip it, never render before it. It means: render 3 frames per shot (start / middle / end) into ONE
    compact sheet and review every shot against this checklist; fix everything before the owner renders:
    - **Mistakes:** cut-off text or props, overlaps, empty first frames, characters hidden or too small, tables/props
@@ -203,7 +204,7 @@ Work in `videos/<slug>/` (the video folder). The runner is `make_video.py` in th
 | `live` | upgrade 4: live chapter titles, text cards, counters, tags, date tags, line + bar charts (`Wd.LIVE = True`) |
 | `infographics` | upgrade 5: `timeline`, `us_map`, `money_flow`, `donut`, `icon_count`, `size_compare`, `ranking`, `connection_board` (ASSET_LIBRARY.md, "Infographic kit") |
 | `mograph` | upgrade 6 motion pack: `redact` `scramble` `strike_swap` `dot_pill` `focus_brackets` `arrow_burst` `circle_text` `slash_title` `box_title` `pill_tags` `bottom_bar` `pip_card`, 11 title styles, `logo_morph` `corner_badge` `dot_badge` (+`char_face`), `spin_ring` `star_burst` `speed_dashes` `chevrons` (ASSET_LIBRARY.md, "Motion pack"); 9 more transitions in `transitions` |
-| `beats` | beats plan (`make_video.py beats`) + QA checks: `check` (count + gaps), `set_repeats`, `frozen` |
+| `beats` | Astra plan via `direction.py` (`make_video.py beats`) + QA checks: `check` (count + gaps), `set_repeats`, `frozen` |
 | `render` | `render_shot` (24 Mbps; `cam`, `cam_float`, `trans` + `prev`, `caps`), `frame_at` (QA, identical to render), `still`, `contact_sheet`, `join`, `mux`, `frame_sheet` |
 | `audio` | mood music (`suspense`, `twist`, `lesson`, `ending`), SFX set (`SFX`), `sound_logo`, `voice_chain`, `mix` (-14 LUFS). Real tracks can replace a mood: put `music_<mood>.wav` in the video folder |
 | `voices` | Kokoro character lines (`CHARACTER_VOICES`, picked in the first test render, then fixed), narration splitting, transcript check |

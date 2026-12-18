@@ -261,7 +261,7 @@ Never the same stage within ~60 s (`make_video.py qa` prints repeats to `out/qa_
 | Prop label tag | `widgets.tag(c, s, x, y, u, rot, hang)` | paper luggage tag, Barlow navy, string to the prop, pops in with a swing | LOCKED (owner decision, 30 Nov 2026) |
 | Date tag | `widgets.date_tag(c, s, u)` | white paper strip + gold tape, top-right (place_tag owns top-left), on every time jump | LOCKED (owner decision, 30 Nov 2026) |
 | Sepia flashback | `shots.sepia(draw)` | whole picture in sepia, HUD stays in brand colours | LOCKED (owner decision, 30 Nov 2026) |
-| Beats planner | `make_video.py beats` -> `beats.md`; QA `out/qa_beats.txt` | beats per line, key words, library matches, metaphor callbacks | LOCKED (owner decision, 30 Nov 2026) |
+| Astra 1+3 director | `make_video.py beats` -> direction.json -> beats.md | See DIRECTION.md for story turns, shot staging and implementation checks. |
 
 ## The Race for the Ocean Floor (30 Nov 2026) - batch 1, LOCKED by the owner 30 Nov 2026 (preview: `videos/ocean-floor/assets_preview.py`)
 | Name | Code key | Notes | Status |

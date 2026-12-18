@@ -1,5 +1,7 @@
 # QA checklist - the owner's standard (set 22 Nov 2026, Nvidia Files Part 1)
 
+**Shot direction.** Use [Astra 1+3](DIRECTION.md) before selecting assets or coding new scenes. It supersedes previous shot selection recipes. Keep existing production and approval rules.
+
 **Character style locked for all new cast members.** Follow the [approved lakeside detective](characters/lakeside/README.md) over any conflicting character examples. Background selection, detail refinement and the animation prototype are separate, pending stages.
 
 **New scene work, all effort levels.** Follow the [File 07 detail standard](SCENE_QUALITY.md) and its mandatory final review. The open-palette study is exempt from older palette and weather limits.

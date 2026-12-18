@@ -1,0 +1,24 @@
+{
+  "lines": [
+    {
+      "id": "wall",
+      "text": "Stocks fall at the opening bell"
+    },
+    {
+      "id": "boardroom",
+      "text": "Sales rise while profit falls"
+    },
+    {
+      "id": "bank",
+      "text": "A bank branch closes early"
+    },
+    {
+      "id": "port",
+      "text": "A shipment is still suspended at sunset"
+    },
+    {
+      "id": "audit",
+      "text": "Two invoices carry the same number"
+    }
+  ]
+}

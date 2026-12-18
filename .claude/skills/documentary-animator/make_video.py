@@ -1,7 +1,7 @@
 """Runner for one video. Usage (from the video's folder, e.g. videos/<slug>/):
    python <skill>/make_video.py voices   # Kokoro character lines + cut the ElevenLabs narration into line clips
    python <skill>/make_video.py stills   # contact sheet of the busiest frames -> check before the long render
-   python <skill>/make_video.py beats    # BEFORE coding shots: beats.md = visual beats per line (key words, library matches, callbacks)
+   python <skill>/make_video.py beats    # BEFORE coding shots: Astra 1+3 direction.json -> beats.md (see DIRECTION.md)
    python <skill>/make_video.py qa       # MANDATORY creative quality check: 3 frames per shot (start/mid/end) -> out/qa_sheet_N.jpg
    python <skill>/make_video.py render   # ASK THE OWNER FIRST: PC or cloud? Renders every shot (parallel)
    python <skill>/make_video.py audio    # voices + code music by mood + SFX, ducked, -14 LUFS
@@ -11,6 +11,17 @@ The video folder holds: script.json (documentary-script skill), narration.wav/mp
 lines only, in script order), shots.py (written per video from template/shots.py: def build(tl) -> list of shots)."""
 import os, sys, json, glob, pathlib, importlib.util
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); sys.stdout.reconfigure(encoding='utf-8', errors='replace')   # Hindi words in messages
+from engine import direction
+
+# Directing works before voice recording and without graphics/audio dependencies.
+if __name__ == '__main__' and sys.argv[1:2] == ['beats']:
+    folder = pathlib.Path.cwd()
+    try:
+        direction.plan(folder, json.loads((folder / 'script.json').read_text(encoding='utf-8')), sys.argv[2:])
+    except (ValueError, OSError, KeyError) as exc:
+        sys.exit(f'Direction: {exc}')
+    sys.exit(0)
+
 import numpy as np, soundfile as sf
 from engine import render, audio as A, timeline as T
 
@@ -26,6 +37,7 @@ def timeline():
     s = script(); m = shots_mod() if (V / 'shots.py').exists() else None; return T.build(s['lines'], clips(), shot_breaks=getattr(m, 'SHOT_BREAKS', ()), title_after=s.get('title_after'), end_screen=s.get('end_screen', 18.0))
 def shot_list():
     tl = timeline(); sh = shots_mod().build(tl); t = 0.0
+    direction.check(V, script(), sh, render.FPS)
     for i, x in enumerate(sh): x.setdefault('name', f'{i:03d}'); x['t0'] = t; t += x['dur']
     if getattr(shots_mod(), 'TRANSITIONS', None) == 'auto':   # engine upgrade 1: smooth joins (engine/transitions.py), opt-in per video
         from engine import transitions as TR; TR.auto(sh)
@@ -172,11 +184,6 @@ def stage_repeats(sh, gap=60.0):
     (OUT / 'qa_stages.txt').write_text(chr(10).join(out) or 'no stage repeats', encoding='utf-8')
     print(chr(10).join(out) or 'stage check: no repeats within 60 s')
 
-def cmd_beats():
-    """Visual-beats plan (engine/beats.py) -> beats.md in the video folder. Fill it, show the owner, then code shots.py from it."""
-    from engine import beats as B
-    tl = timeline(); print(*B.write(script(), tl.cues, pathlib.Path(__file__).resolve().parents[3] / 'ASSET_LIBRARY.md', V / 'beats.md'))
-
 def cmd_qa():
     """MANDATORY creative quality check (SKILL.md step 5): 3 frames per shot (start / middle / end) with the real camera move,
     HUD and captions, on compact sheets (out/qa_sheet_N.jpg, 6 shots per sheet, labelled). Review every shot, fix, re-run on changed shots:
@@ -219,4 +226,4 @@ def cmd_check():
     print('transcript match:', round(Vc.transcript_check(str(OUT / 'mix.wav'), txt), 3), '(aim > 0.9; the owner still watches once for timing)')
 
 if __name__ == '__main__':
-    {'voices': cmd_voices, 'stills': cmd_stills, 'render': cmd_render, 'audio': cmd_audio, 'final': cmd_final, 'qa': cmd_qa, 'beats': cmd_beats, 'check': cmd_check}[sys.argv[1]]()
+    {'voices': cmd_voices, 'stills': cmd_stills, 'render': cmd_render, 'audio': cmd_audio, 'final': cmd_final, 'qa': cmd_qa, 'check': cmd_check}[sys.argv[1]]()

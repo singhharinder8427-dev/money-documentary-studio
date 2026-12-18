@@ -1,5 +1,7 @@
 # START HERE - handover for a new Claude Code session (Dirty Dollar channel)
 
+**Shot direction.** Use [Astra 1+3](DIRECTION.md) before selecting assets or coding new scenes. It supersedes previous shot selection recipes. Keep existing production and approval rules.
+
 **Character style locked for all new cast members.** Follow the [approved lakeside detective](characters/lakeside/README.md) over any conflicting character examples. Background selection, detail refinement and the animation prototype are separate, pending stages.
 
 **New scene work, all effort levels.** Follow the [File 07 detail standard](SCENE_QUALITY.md) and its mandatory final review. The open-palette study is exempt from older palette and weather limits.
@@ -9,7 +11,7 @@ in `.claude/skills/`. Everything below is the owner's decision.
 
 **The owner's locked 7-point workflow for every video is in `CLAUDE.md` (repo root) - it overrides anything older
 below.** In short: read the whole repo first; ask script (own / research / idea) + length + PC-or-cloud; plan new
-characters / places / props once the script is final; Ponzi-standard shot plan + ask about the end screen; never
+characters / places / props once the script is final; Astra 1+3 shot plan + ask about the end screen; never
 render anything without consent; 3 thumbnail variations from the owner's references; only ever touch this repo.
 
 ## The project

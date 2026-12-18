@@ -1,5 +1,7 @@
 # Dirty Dollar - standing instructions (owner's locked workflow, set 21 Nov 2026)
 
+**Shot direction.** Use [Astra 1+3](DIRECTION.md) before selecting assets or coding new scenes. It supersedes previous shot selection recipes. Keep existing production and approval rules.
+
 **Character style locked for all new cast members.** Follow the [approved lakeside detective](characters/lakeside/README.md) over any conflicting character examples. Background selection, detail refinement and the animation prototype are separate, pending stages.
 
 **New scene work, all effort levels.** Follow the [File 07 detail standard](SCENE_QUALITY.md) and its mandatory final review. The open-palette study is exempt from older palette and weather limits.
@@ -167,12 +169,9 @@ creativity without me limiting it." From now on:
 - **Library:** every place / prop Claude creates goes into `ASSET_LIBRARY.md` straight away with status **CREATED (Claude)**, so any
   video can reuse it. It becomes LOCKED when the owner approves the video it appears in; the owner can veto or ask for changes at any time.
 
-## 4. Shot plan (the "Ponzi standard")
-Plan the shot list like `videos/ponzi-full`: a hook that starts mid-action, frequent visual changes, a visual beat
-(card / counter / stamp / chart / dialogue / place jump) every 20-30 s, moving camera, varied angles (no repeated wides),
-story-specific animation (`anim`: hand slams, stamps, newspapers, calendars, police car + spotlight), the red-flags
-board in the lesson part, the creative quality check (3 frames per shot, "would adding something make it more
-engaging?"). Match the *rhythm and engagement techniques*, not the Ponzi timing or content.
+## 4. Shot plan (Astra 1+3)
+Use DIRECTION.md. Start the board as soon as the script is ready, before section 3 asset decisions.
+Use the selected action to design the set. Finalize frame timing after voices and review the board with the owner.
 Then ask: **"Do you want the end screen at the end of this video, or skip it?"** (ask EVERY project).
 **End screen style is LOCKED (owner, 2 Dec 2026):** 10 s, style A "The Coin" from `branding/end_screens.py` (one video left +
 subscribe right, see BRAND.md). Never redesign it per video.
@@ -205,15 +204,14 @@ Put the tag in each shot's `hud` and record it in the shot hint. Never skip it f
   60 seconds; `make_video.py qa` lists repeats in `out/qa_stages.txt`. Fix them all before asking to render.
 - **Kill repetition: visual beats (owner, 30 Nov 2026, from the "$40 Trillion" competitor study,
   `research/competitor-style/erase_40_trillion_analysis.md`).**
-  1. **Beats plan before any shot code:** run `make_video.py beats` -> `beats.md` (beats each line needs, key words, money,
-     dates, matching library assets, metaphor callbacks). Fill every beat slot (what NEW element appears, on which word),
-     then code `shots.py` from it. A set may stay for several lines while a new element arrives about every 3 s. Each shot
-     lists its beat times in `'beats': [...]`; `make_video.py qa` writes thin shots to `out/qa_beats.txt` - fix them all.
+  1. **Direction before code.** Run `make_video.py beats` to draft direction.json and again to generate the
+     board. Code named draw functions in shots.py. Check pacing with out/qa_beats.txt. A meaningful new
+     reaction within a continuing event can meet a timing target. Never add unrelated props to fill time.
   2. **Metaphor objects:** each video picks 3-5 physical objects for its abstract ideas (e.g. the seized coins = a gold coin
      mountain behind a vault door), listed in `script.json` `"metaphors"`, built as props at step 3, owner-approved.
   3. **Labels and date tags:** small `widgets.tag` labels on story props; `widgets.date_tag` (top-right, in the hud) on every
      time jump.
-  4. **Callbacks:** every metaphor object comes back later in a changed state (pile smaller, door shut); `beats.md` flags them.
+  4. **Callbacks:** every metaphor object comes back later in a changed state (pile smaller, door shut); record the change under clue and payoff in direction.json.
   5. **Section moods:** day look (`day/*` sets) for ordinary-life scenes, sepia (`shots.sepia(draw)`) for history
      flashbacks; everything else stays in the flat-vector illustration look (3d). No host character, except the money detective (4f).
 - **Digital counters.** Center the rendered orange digits horizontally and vertically inside the border. Keep visible
@@ -231,7 +229,7 @@ enough; every visual has to SHOW what the line says, at the moment it is said.
    (calendar flips -> line rises -> counter runs). Never the same number twice in one frame.
 3. **A number never floats.** Every amount sits on the thing it belongs to (a bill in a person's hand, a bond, a check, a chart,
    a pile of cash, a meter). Ask "what is this number OF?" and show that. ($117K "per person" goes on a person, not on shop signs.)
-4. **Mute line per beat.** In `beats.md` every beat gets "muted, the viewer understands ___", filled from the picture alone.
+4. **Mute line per beat.** In direction.json every beat in the shot’s muted field gets "muted, the viewer understands ___", filled from the picture alone.
    If it can't be filled, redesign the beat before coding. A picture shows who / what + what happens + the result.
 5. **No odd labels.** Tags only name story things a viewer needs, in plain words; never label my own metaphor or a technical
    idea (no "ROLLOVER" tag on a revolving door).

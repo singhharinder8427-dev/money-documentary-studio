@@ -1,4 +1,4 @@
-"""Per-video shot list (copy into videos/<slug>/shots.py and write one entry per sentence).
+"""Per-video shot list (copy into videos/<slug>/shots.py and implement direction.json in shot order).
 build(tl) returns a list of shots, in order. Each shot:
   dur      seconds (use the timeline: tl.end(last_line) - tl.start(first_line) + gaps)
   draw     a function from engine.shots (wide / closeup / card / desk / plain) - or your own draw(c, t)
@@ -6,7 +6,11 @@ build(tl) returns a list of shots, in order. Each shot:
   whip_in / whip_out  transitions; shake = function(t) -> (dx, dy) (e.g. from a stamp)
   sfx      [(t_in_shot, name)], names from engine.audio.SFX: stamp, coin, cash, pop, paper, whoosh, falling, shutter, ding, low_tone
            or 'lib:<name>' for the owner's recorded SFX (assets/sfx, ASSET_LIBRARY.md): (t, 'lib:whoosh-deep'), (t, 'lib:typing-mac', dur, gain)
-Night sets for the story parts, day sets for the lesson part (Ch5). Always the locked cast / fonts / colours."""
+For new films use named draw callbacks matching the board, with 'beats' in seconds.
+The old entries below illustrate API calls only. Replace them all before QA.
+Example: def open_envelope(c, t): ...  # implement the selected action
+S.append(dict(draw=open_envelope, action='Break the seal', dur=d('n001', 'n003'), beats=[1.2]))
+Always retain the approved cast and production styling."""
 from engine import shots, widgets as Wd
 from engine.actor import Actor
 from engine.core import GOLD, ORANGE

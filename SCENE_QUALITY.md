@@ -1,5 +1,7 @@
 # Scene quality standard
 
+**Shot direction.** Use [Astra 1+3](DIRECTION.md) before selecting assets or coding new scenes. It supersedes previous shot selection recipes. Keep existing production and approval rules.
+
 **Character style locked for all new cast members.** Follow the [approved lakeside detective](characters/lakeside/README.md) over any conflicting character examples. Background selection, detail refinement and the animation prototype are separate, pending stages.
 
 File 07 is the minimum craft reference for new scene code across models and effort settings. Use the same process even for a short test. Quality is judged from the picture. Line counts and object counts are poor substitutes.

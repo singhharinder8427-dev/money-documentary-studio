@@ -226,6 +226,7 @@ Total ~1,500 words for 10 minutes.
    `{"id": "n014", "beat": "CH2", "chapter": "The Second Key", "speaker": "NARRATOR", "text": "...",
      "card": false, "counter": {"from": 0, "to": 4800000000, "unit": "$", "colour": "orange"},
      "dramatised": false, "sources": ["S3"], "shot_hint": "top-down desk, ledger slides in"}`
+   Treat `shot_hint` as a proposal. [Astra direction](../../../DIRECTION.md) selects the action before asset design.
    Use `shot_hint` for the opening image, visible actions, and reveal holds. For Hindi, follow the existing
    `lang`, `say`, and `text` conventions in `CLAUDE.md`.
 3. **`voice_script.md`** with lines grouped by speaker and delivery notes for the owner's voice tool. Mark the

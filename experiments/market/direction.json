@@ -1,0 +1,80 @@
+[
+  {
+    "lines": [
+      {
+        "id": "m1",
+        "text": "The detective spots a changed price at a busy Indian mango stall."
+      }
+    ],
+    "claim": "Illustrative summer bazaar, with two prices on one sign.",
+    "false_inference": "A change is not proof of fraud or a real market quote.",
+    "stakes": "What will a shopper pay today?",
+    "question": "Which price applies?",
+    "before": "A seller offers a mango.",
+    "change": "The detective notices an old number beneath the new one.",
+    "reason": "A single hand-lettered card puts the puzzle right beside the fruit and reads across a crowd.",
+    "clue": "Red strike through the smaller number.",
+    "payoff": "The lens and the seller frame the new amount.",
+    "options": [
+      {
+        "object": "coins",
+        "setting": "chai counter",
+        "action": "Count change",
+        "consequence": "One coin left",
+        "assessment": "Too small at street scale"
+      },
+      {
+        "object": "scale",
+        "setting": "vegetable stand",
+        "action": "Tilt a pan",
+        "consequence": "Potatoes spill",
+        "assessment": "Movement reads but weights distract from price"
+      },
+      {
+        "object": "price card",
+        "setting": "mango handcart",
+        "action": "Examine the revised price",
+        "consequence": "Two figures share a board",
+        "assessment": "Visible revision and clear product without alleging a scam"
+      },
+      {
+        "object": "receipt",
+        "setting": "rickshaw stop",
+        "action": "Compare purchases",
+        "consequence": "Rider looks back",
+        "assessment": "Audience would have to read fine print"
+      },
+      {
+        "object": "chalk",
+        "setting": "wholesale yard",
+        "action": "Erase a total",
+        "consequence": "Dust covers previous total",
+        "assessment": "Loses the earlier price"
+      }
+    ],
+    "chosen": 3,
+    "shots": [
+      {
+        "function": "market",
+        "cue": "notices",
+        "start": "Seller offers one ripe mango",
+        "change": "Lens drops to card",
+        "consequence": "Raised eyebrow at the crossed-out rate",
+        "gaze_hands_reaction": "Eyes left and down, elbow extended and notebook tucked close",
+        "supporting_task": "Seller gestures, tea is served and commuters pass",
+        "camera_from_to": "Fixed eye level wide, price card left of center leads to detective",
+        "foreground": "Fruit and parked scooter frame the street",
+        "subject": "Vendor and detective across the cart",
+        "distance": "Auto rickshaw and shoppers recede between shop fronts",
+        "still_anchor": "Price card",
+        "light": "Warm sun from upper left, shade under awnings",
+        "sound": "Imagined street calls, no recorded sound",
+        "silence": "Single silent proof",
+        "handoff": "Hold on revised number",
+        "muted": "Detective is checking the price of mangoes",
+        "frames": 1,
+        "beats": []
+      }
+    ]
+  }
+]

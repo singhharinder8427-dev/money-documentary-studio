@@ -1,0 +1,392 @@
+[
+  {
+    "lines": [
+      {
+        "id": "wall",
+        "text": "Stocks fall at the opening bell"
+      }
+    ],
+    "claim": "Stocks fall at the opening bell",
+    "false_inference": "Fictional US illustration, no actual company or event implied",
+    "stakes": "How does news reach the street?",
+    "question": "How does news reach the street?",
+    "before": "A yellow cab passes office workers",
+    "change": "Stocks fall at the opening bell",
+    "reason": "The headline travels with the reader while Wall Street stays visible",
+    "clue": "Newspaper over the crosswalk",
+    "payoff": "The headline travels with the reader while Wall Street stays visible",
+    "options": [
+      {
+        "object": "paper",
+        "setting": "street",
+        "action": "read the morning selloff",
+        "consequence": "Stocks fall at the opening bell",
+        "assessment": "The headline travels with the reader while Wall Street stays visible"
+      },
+      {
+        "object": "bell",
+        "setting": "exchange",
+        "action": "swing a clapper",
+        "consequence": "Attention moves to bell",
+        "assessment": "Secondary cue, less direct evidence for How does news reach the street?"
+      },
+      {
+        "object": "radio",
+        "setting": "cab",
+        "action": "turn up the volume",
+        "consequence": "Attention moves to radio",
+        "assessment": "Secondary cue, less direct evidence for How does news reach the street?"
+      },
+      {
+        "object": "ticker",
+        "setting": "lobby",
+        "action": "follow falling quotes",
+        "consequence": "Attention moves to ticker",
+        "assessment": "Secondary cue, less direct evidence for How does news reach the street?"
+      },
+      {
+        "object": "crowd",
+        "setting": "subway",
+        "action": "check phones",
+        "consequence": "Attention moves to crowd",
+        "assessment": "Secondary cue, less direct evidence for How does news reach the street?"
+      }
+    ],
+    "chosen": 1,
+    "shots": [
+      {
+        "function": "wall",
+        "cue": "Stocks fall at the opening bell",
+        "start": "A yellow cab passes office workers",
+        "change": "Look down left over the paper",
+        "consequence": "The headline travels with the reader while Wall Street stays visible",
+        "gaze_hands_reaction": "Look down left over the paper",
+        "supporting_task": "A yellow cab passes office workers",
+        "camera_from_to": "Static 16:9 study from Newspaper over the crosswalk to the detective",
+        "foreground": "Newspaper over the crosswalk",
+        "subject": "Look down left over the paper",
+        "distance": "sunlit limestone and glass",
+        "still_anchor": "paper",
+        "light": "sunlit limestone and glass",
+        "sound": "Silent illustration",
+        "silence": "Entire frame",
+        "handoff": "Independent still",
+        "muted": "Stocks fall at the opening bell",
+        "frames": 1,
+        "beats": []
+      }
+    ]
+  },
+  {
+    "lines": [
+      {
+        "id": "boardroom",
+        "text": "Sales rise while profit falls"
+      }
+    ],
+    "claim": "Sales rise while profit falls",
+    "false_inference": "Fictional US illustration, no actual company or event implied",
+    "stakes": "Did growth help the bottom line?",
+    "question": "Did growth help the bottom line?",
+    "before": "Two executives follow the presentation",
+    "change": "Sales rise while profit falls",
+    "reason": "Two measures diverge on the same wall while executives watch",
+    "clue": "Financial report on a conference table",
+    "payoff": "Two measures diverge on the same wall while executives watch",
+    "options": [
+      {
+        "object": "paired bars",
+        "setting": "boardroom",
+        "action": "point to the falling profit",
+        "consequence": "Sales rise while profit falls",
+        "assessment": "Two measures diverge on the same wall while executives watch"
+      },
+      {
+        "object": "boxes",
+        "setting": "warehouse",
+        "action": "fill racks",
+        "consequence": "Attention moves to boxes",
+        "assessment": "Secondary cue, less direct evidence for Did growth help the bottom line?"
+      },
+      {
+        "object": "receipts",
+        "setting": "shop",
+        "action": "add rising costs",
+        "consequence": "Attention moves to receipts",
+        "assessment": "Secondary cue, less direct evidence for Did growth help the bottom line?"
+      },
+      {
+        "object": "ledger",
+        "setting": "desk",
+        "action": "subtract expenses",
+        "consequence": "Attention moves to ledger",
+        "assessment": "Secondary cue, less direct evidence for Did growth help the bottom line?"
+      },
+      {
+        "object": "water tank",
+        "setting": "plant",
+        "action": "show outflow",
+        "consequence": "Attention moves to water tank",
+        "assessment": "Secondary cue, less direct evidence for Did growth help the bottom line?"
+      }
+    ],
+    "chosen": 1,
+    "shots": [
+      {
+        "function": "boardroom",
+        "cue": "Sales rise while profit falls",
+        "start": "Two executives follow the presentation",
+        "change": "Extend a hand toward profit",
+        "consequence": "Two measures diverge on the same wall while executives watch",
+        "gaze_hands_reaction": "Extend a hand toward profit",
+        "supporting_task": "Two executives follow the presentation",
+        "camera_from_to": "Static 16:9 study from Financial report on a conference table to the detective",
+        "foreground": "Financial report on a conference table",
+        "subject": "Extend a hand toward profit",
+        "distance": "cool skyline through glass",
+        "still_anchor": "paired bars",
+        "light": "cool skyline through glass",
+        "sound": "Silent illustration",
+        "silence": "Entire frame",
+        "handoff": "Independent still",
+        "muted": "Sales rise while profit falls",
+        "frames": 1,
+        "beats": []
+      }
+    ]
+  },
+  {
+    "lines": [
+      {
+        "id": "bank",
+        "text": "A bank branch closes early"
+      }
+    ],
+    "claim": "A bank branch closes early",
+    "false_inference": "Fictional US illustration, no actual company or event implied",
+    "stakes": "Why has the line stopped?",
+    "question": "Why has the line stopped?",
+    "before": "Clients queue as a teller looks on",
+    "change": "A bank branch closes early",
+    "reason": "A closed window explains why people are waiting",
+    "clue": "Rope and brass posts",
+    "payoff": "A closed window explains why people are waiting",
+    "options": [
+      {
+        "object": "closed sign",
+        "setting": "bank door",
+        "action": "notice the closure",
+        "consequence": "A bank branch closes early",
+        "assessment": "A closed window explains why people are waiting"
+      },
+      {
+        "object": "key",
+        "setting": "office",
+        "action": "lock the drawer",
+        "consequence": "Attention moves to key",
+        "assessment": "Secondary cue, less direct evidence for Why has the line stopped?"
+      },
+      {
+        "object": "clock",
+        "setting": "branch exterior",
+        "action": "check the time",
+        "consequence": "Attention moves to clock",
+        "assessment": "Secondary cue, less direct evidence for Why has the line stopped?"
+      },
+      {
+        "object": "barrier",
+        "setting": "entrance",
+        "action": "redirect visitors",
+        "consequence": "Attention moves to barrier",
+        "assessment": "Secondary cue, less direct evidence for Why has the line stopped?"
+      },
+      {
+        "object": "ticket",
+        "setting": "kiosk",
+        "action": "stop dispensing numbers",
+        "consequence": "Attention moves to ticket",
+        "assessment": "Secondary cue, less direct evidence for Why has the line stopped?"
+      }
+    ],
+    "chosen": 1,
+    "shots": [
+      {
+        "function": "bank",
+        "cue": "A bank branch closes early",
+        "start": "Clients queue as a teller looks on",
+        "change": "Hold a phone to the ear",
+        "consequence": "A closed window explains why people are waiting",
+        "gaze_hands_reaction": "Hold a phone to the ear",
+        "supporting_task": "Clients queue as a teller looks on",
+        "camera_from_to": "Static 16:9 study from Rope and brass posts to the detective",
+        "foreground": "Rope and brass posts",
+        "subject": "Hold a phone to the ear",
+        "distance": "warm light through tall windows",
+        "still_anchor": "closed sign",
+        "light": "warm light through tall windows",
+        "sound": "Silent illustration",
+        "silence": "Entire frame",
+        "handoff": "Independent still",
+        "muted": "A bank branch closes early",
+        "frames": 1,
+        "beats": []
+      }
+    ]
+  },
+  {
+    "lines": [
+      {
+        "id": "port",
+        "text": "A shipment is still suspended at sunset"
+      }
+    ],
+    "claim": "A shipment is still suspended at sunset",
+    "false_inference": "Fictional US illustration, no actual company or event implied",
+    "stakes": "Has the cargo landed?",
+    "question": "Has the cargo landed?",
+    "before": "Dock crew watch the lift",
+    "change": "A shipment is still suspended at sunset",
+    "reason": "Suspension cables and daylight under the load establish the status",
+    "clue": "Painted safety stripe and quay rail",
+    "payoff": "Suspension cables and daylight under the load establish the status",
+    "options": [
+      {
+        "object": "container",
+        "setting": "port",
+        "action": "watch the hoist",
+        "consequence": "A shipment is still suspended at sunset",
+        "assessment": "Suspension cables and daylight under the load establish the status"
+      },
+      {
+        "object": "manifest",
+        "setting": "customs",
+        "action": "check the seal",
+        "consequence": "Attention moves to manifest",
+        "assessment": "Secondary cue, less direct evidence for Has the cargo landed?"
+      },
+      {
+        "object": "truck",
+        "setting": "gate",
+        "action": "stop at barrier",
+        "consequence": "Attention moves to truck",
+        "assessment": "Secondary cue, less direct evidence for Has the cargo landed?"
+      },
+      {
+        "object": "radio",
+        "setting": "control room",
+        "action": "call the captain",
+        "consequence": "Attention moves to radio",
+        "assessment": "Secondary cue, less direct evidence for Has the cargo landed?"
+      },
+      {
+        "object": "anchor",
+        "setting": "bay",
+        "action": "drop anchor",
+        "consequence": "Attention moves to anchor",
+        "assessment": "Secondary cue, less direct evidence for Has the cargo landed?"
+      }
+    ],
+    "chosen": 1,
+    "shots": [
+      {
+        "function": "port",
+        "cue": "A shipment is still suspended at sunset",
+        "start": "Dock crew watch the lift",
+        "change": "Tilt head and look up at cargo",
+        "consequence": "Suspension cables and daylight under the load establish the status",
+        "gaze_hands_reaction": "Tilt head and look up at cargo",
+        "supporting_task": "Dock crew watch the lift",
+        "camera_from_to": "Static 16:9 study from Painted safety stripe and quay rail to the detective",
+        "foreground": "Painted safety stripe and quay rail",
+        "subject": "Tilt head and look up at cargo",
+        "distance": "sunset reflecting on harbor water",
+        "still_anchor": "container",
+        "light": "sunset reflecting on harbor water",
+        "sound": "Silent illustration",
+        "silence": "Entire frame",
+        "handoff": "Independent still",
+        "muted": "A shipment is still suspended at sunset",
+        "frames": 1,
+        "beats": []
+      }
+    ]
+  },
+  {
+    "lines": [
+      {
+        "id": "audit",
+        "text": "Two invoices carry the same number"
+      }
+    ],
+    "claim": "Two invoices carry the same number",
+    "false_inference": "Fictional US illustration, no actual company or event implied",
+    "stakes": "Was a bill submitted twice?",
+    "question": "Was a bill submitted twice?",
+    "before": "The office has emptied",
+    "change": "Two invoices carry the same number",
+    "reason": "The matching IDs fit side by side, without implying wrongdoing",
+    "clue": "Two statements under a task lamp",
+    "payoff": "The matching IDs fit side by side, without implying wrongdoing",
+    "options": [
+      {
+        "object": "invoice pair",
+        "setting": "audit desk",
+        "action": "compare matching numbers",
+        "consequence": "Two invoices carry the same number",
+        "assessment": "The matching IDs fit side by side, without implying wrongdoing"
+      },
+      {
+        "object": "stamp",
+        "setting": "mailroom",
+        "action": "check postmarks",
+        "consequence": "Attention moves to stamp",
+        "assessment": "Secondary cue, less direct evidence for Was a bill submitted twice?"
+      },
+      {
+        "object": "email",
+        "setting": "laptop",
+        "action": "search sent items",
+        "consequence": "Attention moves to email",
+        "assessment": "Secondary cue, less direct evidence for Was a bill submitted twice?"
+      },
+      {
+        "object": "folder",
+        "setting": "archive",
+        "action": "pull duplicate files",
+        "consequence": "Attention moves to folder",
+        "assessment": "Secondary cue, less direct evidence for Was a bill submitted twice?"
+      },
+      {
+        "object": "scanner",
+        "setting": "copy room",
+        "action": "watch repeated pages",
+        "consequence": "Attention moves to scanner",
+        "assessment": "Secondary cue, less direct evidence for Was a bill submitted twice?"
+      }
+    ],
+    "chosen": 1,
+    "shots": [
+      {
+        "function": "audit",
+        "cue": "Two invoices carry the same number",
+        "start": "The office has emptied",
+        "change": "Lean toward the desk with lens lowered",
+        "consequence": "The matching IDs fit side by side, without implying wrongdoing",
+        "gaze_hands_reaction": "Lean toward the desk with lens lowered",
+        "supporting_task": "The office has emptied",
+        "camera_from_to": "Static 16:9 study from Two statements under a task lamp to the detective",
+        "foreground": "Two statements under a task lamp",
+        "subject": "Lean toward the desk with lens lowered",
+        "distance": "blue city lights after hours",
+        "still_anchor": "invoice pair",
+        "light": "blue city lights after hours",
+        "sound": "Silent illustration",
+        "silence": "Entire frame",
+        "handoff": "Independent still",
+        "muted": "Two invoices carry the same number",
+        "frames": 1,
+        "beats": []
+      }
+    ]
+  }
+]
