@@ -1,5 +1,9 @@
 # Dirty Dollar - standing instructions (owner's locked workflow, set 21 Nov 2026)
 
+**Character style locked for all new cast members.** Follow the [approved lakeside detective](characters/lakeside/README.md) over any conflicting character examples. Background selection, detail refinement and the animation prototype are separate, pending stages.
+
+**New scene work, all effort levels.** Follow the [File 07 detail standard](SCENE_QUALITY.md) and its mandatory final review. The open-palette study is exempt from older palette and weather limits.
+
 These rules apply to EVERY new video and every time this repo or one of its skills is called. The owner should never
 have to repeat them. Details of the look live in `BRAND.md`; the handover is `START_HERE.md`.
 

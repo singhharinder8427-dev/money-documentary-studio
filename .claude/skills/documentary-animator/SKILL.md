@@ -5,6 +5,10 @@ description: "Turns a finished documentary script (from the documentary-script s
 
 # Documentary animator (house style, locked)
 
+**Character style locked for all new cast members.** Follow the [approved lakeside detective](../../../characters/lakeside/README.md) over any conflicting character examples. Background selection, detail refinement and the animation prototype are separate, pending stages.
+
+**New scene work, all effort levels.** Follow the [File 07 detail standard](../../../SCENE_QUALITY.md) and its mandatory final review. The open-palette study is exempt from older palette and weather limits.
+
 **Step 0 (hard rule, owner 3 Dec 2026):** before anything else, read ALL the files in the repo - every `.md` file, every script, all code, the sound code and the asset folder lists - exactly as `CLAUDE.md` section 1 says. No answer before that.
 **Every shot follows `CLAUDE.md` 4c "Watch on mute"** (owner, 3 Dec 2026): each picture must explain its line with the sound off.
 

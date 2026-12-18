@@ -1,0 +1,47 @@
+{
+  "1.png": {
+    "sha256": "dffb3f9a9a924bdc50fd860162e7b46ba2f02f958c9a4780f7810a0340229cc5",
+    "reference": "",
+    "story": "",
+    "depth": "",
+    "light": "",
+    "pose": "",
+    "finish": ""
+  },
+  "2.png": {
+    "sha256": "7202dfe77b3590339b0833d82ea7a12fc0bb2cf958552f694b6eb467c442ba71",
+    "reference": "",
+    "story": "",
+    "depth": "",
+    "light": "",
+    "pose": "",
+    "finish": ""
+  },
+  "3.png": {
+    "sha256": "ae8fdd5e87cfbf4c29dc2578ea84c06e466cc4bbe84c160cfd2d2dcc68078bf7",
+    "reference": "",
+    "story": "",
+    "depth": "",
+    "light": "",
+    "pose": "",
+    "finish": ""
+  },
+  "4.png": {
+    "sha256": "0e61bdfad7d9f6a4f553cf2011053e14a6d70375cf7f05f8fe22b929bc0db897",
+    "reference": "",
+    "story": "",
+    "depth": "",
+    "light": "",
+    "pose": "",
+    "finish": ""
+  },
+  "5.png": {
+    "sha256": "3306006b9e34071e54b3c0daf8db3cf31d3a435cfbae3e6998f8e18b768cb9cc",
+    "reference": "",
+    "story": "",
+    "depth": "",
+    "light": "",
+    "pose": "",
+    "finish": ""
+  }
+}

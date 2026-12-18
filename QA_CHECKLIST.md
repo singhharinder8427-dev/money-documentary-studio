@@ -1,5 +1,9 @@
 # QA checklist - the owner's standard (set 22 Nov 2026, Nvidia Files Part 1)
 
+**Character style locked for all new cast members.** Follow the [approved lakeside detective](characters/lakeside/README.md) over any conflicting character examples. Background selection, detail refinement and the animation prototype are separate, pending stages.
+
+**New scene work, all effort levels.** Follow the [File 07 detail standard](SCENE_QUALITY.md) and its mandatory final review. The open-palette study is exempt from older palette and weather limits.
+
 This is HOW we do quality control on every video, every time, before the owner sees it. The owner watches frame by
 frame and notices every small detail; Claude must catch those details first. "It renders" or "it is framed" is not QA.
 Run it on the QA sheets (`make_video.py qa`, 3 frames per shot with the real camera) AND, after a render, on frames

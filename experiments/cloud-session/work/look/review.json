@@ -1,0 +1,20 @@
+{
+  "1.png": {
+    "sha256": "27326c4a678bc08e846748532f0a81fdebc533feeab2d1c23cd651a209f7a1ba",
+    "reference": "v1.jpg",
+    "story": "Traders watch alternating market gains and losses",
+    "depth": "Cropped near screens frame desks and distant windows",
+    "light": "Bright windows and a soft shadow beneath shoes",
+    "pose": "Raised glass clears traders and notebook faces viewer",
+    "finish": "Soft ticker lettering keeps attention on crisp glasses"
+  },
+  "2.png": {
+    "sha256": "6122029dfac4b1124b1aff5cf49ed24b7002010b4b96f2f36c49c68e464320fb",
+    "reference": "v2.jpg",
+    "story": "The investigator stands guard beside stacked bullion",
+    "depth": "Checkered tiles lead toward recessed vault door",
+    "light": "Warm highlights separate brass hardware from teal drawers",
+    "pose": "Magnifier held high left of the locking wheel",
+    "finish": "Dark coat outline remains distinct against turquoise metal"
+  }
+}

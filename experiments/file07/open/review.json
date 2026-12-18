@@ -1,0 +1,47 @@
+{
+  "1.png": {
+    "sha256": "dffb3f9a9a924bdc50fd860162e7b46ba2f02f958c9a4780f7810a0340229cc5",
+    "reference": "v1.jpg",
+    "story": "Plate 7K\u2022407 identifies the departing coupe",
+    "depth": "Utility poles shrink toward the vanishing point",
+    "light": "Desert sun catches the brim and dust",
+    "pose": "Turned head tracks the fleeing car",
+    "finish": "Checked shoulder line against both shoes"
+  },
+  "2.png": {
+    "sha256": "ed7dcd2644ba79420488b755e999e5a8fc90050840fc8ce7f8c2fe9ce8d69616",
+    "reference": "v2.jpg",
+    "story": "A silhouette waits beside Room 07",
+    "depth": "Pool edge separates the viewer from the motel",
+    "light": "Warm spill follows the door sill",
+    "pose": "Detective looks left toward the blinds",
+    "finish": "Moved ladder rungs onto the front rails"
+  },
+  "3.png": {
+    "sha256": "ae8fdd5e87cfbf4c29dc2578ea84c06e466cc4bbe84c160cfd2d2dcc68078bf7",
+    "reference": "v3.jpg",
+    "story": "The crane lifts the marked container",
+    "depth": "The rope crosses the dock above the water",
+    "light": "Reflected container colors break across the harbor",
+    "pose": "Raised optics point toward the ship",
+    "finish": "Checked both bollards against the deck edge"
+  },
+  "4.png": {
+    "sha256": "0e61bdfad7d9f6a4f553cf2011053e14a6d70375cf7f05f8fe22b929bc0db897",
+    "reference": "v4.jpg",
+    "story": "Wax seal distinguishes the dropped letter",
+    "depth": "Tile lines meet the base of the rear wall",
+    "light": "Diagonal shade leaves the envelope in sunlight",
+    "pose": "Head tilts toward the evidence",
+    "finish": "Replaced the night flashlight with a magnifier"
+  },
+  "5.png": {
+    "sha256": "3306006b9e34071e54b3c0daf8db3cf31d3a435cfbae3e6998f8e18b768cb9cc",
+    "reference": "v5.jpg",
+    "story": "The courier brings the numbered case",
+    "depth": "Water separates the ledge from the bridge",
+    "light": "Amber highlights trace the glove and fittings",
+    "pose": "The gloved hand wraps around the handle",
+    "finish": "Checked the number against the bright background"
+  }
+}

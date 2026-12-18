@@ -1,5 +1,7 @@
 # Money Documentary v1: locked brand decisions
 
+**Character style locked for all new cast members.** Follow the [approved lakeside detective](characters/lakeside/README.md) over any conflicting character examples. Background selection, detail refinement and the animation prototype are separate, pending stages.
+
 Owner-approved, 18 Nov 2026. Change only with the owner's say-so.
 
 **Working rule:** never save / commit / push without the owner's OK - after every change, ask: "save now or later?"

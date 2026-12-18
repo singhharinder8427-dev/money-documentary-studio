@@ -11,3 +11,4 @@ videos/*/voices/
 videos/*/previews/
 videos/*/voices_estimate/
 videos/*/audio/*.wav
+!characters/lakeside/approved.png

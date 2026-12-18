@@ -1,5 +1,9 @@
 # START HERE - handover for a new Claude Code session (Dirty Dollar channel)
 
+**Character style locked for all new cast members.** Follow the [approved lakeside detective](characters/lakeside/README.md) over any conflicting character examples. Background selection, detail refinement and the animation prototype are separate, pending stages.
+
+**New scene work, all effort levels.** Follow the [File 07 detail standard](SCENE_QUALITY.md) and its mandatory final review. The open-palette study is exempt from older palette and weather limits.
+
 Read this first, then `CHECKPOINT.md` (where the latest work stands + what was learned), then `BRAND.md`, then the skills
 in `.claude/skills/`. Everything below is the owner's decision.
 
